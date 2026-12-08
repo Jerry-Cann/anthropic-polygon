@@ -1,6 +1,6 @@
 # State: The Hold of Veymar
 
-- **When:** 3rd day of Upper Wind Month, 0 CE; mid-morning, a little after the third bell. Deep winter, snow on the valley floor.
+- **When:** 3rd day of Upper Wind Month, 0 CE; late morning, a little before the noon bell. Deep winter, snow on the valley floor.
 - **Where:** the chapel of the Six, Lampfoot
 - **Session:** 1
 - **Week:** 1 (UW 1–7). Actions used: 0 / 3.
@@ -11,21 +11,14 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-The Requiem in the Lampfoot chapel for Lord Corvin, Ludo and the 109 men of the
-Company of the Lamp. There are no coffins, only 111 candles on the bier-board.
-The chapel is packed and the doors stand open to the square, where more stand in
-the snow. Aurel sits in the Warden's pew with Lady Ottilie and Mira; Tobiah and
-Brandt are behind. Father Matthias is past the Litany of the Fallen and into the
-reading of the names. He has promised to name the day of departure at the close.
-
-At first light Lower Fold saw a black carriage on the Gorge Road, drawn by
-undead horses, with a Death Knight walking beside it. A runner from the Hall,
-Tobiah's boy Kuba, has just slipped into the Warden's pew. He whispers that the
-Royal Commissioner is in the Hall courtyard with the charter and asks for the
-Warden. The Death Knight stands in the courtyard.
-
-Decision: leave the Requiem now, or stay to its close (and the naming of the
-day) while the Commissioner waits.
+Just after the Requiem, a little before noon, in the emptying Lampfoot chapel.
+Matthias named **21 UW** for the Kettle Tarn and refused Aurel's plea to trust
+him ("let us go before they finish counting us"). He offered, unasked, to stand
+Witness at the threshold within the month **if** Aurel swears before the Folds
+with Article 4 in his mouth (no one barred from the pass); he will not witness
+an oath that "hands the Lamp to that king's book-keepers". Aurel told Ottilie
+and Mira they may stay and pray; he is going up to the Hall to face the
+Commissioner. Ottilie stays to pray for the masses. Mira asks to come with him.
 
 ## Character
 
@@ -72,16 +65,16 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 ## Ties
 
 - **Reliable: [Tobiah Renn](world/tobiah-renn.md).**
-- **Complicated: [Father Matthias Orlík](world/father-matthias.md):** once his confessor; leads the Exodus; blames the house for the Company of the Lamp.
+- **Complicated: [Father Matthias Orlík](world/father-matthias.md):** once his confessor; leads the Exodus; blames the house for the Company of the Lamp. Will stand Witness to Aurel's oath only if he swears Art. 4 before the Folds.
 
 ## Clocks the character knows about
 
 - **First charter review:** 30 Lower Wind (about 12 weeks). Shows 1,200 living, order, 200 gold (Treasury 2), and the innovation report.
-- **The departure:** Father Matthias names the day at the close of today's Requiem. How many go is unknown.
+- **The departure:** named for **21 UW**: the faithful go up to the Kettle Tarn shielings after the morning office. How many go is unknown.
 
 ## Open threads
 
-- The charter is unsealed; the Commissioner waits in the Hall courtyard.
+- The charter is unsealed; the Commissioner is being received at the Hall by Tobiah.
 - Assessor Ostrel (Elder Lich) arrives with the Commissioner to live in Veymar and count everyone.
 - The Lamp Night of 1 UW passed with no sworn Warden: the first missed in the house chronicle.
 - The Warden's oath is unsworn; the Warden's Ring was lost at Katze with Corvin.

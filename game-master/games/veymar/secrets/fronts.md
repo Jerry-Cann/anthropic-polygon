@@ -144,6 +144,15 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   (canon); news reaches Veymar ~5 days later. Lower Water: Ludmila investigates
   Völkchenheim; the Southern League forms (canon, unless changed).
 
+## Session 2 notes
+
+- 3 UW: Aurel stayed to the Requiem's close and sent Tobiah with courtesies. PA,
+  received with hospitality and told the Warden will not leave his dead, is
+  charmed ("a lord who keeps his vigil!") and waits in the solar instead of
+  walking down at noon: no Exodus +1 / Standing -1 from the walk-down. The
+  Requiem closed before noon. PA's feeling toward Aurel stays +1 (a good first
+  impression, not yet a surprise).
+
 ## Clues handed out
 
 <!-- Which clue was given, when, how. -->

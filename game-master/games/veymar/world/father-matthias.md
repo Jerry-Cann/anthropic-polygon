@@ -11,3 +11,8 @@ power: healing, cures for fever and poison.
 - Keeps the Folds' original of the Warding Compact in the chapel reliquary.
 - Will name the day of departure at the close of today's Requiem.
 - Warm baritone, sermon cadence, blunt with you in private.
+- **3 UW, after the Requiem:** refused to "trust" you to keep the people safe
+  ("let us go before they finish counting us"). Offered to stand Witness at the
+  threshold within the month if you swear as your fathers did, before the Folds,
+  with Article 4 in your mouth: no one of the valley barred from the pass. He
+  will not witness an oath that "hands the Lamp to that king's book-keepers".
