@@ -42,3 +42,14 @@ for "their magic".
 
 **Talk:** soft, formal, scripture; steel under it. "Your father kept the Lamp
 twenty-four years and it did not save him. Keep your sister instead."
+
+## 3 UW dusk
+
+Aurel told her, honestly, that the Commissioner would not say what became of
+the Katze bodies, "which was answer enough". She now believes the Katze dead
+were taken. She keeps it from the widows. Her terms: a promise for the
+churchyard dead **from the Crown**, not from Aurel; until then she says nothing
+either way and "keeps her own counsel about the twenty-first". She valued his
+not lying (Corvin used to). The fostering offer (8 UW) now lands on readier
+ground: if no Crown promise for the graves exists by then, she accepts it at
+once (Severance step 3 needs no further push).

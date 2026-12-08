@@ -11,3 +11,7 @@ Your sister, 14.
   She said she was in the chapel.
 - She has not said what she thinks of the Exodus. She watches your mother sort the
   linen.
+- **3 UW:** she sees magic as light: the warding stones, threads running up the
+  valley to the spur, enchanted things. She saw your father's ring "lit" on the
+  Commissioner's glove, its thread pulling toward the Lantern. She thought everyone
+  saw it.

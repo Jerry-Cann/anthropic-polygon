@@ -148,4 +148,7 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 <!-- Which clue was given, when, how. -->
 - Truth 1 (ring with PA): **revealed outright** 3 UW after sealing, as PA promised.
   Aurel does not yet know it is the Lantern's key, only the house's ring.
-- Truth 2: Art. 7 text (Warden's original) read 3 UW.
+- Truth 2: Art. 7 text read 3 UW; Mira's Talent (thinning, faster since midwinter;
+  ring is "our gold") 3 UW; Hall Chronicle (vigil, Brigida's coin) 3 UW night.
+- Truth 3: Mira says Hollin keeps her Talent drawings (3 UW).
+- Truth 4: "took the Lamp's lessons" (Chronicle, 3 UW).

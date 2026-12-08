@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 3rd day of Upper Wind Month, 0 CE; dusk. Deep winter, snow on the valley floor.
-- **Where:** the courtyard, Veyrin Hall
+- **When:** night of the 3rd day of Upper Wind Month, 0 CE. Deep winter, snow on the valley floor.
+- **Where:** Veyrin Hall
 - **Session:** 1
 - **Week:** 1 (UW 1–7). Actions used: 1 / 3 (the charter sealing).
 
@@ -11,11 +11,11 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-3 UW, dusk, the courtyard of Veyrin Hall. The charter is sealed. Aurel has seen
-Pandora's Actor to his black carriage; it has gone down the Gorge Road. Ostrel
-and the Death Knight stay. Lady Ottilie has just come up from the chapel through
-the gate, past the Death Knight, and Lampfoot folk are watching from the road.
-Mira is at Aurel's side.
+Night of 3 UW, going on to the morning of 4 UW. Aurel has spent the evening with
+the Hall Chronicle (findings in `world/house-veyrin.md`); no action spent. He
+means to talk to Tobiah, Hollin and Brandt. Mira is asleep; she told him of her
+Talent (`world/mira-veyrin.md`). Ottilie keeps her own counsel. Ostrel is lodged
+in a locked, hearthless room; the census of Lampfoot begins at first light.
 
 ## Character
 
@@ -65,6 +65,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Reliable: [Tobiah Renn](world/tobiah-renn.md).**
 - **Complicated: [Father Matthias Orlík](world/father-matthias.md):** once his confessor; leads the Exodus; blames the house for the Company of the Lamp. Will stand Witness to Aurel's oath only if he swears Art. 4 before the Folds.
 
+- **Promise to Mira (3 UW):** he will not tell Ottilie about her Talent, and will not let anyone take her; "a good future, here, together as family".
+
 ## Clocks the character knows about
 
 - **First charter review:** 30 Lower Wind (about 12 weeks). Shows 1,100 living, order, 200 gold (Treasury 2), and the innovation report.
@@ -74,6 +76,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - Art. 8 accession and a sorcerer teacher: PA carries both to Ainz (1–2 weeks). He wants an answer on Art. 5 "shall not claim the valley"; Aurel said his actions would answer.
 - PA will search the Katze spoils for the Company's personal effects and bring them next visit (2–3 weeks). He asked Aurel not to ask about the bodies today: "ask another day, alone, and decide first whether you want the answer."
+- **Said to Ottilie (3 UW dusk):** "the chapel is safe". PA promised nothing about the chapel; nothing threatens it yet. Told her of the effects search.
 - PA hinted: Völkchenheim "very attentive to the Chancellery"; the southern heirs all swear in E-Rantel this month; Warden's Vale has its own exodus.
 - Writs of transit: possible under Art. V magistrate powers; PA would see them first. Each name still counts against Retention.
 - Assessor Ostrel (Elder Lich) arrives with the Commissioner to live in Veymar and count everyone.

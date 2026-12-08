@@ -37,3 +37,14 @@ Theocracy (Severance), Pandora's Actor (interest), Ainz (curiosity).
 
 **Talk:** quick, bright, impatient questions; mimics people; swears in the
 herders' dialect when she thinks no one is listening.
+
+## Fixed 3 UW (before Aurel asked)
+
+- She has seen the light all her life. At six she told Ottilie the chapel lamps
+  "had threads"; Ottilie went white and told her never to say such things again,
+  so she stopped.
+- She told Hollin in the autumn when lessons began. He called it "a Talent, a gift
+  some are born with", told her to tell no one because "people would want you for
+  it", and has her **draw what she sees**; he keeps the drawings in his tower room
+  (with the "herbal"). He teaches theory, not how to use it.
+- 3 UW: Aurel now knows she sees magic as light, and what she saw on the ring.

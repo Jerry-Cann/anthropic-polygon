@@ -49,3 +49,16 @@ Folds blame the house for those sons.
 
 About thirty in the Hall; Brandt and six men-at-arms; the Fold watch, about forty
 spears, mostly old men and boys now. Money is thin: Tobiah has the figures.
+
+## From the Hall Chronicle (read the night of 3 UW)
+
+- Every Lamp Night for 480 years is entered, usually in one line: "The Warden
+  kept the Lamp, and gave of himself." Never one missed before 1 UW, 0 CE.
+- Wardens who were sorcerers (Tamas, Brigida) note being "spent to the dregs" at
+  dawn after a Lamp Night; non-casters note only weariness.
+- **Brigida, ~110 years ago:** a southern pilgrim dropped an old gold coin "of no
+  mint I knew" in the bowl; "it went into the stone with a chime, as into water,
+  and the Lamp was brighter at its turning."
+- Tamas and Brigida are both said to have "taken the Lamp's lessons". Nothing says
+  what those were.
+- The coppers folk drop in the bowl stay there; the steward empties them yearly.

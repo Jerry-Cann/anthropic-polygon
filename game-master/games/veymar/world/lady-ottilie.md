@@ -13,3 +13,8 @@ married your father at nineteen.
   as a boy she wept, and would not say why.
 - Talks softly and formally, quotes scripture, and does not lose arguments so much
   as wait them out.
+- **3 UW dusk:** you told her the Commissioner would not say what became of the
+  Katze bodies. She took it as confirmation, thanked you for not lying, and will
+  not tell the widows. She wants a promise from **the Crown**, not from you, that
+  the valley's churchyard dead stay in the ground. Until then she says nothing
+  either way about the twenty-first.
