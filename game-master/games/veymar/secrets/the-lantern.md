@@ -1,0 +1,163 @@
+# The Lantern (truth)
+
+GM only. Everything about the Lantern's nature is invented for this game; the
+canon facts it leans on are tagged. Read with `house-veyrin.md` and
+`warding-compact.md`.
+
+## What it is
+
+- A YGGDRASIL **guild base**, "the Lighthouse" (灯台), of a small crafting guild
+  called **Pharos** (six members in the game; one came over). (invented)
+- Canon frame: tier magic came to the New World about 500 years ago with the
+  Eight Greed Kings [FIC]; Players and their things arrive in a roughly
+  hundred-year Cycle [LN][FIC]; guild bases are bound by **Ariadne**, the system
+  rule engine for base building, pathing and architectural legality [FIC].
+- Its maker: the Player **Veymaar** (handle), a human, level 100 crafter-caster
+  (enchanter/artificer). He arrived about 510 years ago, in the Greed Kings'
+  Cycle, and his base came down on this spur with him. The Kings' agents found
+  him and pressed him into their service in the south as an item-maker; when the
+  Kings turned on each other (~500 years ago) he fled home, sealed the base, and
+  lived out his life in the valley with a local woman, Hedda of the Folds. Their
+  daughter Ilsabet was the first Warden. Veymaar died about 455 years ago, old.
+- Ariadne requires a path from entrance to core. Veymaar kept the sealed tower
+  legal with a **conditional gate**: the path exists; it opens only for the
+  credential.
+
+## Inside (fixed; seen only if the gate opens)
+
+1. **Threshold hall.** The Doorward: gate-guardian construct, level ~45, dormant.
+2. **Archive.** About forty volumes of Veymaar's journals in Japanese (no New
+   Worlder can read them; Ainz and Pandora's Actor can): the Greed Kings' war,
+   the names of their items and NPCs, where several Kings fell, notes on the
+   Dragon Lords and Wild Magic, a map. One volume in the local tongue, *Lessons
+   for the Lamp*, written for his Wardens: the vigil, the Magocrat discipline,
+   commanding the Doorward, waking Lumen. To Ainz, this archive is the real prize.
+3. **Workshop.** Crafting station, item frames, a small stock of data crystals,
+   enchanting tools. A mortal enchanter could learn here, especially receptacle
+   work with lampstone.
+4. **Guild treasury.** Modest: a dozen Legacy- and Relic-class items of
+   Veymaar's make (crafting tools, protective rings, a cloak of resistance, two
+   wands of healing) and about 3,000 YGGDRASIL gold coins in the guild chest,
+   separate from the nearly empty upkeep reserve. **No World Item.** Both Nazarick
+   and the Theocracy suspect one, because Theocracy archives say the Lamplighter
+   "carried off a treasure of the Kings". The treasure was the journals.
+5. **Lumen's chamber.** Lumen, the Lamp-Keeper: NPC, level 72, a tall figure of
+   brass, glass and white flame; in stasis. Loyal to Pharos and to whoever the
+   base recognizes as steward. Speaks Japanese and an archaic form of the local
+   tongue. Courteous, sorrowful, sure its master will come back.
+6. **Observatory.** A fixed long-range scrying mirror (YGGDRASIL item).
+7. **The cupola.** The Guild Weapon, **the Lamp of the Last Watch**: a lantern of
+   white metal and crystal. Destroying it dissolves the guild: field gone, base
+   inert for ever. Ainz will not risk it.
+
+**Forced entry** triggers Veymaar's failsafe: the archive burns and Doorward and
+Lumen wake hostile. Ainz suspects a failsafe from game experience and will not
+force the walls while another way exists.
+
+## The gate and the key
+
+Opens only when all three stand at the threshold together:
+1. the guild ring (Ring of Pharos, which the house calls the Warden's Ring),
+2. worn by a living person of the Lamplighter's blood,
+3. who is the **sworn Warden** (oath at the threshold; `house-veyrin.md`).
+
+Pandora's Actor can copy a face but not a bloodline: in this line doppelgängers
+cannot copy New World unique classes, talents, martial arts or Wild Magic [FIC].
+The Lantern reads the oath, not the paper: a Crown decree voiding the compact
+does not unswear a Warden, so long as a Witness and an acclamation stood behind
+the oath.
+
+**The Ring of Pharos:** a plain band of dull gold, inscribed inside 灯台守
+("lighthouse keeper"); the house's arms (a white lamp) come from its bezel.
+Lets the bearer open the gate (with the rest of the credential) and move within
+the base. It was on Lord Corvin's hand at Katze, was gathered with the dead,
+catalogued in Nazarick's Treasury, and identified by Pandora's Actor with
+*All Appraisal Magic Item* (creator "Veymaar", guild "Pharos"). He carries it.
+
+## The field (what the valley calls the confluence)
+
+The Lamp's domain effect, not a ley line. Its edge is the ring of **warding
+stones**, about 7 km around the spur: the whole valley floor, the lower slopes and
+the Kettle Tarn shielings are inside; the Witness Pass top and the Smugglers'
+Stair saddle are outside.
+
+Effects at present (alert mode, weakened):
+- Living casters regenerate mana about half again as fast. (known)
+- Tier 0–1 and Lifestyle effects sometimes bloom: half again the duration or
+  area, GM's call, about one cast in four. (known)
+- Someone casting at the bare edge of a tier (casting level 7–8 for Tier 2) who
+  fails the Sorcery check by 5 or more loses the spell and its mana: "the valley
+  pulls at the weave". (known)
+- Undead from outside are suppressed: a Death Knight works at about 90%, an
+  Elder Lich casts at about 88% (Ostrel will measure and report it), mindless
+  skeletons stall for minutes whenever the Lamp pulses (at dusk, daily) and get
+  about 60% of normal work done. Wild undead never arise here. Folk know "the
+  dead don't walk in Veymar"; the effect on leased undead is not yet known.
+  Shadow Demons and other non-undead are unaffected.
+- **Lampstone** is field-matter crystallized where field lines cross certain
+  rock (Greyseam's east flank). High-capacity receptacle: holds Tier 1 easily,
+  Tier 2 in good stones, Tier 3 in stones over thumb-size. Growth stops if the
+  field dies.
+- Those of the Veyrin blood feel the field. Inside it, Aurel's Mana-spent clears
+  after half a night's sleep. Mira's Talent sees the field lines as light.
+- A sworn Magocrat can shape the field (`house-veyrin.md`).
+
+## Upkeep, alert mode and the gutters
+
+- Dormant mode since ~455 years ago. Upkeep is drawn from a finite reserve of
+  YGGDRASIL gold, topped up two ways Veymaar built for the New World:
+  - **The vigil.** Oath magic (the fourth category, service magic [FIC])
+    converts the sworn Warden's spent mana into upkeep. A night of a non-caster
+    Warden's stamina feeds a trickle; a sorcerer's full pool feeds a week.
+  - **The bowl.** The basin before the threshold. Old gold, coin minted in
+    YGGDRASIL with intrinsic data [FIC], vanishes into it with a chime and
+    becomes upkeep. New World coin does nothing; folk offerings of copper pile
+    up and the steward gives them to the poor each year.
+- The last sorcerer-Warden was Brigida, about 110 years ago. Since then the
+  reserve has run down nearly to nothing.
+- Around 15 Lower Earth last year the ring entered Nazarick's Treasury. The base
+  registered its guild ring inside a hostile guild base and moved from dormant
+  to **alert**: upkeep draw tripled, the field began to pulse at dusk, the cupola
+  to glimmer. Nobody in Nazarick knows they caused it.
+- The Lamp Night of 1 UW was missed (no sworn Warden), the first missed in 480
+  years.
+- Clock: `fronts.md`, The Lamp Gutters.
+
+**At fill (Emergency).** For about three days the Doorward (on the spur) and
+Lumen (lamp-beams from the cupola across the field) run intruder protocol: they
+attack anything that sets foot on the spur unbidden, and any undead anywhere in
+the field. The registered Folds are ignored: Veymaar's friend list is kept by
+household, and covers anyone who stood at the last Warden's acclamation or whose
+parent did. Crown undead in the valley are destroyed or driven out, Ostrel
+included if he stays. The watcher reports; Nazarick arrives within the hour
+(Shalltear, or Ainz himself); Lumen is overpowered and taken. Then the base goes
+dark: no field, the gate dead stone. Nazarick breaks in; the failsafe burns the
+archive unless Lumen was taken intact first (GM rules from circumstances).
+
+**Ways to stop it:**
+- Vigils by the sworn Warden (one action and Mana-spent each).
+- The ring back inside the stones (dormant again).
+- Old gold in the bowl. Nazarick holds vast sums (500,000,000 coins spent to
+  raise Shalltear [LN]) and PA could spare thousands without noticing; the
+  Theocracy keeps a few hundred coins of the Six as relics.
+- The full fix: open the gate with the credential; the steward re-registers the
+  base at the workshop core, which resets it to dormant on whatever gold is fed.
+
+## The watcher
+
+Since about 22 Lower Earth, Pandora's Actor has kept an invisible watcher on
+the spur: a Shadow Demon (the type is recalled from the light novels, not in
+the reference files; level ~40). It reports to him daily, watches only the spur,
+and is unaffected by the field. It has twice seen Mira climb the spur at night
+and sit at the threshold. It will see anyone who approaches the stone.
+
+## Who knows what
+
+- **Nazarick:** guild ring of "Pharos", maker "Veymaar"; probably a guild base;
+  World Item possible; forced entry dangerous; the bloodline probably matters.
+  Not the oath, the vigil, the bowl, or the alert mode.
+- **Theocracy:** a god from beyond who fled the Kings; "the Lamp feeds on the
+  Warden's nights"; the key is the ring and the blood; possibly a treasure of the
+  Kings. They do not know the ring was lost at Katze.
+- **House Veyrin:** custom and legend only (world files). *Lessons for the Lamp*
+  is inside; the Hall Chronicle holds the habits but not the reasons.

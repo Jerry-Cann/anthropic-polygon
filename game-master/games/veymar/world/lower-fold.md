@@ -1,0 +1,15 @@
+# Lower Fold
+
+About 430 people at the mouth of the gorge, where the valley floor is widest and
+lowest: the Hold's best fields (barley, oats, rye), the stone bridge over the
+Veyna, a mill, and the **Gorge Tower**, where Veymar collects its own small road
+toll. Nearest fold to Völkchenheim; the Gorge Road climbs out from here toward
+Harrowgate.
+
+- **Headwoman: Hanna Dvorak**, widowed at Katze. The fold tends to do what she
+  decides.
+- **Lost sixty men** with the Company of the Lamp. Spring ploughing will be short
+  of hands; the widows' relief (run by your mother) is all that keeps some houses fed.
+- Last autumn something came down from the west and killed forty sheep.
+- **Lately:** buyers from outside are expected, offering coin for livestock.
+- The Commissioner's carriage will come up the Gorge Road through Lower Fold.

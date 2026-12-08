@@ -1,0 +1,49 @@
+# Father Matthias Orlík (truth)
+
+GM only. Invented. An original priest; not Father Bohdan.
+
+- 44; priest of the Six at Lampfoot for fifteen years; Cleric ~8 (Tier 2:
+  *Cure Disease*, *Lesser Restoration*; Tier 1 healing; *Virtue*, *Purify Food
+  and Drink*). Lost two nephews with the Company of the Lamp. He was Aurel's
+  confessor until last year.
+- He believes the souls at Katze were eaten. He is not wrong: *Iä
+  Shub-Niggurath* took 70,000 as tribute [LN Vol. 9].
+
+## Want, fear, limit
+
+- **Wants:** to lead his flock to the Theocracy alive; to keep their souls their
+  own; to keep his chapel's relics (the Folds' original among them) from the
+  undead.
+- **Fears:** the harvest; failing those who trust him; his own death, which he
+  has not admitted to himself.
+- **Limits:** never kneels to the undead king; never abandons anyone who wants to
+  come, old or sick; never lies in the Gods' name.
+
+## What he knows
+
+- The Folds' original of the compact, entire. He has read Arts. 6–9 and treats
+  Art. 7 as liturgy ("the gold of the sky-folk" as offerings in the bowl), not
+  mechanics. He knows Art. 8 exists and has never imagined anyone using it.
+- Lucan is "a Brother of the Witness" sent to guide them; Lucan has told him "a
+  Witness already lives among us". He does not know who, and does not know of any
+  plan for Mira beyond the fostering offer, which he thinks a kindness.
+- The edicts. He does not believe the Crown would burn families.
+
+## Leverage
+
+Truth. Shown that the Crown kills emigrants (Ostrel's plain public statement, or
+Bohdan's fate when it comes), he changes route and timing, never the goal. Given
+lawful passage (writs), he accepts with tears. Shown Lucan's designs on the
+children, he breaks with Lucan publicly.
+
+**As Witness to Aurel's oath** (`house-veyrin.md`): he will stand Witness if Aurel
+swears Art. 4 openly before the Folds and undertakes not to bar anyone who would
+go, and to seek writs for them. He will not witness an oath that he thinks makes
+the Lamp a tool of the undead king.
+
+**Feelings toward Aurel:** −1. He blames the house for the Company of the Lamp and
+expects Aurel to kneel. He prays for him nightly and would be glad to be wrong.
+
+**Talk:** warm baritone, sermon cadence, plain words for plain people; with Aurel,
+the old confessor's bluntness. "I am not asking you to defy them, Aurel. I am
+asking you to let us go before they finish counting us."

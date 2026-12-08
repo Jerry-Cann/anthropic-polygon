@@ -1,0 +1,64 @@
+# Index: The Hold of Veymar
+
+One line per person, faction, place or thing that has come up and may come up
+again: name, what it is, and where it stands with the character right now.
+Read in full every session, so the line is all there is room for; anything
+longer goes in the linked `world/` file.
+
+This file and `world/` hold what the character knows or believes. The truth,
+where it differs, is in `secrets/`.
+
+## People
+
+- [Lady Ottilie Veyrin](world/lady-ottilie.md): your mother, widowed at Katze, devout of the Six. Loving, grieving, afraid of the new crown.
+- [Mira Veyrin](world/mira-veyrin.md): your sister, 14; the blood runs strong in her. Close, restless, keeping something back.
+- [Tobiah Renn](world/tobiah-renn.md): steward of Veyrin Hall. Loyal; worried about money.
+- Kuba: Tobiah's boy, a Hall runner. Brought word of the Commissioner to the chapel.
+- [Brandt Kessel](world/brandt-kessel.md): master-at-arms, one of eleven who came back from Katze. Loyal; haunted.
+- [Magister Edric Hollin](world/edric-hollin.md): your tutor since you were nine; hedge wizard. Fond of you; now teaching Mira.
+- [Father Matthias Orlík](world/father-matthias.md): priest of the Six at Lampfoot, leading the faithful toward the Theocracy. Once your confessor; now cool.
+- [Hanna Dvorak](world/hanna-dvorak.md): headwoman of Lower Fold, widowed at Katze. Undecided; her fold follows her.
+- [Jarek "Flint" Hruby](world/jarek-hruby.md): foreman of the Greyseam lampstone diggings. Pragmatic; stays if the diggings pay.
+- [Ondrej Matl](world/lampfoot.md): reeve of Lampfoot. Cautious; leans the way the chapel leans.
+- [Radek Sova](world/upper-fold.md): headman of Upper Fold. Devout; means to go.
+- [Luca the wool factor](world/luca-wool-factor.md): Re-Estize wool buyer wintering at Upper Fold. A stranger.
+- [Assessor Ostrel](world/ostrel.md): Elder Lich of the Chancellery, named Resident Assessor. Arrives today.
+- [Pandora's Actor](world/pandoras-actor.md): Royal Commissioner for Veymar, named in the Crown's letter. Unknown; your patron on paper.
+- [Albedo](world/albedo.md): Prime Minister of the Sorcerous Kingdom. Unknown; her office will read every report.
+- [Ainz Ooal Gown](world/ainz-ooal-gown.md): the Sorcerer King, victor of Katze. Has never heard your name.
+- [Momon, Nabe and the court](world/nazarick-court.md): E-Rantel's famous adventurers and the inhuman servants around the throne. Distant.
+- [Baroness Ludmila Zahradnik](world/ludmila-zahradnik.md): just home to Warden's Vale, her father and brothers dead at Katze. A stranger in the same plight.
+- [Countess Clara Corelyn](world/clara-corelyn.md): new head of the river county downstream. Buys through agents; never met.
+- [Countess Liane Wagner](world/liane-wagner.md): new head of the grain county south-east of E-Rantel. Never met.
+- [Baroness Florine Gagnier](world/florine-gagnier.md): new head of the eastern frontier barony. Never met.
+- [Count Ottokar Völkchenheim](world/count-volkchenheim.md): neighbour astride the Gorge Road, holds Harrowgate toll. Old enemy of your house.
+- [Adelheid Völkchenheim](world/adelheid-volkchenheim.md): the Count's daughter. Met at two Lampfoot fairs; polite.
+
+## Factions
+
+- [House Veyrin](world/house-veyrin.md): your house, Wardens of Veymar for 480 years. You are its head, unsworn.
+- [The Crown](world/the-crown.md): the Sorcerous Kingdom of E-Rantel and its servants. Your new sovereign, by a charter not yet sealed.
+- [The Faithful of the Folds](world/the-faithful.md): the congregation of the Six preparing to leave for the Theocracy. Hostile to the new crown; wary of you.
+- [The Slane Theocracy](world/slane-theocracy.md): the realm of the Six beyond the Witness Pass, party to your compact. Distant; respected by your mother.
+- [House Völkchenheim](world/house-volkchenheim.md): the county between Veymar and E-Rantel. Rival; controls your road.
+- [The southern vassals](world/southern-vassals.md): the young heirs of Warden's Vale, Corelyn, Wagner and Gagnier. Strangers; possible peers.
+
+## Places
+
+- [Veyrin Hall](world/veyrin-hall.md): your house, on its knoll above Lampfoot. The Commissioner arrives here today.
+- [Lampfoot](world/lampfoot.md): the market village under the Lantern, with the chapel of the Six. The Requiem is today.
+- [The Lantern](world/the-lantern.md): the sealed tower on the spur above Lampfoot. Unopened in living memory; its Lamp Night was missed.
+- [Lower Fold](world/lower-fold.md): farms and bridge at the gorge mouth, nearest Völkchenheim. Lost sixty men at Katze.
+- [Upper Fold](world/upper-fold.md): herders' village under the Witness Pass, with the Kettle Tarn shielings. The most devout fold.
+- [Greyseam](world/greyseam.md): the lampstone diggings on the east flank. Short of hands since Katze.
+- [E-Rantel](world/e-rantel.md): capital of the new kingdom, two days' ride by the Gorge Road. Death Knights in its streets.
+
+## Things
+
+- [The Warding Compact](world/warding-compact.md): the ancient instrument by which your house holds Veymar. Your copy is incomplete.
+- [The Letter of Recognition](world/letter-of-recognition.md): Re-Estize's sealed acknowledgement of the compact, bought with the Company of the Lamp. In the Hall archive.
+- [The Charter of Veymar](world/charter-of-veymar.md): the Crown's probationary charter. Terms known; to be sealed today.
+- [The Warden's Ring](world/wardens-ring.md): the plain gold ring of the Wardens. Lost at Katze with your father.
+- [The confluence](world/the-confluence.md): the odd behaviour of mana in the valley. Yours to feel; nobody's to explain.
+- [Lampstone](world/lampstone.md): the pale crystal of Greyseam, prized by enchanters. The Hold's chief cash.
+- [The transit edicts](world/transit-edicts.md): the Crown's law against leaving the kingdom without a writ. Read at Lampfoot cross yesterday.

@@ -1,0 +1,89 @@
+# Pandora's Actor (truth)
+
+GM only.
+
+## Canon
+
+- Level 100 Greater Doppelgänger, an NPC of Nazarick [LN][FIC]. In the light
+  novels he can take the forms of up to 45 Players at 80% of their power [LN].
+  In this line he **cannot copy New World unique classes, talents, martial arts or
+  Wild Magic** [FIC]: he can wear Aurel's face but not his blood, so he cannot
+  turn the Lantern's key himself.
+- Plays **Momon** of Darkness in E-Rantel, the three-bar adamantite hero, with
+  Narberal as Nabe [LN][FIC]. In Valkyrie's Shadow Vol. 1, as Momon with Yuri
+  Alpha, he recognizes Ludmila's potential and her Truesight and steers her to
+  the Royal Council [FIC]. That meeting happens around 15 UW in this game.
+- Not in the reference files, recalled from the light novels (use, but they are
+  not sourced here): Guardian of the Treasury of Nazarick; created by Momonga
+  himself; in his own form a smooth, egg-like featureless face with three dark
+  holes, in a neat military greatcoat and cap; theatrical, sweeping gestures,
+  salutes, the odd German flourish; adores magic items. The brief for this game
+  makes him Treasury guardian with an interest in items, so treat that as fixed.
+
+## In this game
+
+**Royal Commissioner for Veymar.** He appears in his own form under his own
+name. Momon must not be seen as a Crown official, so the Commissioner has to be
+someone else. No mortal in Veymar has heard of him.
+
+- **Wants:** to lay the Lantern intact at his creator's feet, journals and all;
+  to stage a production worthy of Ainz, "the first magocracy under the Sorcerer
+  King's sun", with Aurel as leading man; to be more in the Guardians' eyes than
+  a keeper of vaults; to catalogue every item in the tower.
+- **Fears:** disappointing Ainz above everything; a relic destroyed through
+  clumsiness; an unknown Player; looking foolish before Albedo.
+- **Limits:** never disobeys or deceives Ainz; never lets a YGGDRASIL item go to
+  the Theocracy; will kill Aurel without hesitation if ordered or if Aurel becomes
+  a danger to Nazarick; does not hand back the ring without a reason that serves
+  Ainz. A plain explanation that the ring's absence is harming the Lantern would
+  have him at the threshold with it the same day.
+- **Knows:** the ring is the guild ring of "Pharos", maker "Veymaar", inscription
+  灯台守 ("lighthouse keeper", which he can read); the tower is probably a guild
+  base; the bloodline probably matters; Mira visits the threshold at night (from
+  the watcher). Does not know: the oath credential, the vigil, the bowl, the alert
+  mode, Hollin, Lucan.
+- **Leverage over him:** his vanity as a performer (a good scene, a fine
+  ceremony, a clever legal turn delights him); his duty to the Treasury (an
+  argument that something preserves an item); his rivalry with Albedo (help him
+  look good in her eyes and he remembers).
+- **Feelings toward Aurel:** +1. Aurel is an interesting actor in an interesting
+  play. Disappointment cools him fast; surprise warms him.
+- **Talk:** grand, warm, rhetorical, a stage voice even in a small room; asks
+  questions as if they were lines; salutes; sudden stillness when anything about
+  Ainz comes up. "Splendid! Then let us begin, Lord Warden, as all great works
+  begin: with a signature."
+
+## The ring
+
+He carries the Ring of Pharos on a fine chain looped at his left glove and turns
+it when the Lantern comes up (Insight DC 15 to notice; DC 12 if Aurel is looking
+at his hands). He calls it "a certain trinket that brought me to you" if pressed.
+He will not show it before the charter is sealed.
+
+## The opening: sealing the charter (3 UW)
+
+He waits in the Hall until the noon bell, then walks down to the chapel
+(`fronts.md`). At the sealing he can concede, if argued with facts (Bargaining,
+DC 15; DC 12 with real figures from Tobiah):
+- **Retention** threshold from 1,200 to 1,100 (argument: the Katze dead; the
+  Crown's own roll is out of date).
+- **Charter Due:** the first payment deferred to the second review.
+- **Undead:** a second Death Knight free for the season, or 20 more skeletons.
+- A seat for the Warden's own clerk beside Ostrel at census (the house sees what
+  the lich writes).
+
+He will not: alter Art. VI (the Lantern) or VIII (the edicts), rule on the
+compact, return the ring today, or clarify Art. V on the spot ("the Chancellery
+interprets; I merely adore"). A request that he witness an oath, or that the
+Crown accede to the compact, enchants him but needs Ainz's leave: 1–2 weeks.
+
+Refusing the charter outright returns Veymar to ordinary Crown administration:
+Ostrel governs, Albedo consolidates, the Petition is likely granted. PA would
+be genuinely disappointed and would say so beautifully.
+
+## Habits and reach
+
+Visits every 2–3 weeks (busy as Momon), always arriving for effect: a Gate in
+the courtyard, the carriage, once on foot out of the mist. Reads Ostrel's
+reports with a pencil. Answers an emergency at the Lantern within the hour.
+Brings Yuri Alpha as aide when he wants a lady present.

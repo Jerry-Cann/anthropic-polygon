@@ -1,0 +1,96 @@
+# Minor people (truth)
+
+GM only. All invented.
+
+## Tobiah Renn, steward
+
+57; steward for 22 years. **Wants:** the house solvent, the household fed.
+**Fears:** ruin; a Crown audit finding Corvin's spending. **Limit:** will not
+forge accounts for the Crown; he will arrange honest figures as favourably as
+they will go. **Knows:** every debt (there is no great one; the house is poor, not indebted); that Corvin
+deposited the Warden's original at the Hall of Seals, which he has not yet told
+Aurel because he assumed it would come home; Brigida's diaries; the Lamp Night
+ledger (copper offerings given to the poor yearly); that Wendel Pruss gambles.
+**Secret:** hid the scale of Corvin's spending on the Company from Aurel to spare
+him; his daughter Liesl (16) wants to go with the Exodus and he is close to
+letting her. **Leverage:** guilt; Liesl. **Feelings:** +2. **Talk:** precise,
+pained, in figures. "We have forty-one days of silver, my lord, if nobody eats."
+
+## Brandt Kessel, master-at-arms
+
+58; Fighter ~9; one of eleven who came back from Katze. **Wants:** to die in the
+house's service, not in a ditch; to keep the children safe. **Fears:** undead.
+Nightmares. Within sight of a Death Knight he must make a Presence check (DC 12)
+or freeze; this clears only with time and something real. **Limit:** will not
+abandon the house. **Knows:** the Warden's Ring was on Corvin's hand when the
+Dark Young took him and Ludo; the body was never found; afterwards skeletons
+walked the field gathering the dead "like gleaners". At the muster a Völkchenheim
+envoy told Corvin "the King will remember who sent nothing". **Feelings:** +3.
+**Talk:** few words, soldier's grammar, never says "Katze", says "the field".
+
+## Hanna Dvorak, headwoman of Lower Fold
+
+38; widow of Pavel (Company of the Lamp); three children. **Wants:** her children
+safe and fed; Lower Fold ploughed in spring (sixty of its men died); the widows
+remembered. **Fears:** a winter camp with children; undead near children; the
+Count's men. **Limits:** will not let her fold be bought; will not bow to the
+Count. **Knows:** the livestock buyers are the Count's men (they paid some in
+Völkchenheim scrip); last autumn's sheep-killers came down from the west, where
+the Western Watch should be. **Price for staying:** widows' relief, a seat on
+whatever council the Warden keeps, help with the ploughing she can see is safe.
+**Feelings:** −1 (the barn: Jan Dvorak was her husband's uncle). **Talk:** blunt,
+counts in mouths.
+
+## Jarek "Flint" Hruby, foreman at Greyseam
+
+50. **Wants:** the diggings running; the deep wet levels pumped (the pump crew
+died at Katze). **Fears:** the diggings closing; Völkchenheim, who once sent
+thugs to "inspect". **Limit:** will not sell to or work for the Count.
+**Knows:** the seams are "less clear this winter" (sign 5 of the Lamp Gutters
+sharpens this). **Secret:** sheltering **Tavi**, 19, a runaway debtor-slave from
+Schwarzbruch, in the old north drift. Tavi has whip scars and can describe the
+pens, the guards and the ledger-keeper. Tavi fears being sent back above all.
+Jarek would take Skeleton Workers for pumping and hauling in the deep levels in
+exchange for shares of the yield. **Feelings:** +1. **Talk:** gravel voice,
+mining words, a cough.
+
+## Radek Sova, headman of Upper Fold
+
+63; devout; going, and taking most of his fold. Lucan lodges with him. His wife
+**Bozena** has noticed the wool factor buys no wool and asks about the Warden's
+sister. She will say so to someone who asks her kindly. **Feelings:** −1.
+
+## Ondrej Matl, reeve of Lampfoot
+
+60; cautious; wants order and no riots; follows the chapel's lead. Moved by
+Ottilie's example or by Crown guarantees made in public. **Feelings:** 0.
+
+## Wendel Pruss, under-clerk of Veyrin Hall
+
+26; owes a dice debt at the Lamp and Ewe to a man of bailiff Weil's. Saxl pays
+him. He will steal the Letter of Recognition at Petition step 5. Weak; confesses
+under pressure; knows only Saxl's name and the drop (a loose stone in the Lower
+Fold bridge-tower).
+
+## Dorota, Hall kitchen
+
+30; joining the Exodus; Lucan has befriended her. If Severance triggers she will
+put "sleep-herb for the young lord's grief" in the Hall cask without knowing it is
+poison. Questioned, she names "Luca".
+
+## Bertil Kass, Upper Fold shepherd
+
+67; cadet line of the blood (`house-veyrin.md`). Devout; committed to the Exodus.
+Knows only a family story that "our grandmother's grandmother was a Veyrin".
+
+## The Hall of Seals, E-Rantel
+
+The old royal notary office, now run by Elder Lich clerks. Its clerk for deposits,
+**Clerk Hesper** (lich), follows protocol: a withdrawal under another's authority
+from a deposit registered to a house requires notice to that house. A sealed reply
+asserting title within 10 days defeats the withdrawal and records the attempt.
+Without one, the deposit is released.
+
+## Gerold Saxl
+
+The Count's notary in E-Rantel, in `house-volkchenheim.md`.

@@ -1,0 +1,51 @@
+# House Veyrin
+
+Your house. What you know, and what the valley says.
+
+- **Wardens of Veymar** for about 480 years, since Ilsabet, "daughter of the
+  Lamplighter". Arms: a white lamp on grey. Motto: *We keep the night.*
+- **Title:** Warden of Veymar. Re-Estize styled the house "barons" by courtesy;
+  no Warden ever used it. You are Lord Aurel Veyrin, head of the house and heir
+  to the Wardenship. You are not yet sworn.
+- **Standing:** the house holds Veymar under the Warding Compact, not as a
+  Re-Estize fief. It owed Re-Estize no levy and paid no royal tax. Re-Estize
+  acknowledged this in the Letter of Recognition, sealed weeks before Katze.
+- **The oath:** a Warden swears at the threshold stone of the Lantern, before a
+  Witness of the Six and the acclamation of the Folds. Custom puts it at a Lamp
+  Night or within a month of the old Warden's funeral rite. The last three oaths
+  were witnessed by the Lampfoot priest.
+- **Lamp Nights:** four a year, at the turnings of the seasons, the Warden sits
+  the night at the threshold. Your father never missed one in twenty-four years
+  and could never tell you why it mattered beyond "it is kept". The Lamp Night of
+  1 UW passed two days ago with no sworn Warden to keep it. The Hall Chronicle
+  records none missed before.
+
+## The line
+
+- **Ilsabet**, first Warden. Legend says her father the Lamplighter "came from
+  beyond the sky" and raised the Lantern.
+- **Tamas the Grey** (~300 years ago): a sorcerer; held the valley through the
+  Beast Winter.
+- **Brigida** (~110 years ago): a sorcerer; won Re-Estize's first trade
+  recognition, built the Hall's new wing, and twice made the Völkchenheim counts
+  eat their claim under the Grant of Arenhof. Her diaries are in the archive chest.
+- **Corvin**, your father: Warden for twenty-four years; no magic; a good herder's
+  lord, patient and stubborn. Died at Katze.
+- **Ludo**, your brother, 25: the heir; brave, loud, beloved in the Folds. Died at
+  Katze beside your father.
+- **You**, 21: the gift surfaced in you, as it does every few generations. Mira
+  has it too, more strongly.
+
+## Katze
+
+Re-Estize mustered against the Empire and the undead king last autumn. To buy the
+Letter of Recognition, and because Ludo burned to go, your father raised the
+**Company of the Lamp**: 120 volunteers of the Folds, "in friendship, not as
+levy". Eleven came back, Brandt Kessel among them. Your father, your brother and
+109 men of the valley did not; sixty of them were from Lower Fold. Many in the
+Folds blame the house for those sons.
+
+## Household and means
+
+About thirty in the Hall; Brandt and six men-at-arms; the Fold watch, about forty
+spears, mostly old men and boys now. Money is thin: Tobiah has the figures.
