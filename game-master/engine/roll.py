@@ -5,11 +5,11 @@ Every roll goes through this script and is appended to the game's rolls.log
 before the result is printed, so no number in the story is invented and no
 roll can be quietly retried.
 
-    python3 engine/roll.py <game> check --skill Rhetoric --mod 3 --dc 15 \
+    python engine/roll.py <game> check --skill Rhetoric --mod 3 --dc 15 \
         --stakes "win: the guild backs the levy / lose: they warn the chancellor"
-    python3 engine/roll.py <game> dice 2d6+1 --why "weekly event"
-    python3 engine/roll.py <game> log -n 10
-    python3 engine/roll.py <game> verify
+    python engine/roll.py <game> dice 2d6+1 --why "weekly event"
+    python engine/roll.py <game> log -n 10
+    python engine/roll.py <game> verify
 
 Standard library only.
 """

@@ -1,2 +1,6 @@
 .runtime/
 __pycache__/
+Books/
+.source-text/
+source-notes/
+likbez/

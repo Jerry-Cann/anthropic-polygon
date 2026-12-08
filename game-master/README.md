@@ -63,8 +63,8 @@ read, since you can change any of them. The short version:
 Check the dice any time:
 
 ```
-python3 engine/roll.py saltmarsh log -n 20     # recent rolls (hidden ones masked)
-python3 engine/roll.py saltmarsh verify        # has the log been touched?
+python engine/roll.py saltmarsh log -n 20     # recent rolls (hidden ones masked)
+python engine/roll.py saltmarsh verify        # has the log been touched?
 ```
 
 ## A game on disk
@@ -108,10 +108,18 @@ A game outgrows any single chat, so the chat is never the save file.
 ## Settings you may want to change
 
 - **Model.** [`.claude/settings.json`](.claude/settings.json) sets `sonnet`
-  for sessions started in this folder; delete that line to use your usual
-  default, or switch with `/model`. The two subagents (`world-builder`,
-  `world-turn`) run on Sonnet at high effort, set in
-  [`.claude/agents/`](.claude/agents).
+  for play in this folder; delete that line to use your usual default, or
+  switch with `/model`. Creating a game is the exception: `/new-game` and the
+  `world-builder` subagent ask for Opus 5.5 (`claude-opus-5-5`), because that
+  one pass fixes the world for the whole campaign. `world-turn` stays on
+  Sonnet at high effort. All set in [`.claude/agents/`](.claude/agents) and
+  the skill's front matter.
+- **Source material.** For a game set in an existing work, `/new-game` asks
+  where the reference files are and records them under "Source material" in
+  `game.md`. For the *Overlord* / *Valkyrie's Shadow* setting that is
+  [`likbez/`](likbez), three consolidated reference files; `likbez/`,
+  `source-notes/` and `.source-text/` are gitignored. The builder copies what it uses into the game's own
+  files, so play never needs the source in context.
 - **Status line.** The project sets its own, which replaces a personal one
   while you are in this folder. Delete the `statusLine` block to get yours
   back; the long-chat warning then stops working, nothing else does.
@@ -123,8 +131,8 @@ A game outgrows any single chat, so the chat is never the save file.
 - **Table rules.** [`CLAUDE.md`](CLAUDE.md) applies to every game. A rule you
   want for one game only goes under House rules in that game's `game.md`.
 
-On Windows, if `python3` is not a command, change it to `python` in
-`.claude/settings.json`.
+On Linux or macOS (including cloud sessions), if `python` is not a command,
+change it to `python3` in `.claude/settings.json` and in the commands in the docs.
 
 ## Playing from the Claude app (cloud sessions)
 
@@ -152,7 +160,7 @@ It works, with two differences from a laptop:
 ## Development
 
 ```
-python3 engine/test_engine.py
+python engine/test_engine.py
 ```
 
 runs the tests for the dice, the save commands and the hooks.

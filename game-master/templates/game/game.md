@@ -31,6 +31,14 @@ central pressure that makes this a story and not a tour.}}
 
 {{The kinds of trouble they asked for, in their words where possible.}}
 
+## Source material
+
+{{Only for games set in an existing work; delete this section otherwise.
+Name the files or folders (for example `likbez/`), which line of the source
+this game follows, and where it departs from it. These are
+for building and ruling the world: facts used from them are copied into
+`world/` and `secrets/`, so play does not depend on re-reading them.}}
+
 ## House rules
 
 Changes to `rules.md` or to the table rules agreed for this game, newest last,

@@ -38,7 +38,7 @@ Follow the steps in `rules.md`. In general:
 - **Roll for anything uncertain** with the game's dice, hidden, naming the
   actor and writing the stakes first:
 
-      python3 engine/roll.py <game> check --hidden --who "House Varn" --skill Sway --mod 3 --dc 14 \
+      python engine/roll.py <game> check --hidden --who "House Varn" --skill Sway --mod 3 --dc 14 \
           --stakes "win: the harbour board renews the toll (clock +1) / lose: the vote is put off"
 
   Use `dice` for event tables. Apply results as `rules.md` says. Do not

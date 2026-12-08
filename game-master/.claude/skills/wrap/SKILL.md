@@ -28,7 +28,7 @@ carries it.
      on them.
    - `index.md`: every line still true.
 
-4. **Snapshot** with `python3 engine/game.py save <game> -m "session N: <title>"`,
+4. **Snapshot** with `python engine/game.py save <game> -m "session N: <title>"`,
    and push if this session runs in a cloud container.
 
 5. **Sign off** to the player:

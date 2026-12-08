@@ -12,11 +12,11 @@ A new chat knows nothing about the game except what is on disk. This loads
 it. Paths are relative to the game-master folder.
 
 1. **Pick the game.** If none was named, or the name does not match a
-   folder, run `python3 engine/game.py list`, show the list, and ask which.
+   folder, run `python engine/game.py list`, show the list, and ask which.
 
 2. **Load it:**
 
-       python3 engine/game.py load <game> --session ${CLAUDE_SESSION_ID}
+       python engine/game.py load <game> --session ${CLAUDE_SESSION_ID}
 
    This marks the game as in play for this chat and prints the files to
    read, with anything that needs attention. If the session id above was not
@@ -47,5 +47,10 @@ it. Paths are relative to the game-master folder.
 
    If `state.md` shows session 0 with no scene yet, the game was created but
    never started: finish session zero with `/new-game` instead.
+
+If `game.md` has a "Source material" section, the source is for settling a
+canon fact that the game files do not hold: search it (`Grep`), do not read
+it through, and write what you find into `world/` or `secrets/` in the same
+turn so the files stay the record.
 
 From here the table rules in `CLAUDE.md` and the game's `rules.md` apply.

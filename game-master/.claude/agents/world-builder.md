@@ -2,7 +2,7 @@
 name: world-builder
 description: Builds the world for a new game during session zero. Writes factions, people, places, hidden agendas and hidden clocks into the game's world/ and secrets/ folders, and returns only what the player's character would know. Use from /new-game once game.md and rules.md are filled in.
 tools: Read, Write, Edit, Glob, Grep, Bash
-model: sonnet
+model: claude-opus-5-5
 effort: high
 ---
 
@@ -17,6 +17,30 @@ You are given a game folder (for example `games/ashfall`) and a brief. Start
 by reading `game.md` and `rules.md` in that folder, and the table rules in
 the project's `CLAUDE.md` (sections "Holding the line", "The world moves",
 "What the character knows" and "Memory").
+
+## Source material
+
+If `game.md` has a "Source material" section, the world is built on that
+work, and it is the reason you are running on a large model: use it.
+
+- Read every file the section names, in full, before designing anything. For
+  this repo that is normally the three reference files in `likbez/`
+  (characters and organizations, rules and setting, story summary and
+  timeline): about 50k tokens, so read them whole, in parallel. Do not read
+  `source-notes/` or `.source-text/`: they are abandoned, incomplete drafts.
+- The files tag facts `[LN]` (the light novels) or `[FIC]` (the fanfiction),
+  and have a section on where the two differ. `game.md` says which line this
+  game follows and where it departs from both; that ruling wins, and when
+  the sources disagree on something it does not cover, say which you chose in
+  the secrets file.
+- If something you need is not in the files, invent it in the same register
+  and mark it `(invented)` in the secrets file; do not present a recalled
+  detail as sourced. List any such gaps in your reply.
+- Canon figures keep their established wants, limits and power; do not
+  weaken them so the character can handle them. Make their reach and habits
+  concrete (who they send, how long they take, what they will not notice).
+- Copy what you use into `world/` and `secrets/`. The GM running the game
+  will not have the source in context, and the files must stand alone.
 
 ## What to build
 
@@ -79,7 +103,7 @@ Write several files per turn, with parallel Write calls, not one at a time:
 there are dozens of them and the player is waiting.
 
 Keep `index.md` lines to one line and `secrets/fronts.md` under about 150
-lines. Then run `python3 engine/game.py check <game>` from the game-master
+lines. Then run `python engine/game.py check <game>` from the game-master
 folder and fix what it reports about your files (warnings about unfilled
 placeholders in `state.md` are expected at this stage).
 

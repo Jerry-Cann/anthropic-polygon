@@ -31,7 +31,7 @@ noticing the join.
 
 3. **Snapshot:**
 
-       python3 engine/game.py save <game> -m "<one line: what happened since the last save>"
+       python engine/game.py save <game> -m "<one line: what happened since the last save>"
 
    Fix anything it reports as an error. For a file over its line budget,
    move detail out to where it belongs and run it again.

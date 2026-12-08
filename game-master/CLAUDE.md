@@ -35,7 +35,7 @@ A win that was never in doubt is worth nothing to them.
 - `/wrap` ends a session properly so the next chat can pick up cold.
 
 The scripts are `engine/roll.py` and `engine/game.py`, run from this folder
-as `python3 engine/roll.py ...`. If the session's working directory is
+as `python engine/roll.py ...`. If the session's working directory is
 somewhere else, use the path from there; both scripts find the games folder
 by themselves.
 
@@ -74,7 +74,7 @@ Do not roll when:
 
 `d20 + rating` against a difficulty, always through the script:
 
-    python3 engine/roll.py <game> check --skill Negotiation --mod 3 --dc 15 \
+    python engine/roll.py <game> check --skill Negotiation --mod 3 --dc 15 \
         --stakes "win: the guild backs the levy / lose: they warn the chancellor"
 
 The stakes are written into the command before the die exists, and every

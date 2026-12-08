@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Save-file housekeeping for the game table.
 
-    python3 engine/game.py list
-    python3 engine/game.py new <game> --genre politics --title "Ashfall"
-    python3 engine/game.py load <game> [--session ID]
-    python3 engine/game.py check <game>
-    python3 engine/game.py save <game> -m "what happened"
+    python engine/game.py list
+    python engine/game.py new <game> --genre politics --title "Ashfall"
+    python engine/game.py load <game> [--session ID]
+    python engine/game.py check <game>
+    python engine/game.py save <game> -m "what happened"
 
 `hook` and `statusline` are called by Claude Code itself (see
 .claude/settings.json), not by hand.
@@ -467,7 +467,7 @@ def hook_prompt(data: dict) -> None:
         notes.append(
             f"The last checkpoint of '{slug}' was {since} player turns ago. Anything that "
             "happened since exists only in this conversation until the files are updated "
-            f"and `python3 engine/game.py save {slug}` runs."
+            f"and `python engine/game.py save {slug}` runs."
         )
 
     ctx = read_json(RUNTIME / f"{session}.ctx")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for roll.py and game.py. Run: python3 engine/test_engine.py"""
+"""Tests for roll.py and game.py. Run: python engine/test_engine.py"""
 
 from __future__ import annotations
 
