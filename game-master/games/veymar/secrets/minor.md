@@ -15,6 +15,8 @@ ledger (copper offerings given to the poor yearly); that Wendel Pruss gambles.
 him; his daughter Liesl (16) wants to go with the Exodus and he is close to
 letting her. **Leverage:** guilt; Liesl. **Feelings:** +2. **Talk:** precise,
 pained, in figures. "We have forty-one days of silver, my lord, if nobody eats."
+**Ratings (as agent):** Stewardship 4, Bargaining 2 (haggles with dealers and
+carters; no courtier), Insight 1, others 0.
 
 ## Brandt Kessel, master-at-arms
 

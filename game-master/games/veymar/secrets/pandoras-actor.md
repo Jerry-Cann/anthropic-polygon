@@ -40,8 +40,13 @@ someone else. No mortal in Veymar has heard of him.
 - **Knows:** the ring is the guild ring of "Pharos", maker "Veymaar", inscription
   灯台守 ("lighthouse keeper", which he can read); the tower is probably a guild
   base; the bloodline probably matters; Mira visits the threshold at night (from
-  the watcher). Does not know: the oath credential, the vigil, the bowl, the alert
-  mode, Hollin, Lucan.
+  the watcher). Does not know: the oath credential, the alert mode, Hollin, Lucan.
+  **From 3 UW he has read the Warden's original (Arts. 6–9):** he knows the text
+  of the Lamp Nights and the bowl's "gold of the sky-folk" (he suspects YGGDRASIL
+  coin, not yet the mechanism), Art. 6 succession in the blood within the valley,
+  and Art. 8 accession, which enchants him. He read the seal's 灯台守.
+- **Feelings toward Aurel: +2** from 3 UW (stayed with his dead; asked for the
+  original instead of signing blind; gave PA a scene).
 - **Leverage over him:** his vanity as a performer (a good scene, a fine
   ceremony, a clever legal turn delights him); his duty to the Treasury (an
   argument that something preserves an item); his rivalry with Albedo (help him
@@ -87,3 +92,11 @@ Visits every 2–3 weeks (busy as Momon), always arriving for effect: a Gate in
 the courtyard, the carriage, once on foot out of the mist. Reads Ostrel's
 reports with a pencil. Answers an emergency at the Lantern within the hour.
 Brings Yuri Alpha as aide when he wants a lady present.
+
+## Sealing, 3 UW: what was settled (keep consistent)
+
+Granted: Retention 1,100 (critical); house clerk at census; Guild books and
+reagents. Carried to Ainz: Art. 8 accession; a sorcerer tutor for the Veyrin
+blood (Ainz likely interested, since he suspects the blood is the key; he would
+lend a Nazarick caster only for a visit, not residence, and only after PA
+reports on the boy). Refused: Art. VIII edits; writs from PA; building the hall.

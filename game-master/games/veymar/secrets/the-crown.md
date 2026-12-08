@@ -153,3 +153,13 @@ disguise, or if Ostrel's census turns up a "wool factor" with no wool.
   and 20 Skeleton Workers (arriving 6 UW) come free.
 - Death Knight: level 35, DR 105; can project fear on those without mental wards;
   slain humanoids rise as Squire Zombies [LN][FIC].
+
+## Where the 1,200 came from (fixed 3 UW, before tested)
+
+The Chancellery took Veymar's population from the house's own tithe roll, lodged
+at the Hall of Seals with Corvin's petition last summer: **1,752 souls**, counted
+at Midsummer before the muster. It set Retention at about seven in ten of that,
+the standard probationary ratio, rounded to 1,200. The roll includes the 120 men
+of the Company of the Lamp (109 dead). Applied to today's ~1,640 the same ratio
+gives ~1,150. This is a fact-based argument PA accepts as sound (DC 12 with
+Tobiah's figures, per `pandoras-actor.md`).

@@ -35,3 +35,11 @@ oath of good administration to the Crown". No oath of homage is mentioned.
   edicts on transit**, apply within the domain save as this charter provides.
 
 First review: **close of Lower Wind Month** (30 LW), about twelve weeks away.
+
+## Sealed 3 UW, with amendments
+
+Sealed with Aurel's own signet and his oath of good administration. Amended:
+Retention **1,100**; a house clerk sits beside the Assessor at the census; copies
+of the E-Rantel Magic Caster Guild's theory and spell treatises and a first stock
+of reagents sent for the term; **20 more Skeleton Workers** free for the first
+season (40 in all). Art. VIII unchanged.

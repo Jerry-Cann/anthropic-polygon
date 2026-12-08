@@ -54,11 +54,16 @@ elders' marks, the Witness's seal of the Six.
 
 ## Where the originals are
 
-- **Warden's original:** deposited by Corvin at the Hall of Seals in E-Rantel
+- **Warden's original:** NOW (3 UW) withdrawn by PA via Gate on Tobiah's receipt
+  and back in Aurel's hands at Veyrin Hall; Aurel and PA have read Arts. 6–9.
+  Formerly deposited by Corvin at the Hall of Seals in E-Rantel
   (the old royal notary office, now run by Elder Lich clerks under the
   Chancellery) as part of his petition for the Letter of Recognition. Filed as
   "the Veyrin deposit". Saxl wants it withdrawn by forged authority and burned
-  (`fronts.md`, Petition step 3). Tobiah knows it is there; Aurel does not.
+  (`fronts.md`, Petition step 3). Tobiah knows it is there; Aurel learned it 3 UW (PA present). **Tobiah holds the
+  Hall of Seals deposit receipt** (sealed by the old royal notaries): withdrawal
+  is by the depositor's house on presentation of it, so the house can withdraw
+  first, and the receipt exposes any forged authority Saxl shows.
 - **Folds' original:** in the reliquary of the Lampfoot chapel, kept by Father
   Matthias for the Folds. He means to carry it to the Theocracy as proof of
   Arts. 4–5. If it leaves, Veymar's best physical evidence leaves with it.

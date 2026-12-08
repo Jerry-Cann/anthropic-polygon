@@ -53,9 +53,11 @@ Reason: debt, ambition, fear of exposure (`house-volkchenheim.md`).
   Crown takes a tithe of bodies at the review". Rumour reaches the Hall ~8 UW;
   Exodus +1 when it lands.
 - 3: Petition filed; Saxl shows forged authority to withdraw the "Veyrin
-  deposit" (Warden's original compact) from the Hall of Seals. Sign: the Hall of
-  Seals clerk writes asking Veyrin Hall to confirm (arrives 4 days later). If
-  unanswered within 10 days the original goes to Saxl and is burned.
+  deposit". **Changed 3 UW: the deposit is already withdrawn by the Commissioner.**
+  The lich clerk records "withdrawal requested on authority of House Veyrin;
+  deposit previously withdrawn by the Royal Commissioner 3 UW; irregularity
+  noted" and copies it to Ostrel, who mentions it in his next report and to Aurel.
+  Saxl's forgery is now on a Crown form (an opening for Aurel).
 - 4: Harrowgate toll doubled; lampstone carts held "for inspection". Income stops.
 - 5: Wendel Pruss (Hall under-clerk) steals the Letter of Recognition. Sign: the
   archive chest relocked wrong; Pruss clears a dice debt at the Lamp and Ewe.
@@ -124,15 +126,12 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 
 ## Coming up
 
-- **3 UW**: Requiem at Lampfoot; Matthias names 21 UW at its close. Black
-  carriage (Soul Eaters, Death Knight walking beside) seen at Lower Fold at first
-  light; reaches Veyrin Hall at the third bell, mid-Requiem. PA waits until the
-  noon bell, then walks down to the chapel with Yuri Alpha and the Death Knight:
-  Exodus +1, Standing −1. Charter sealing and what PA can concede:
-  `pandoras-actor.md`. PA leaves at dusk; Ostrel and the Death Knight stay.
+- **3 UW** (done): Requiem; 21 UW named; Aurel stayed, so PA waited in the Hall
+  (no walk-down, no Exodus tick). Charter sealed with amendments
+  (`pandoras-actor.md`). PA leaves at dusk; Ostrel and the Death Knight stay.
 - 4 UW: census begins at Lampfoot; Lower Fold 8–10, Greyseam 11–12, Upper Fold
   13–15 (Radek's herders hide three households; Ostrel reports "concealment").
-- 5 UW: Völkchenheim buyers at Lower Fold. 6 UW: 20 Skeleton Workers arrive.
+- 5 UW: Völkchenheim buyers at Lower Fold. 6 UW: 40 Skeleton Workers arrive (20 + 20 agreed at sealing).
 - 6 UW: Ludmila overtakes Bohdan's caravan in her mountains, turns few back
   (canon). Rumour reaches Veymar ~12 UW, wrong in one detail ("she killed the
   priest"). ~15 UW: Ludmila in E-Rantel, meets Momon (PA), Truesight noticed.
@@ -144,15 +143,9 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   (canon); news reaches Veymar ~5 days later. Lower Water: Ludmila investigates
   Völkchenheim; the Southern League forms (canon, unless changed).
 
-## Session 2 notes
-
-- 3 UW: Aurel stayed to the Requiem's close and sent Tobiah with courtesies. PA,
-  received with hospitality and told the Warden will not leave his dead, is
-  charmed ("a lord who keeps his vigil!") and waits in the solar instead of
-  walking down at noon: no Exodus +1 / Standing -1 from the walk-down. The
-  Requiem closed before noon. PA's feeling toward Aurel stays +1 (a good first
-  impression, not yet a surprise).
-
 ## Clues handed out
 
 <!-- Which clue was given, when, how. -->
+- Truth 1 (ring with PA): **revealed outright** 3 UW after sealing, as PA promised.
+  Aurel does not yet know it is the Lantern's key, only the house's ring.
+- Truth 2: Art. 7 text (Warden's original) read 3 UW.

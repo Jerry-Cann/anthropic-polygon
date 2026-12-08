@@ -22,8 +22,9 @@ where it differs, is in `secrets/`.
 - [Ondrej Matl](world/lampfoot.md): reeve of Lampfoot. Cautious; leans the way the chapel leans.
 - [Radek Sova](world/upper-fold.md): headman of Upper Fold. Devout; means to go.
 - [Luca the wool factor](world/luca-wool-factor.md): Re-Estize wool buyer wintering at Upper Fold. A stranger.
-- [Assessor Ostrel](world/ostrel.md): Elder Lich of the Chancellery, named Resident Assessor. Arrives today.
-- [Pandora's Actor](world/pandoras-actor.md): Royal Commissioner for Veymar, named in the Crown's letter. Unknown; your patron on paper.
+- [Assessor Ostrel](world/ostrel.md): Elder Lich of the Chancellery, Resident Assessor. Lives at the Hall; counts everything; reports every 7th day.
+- [Pandora's Actor](world/pandoras-actor.md): Royal Commissioner for Veymar; egg-faced, theatrical, a level of power you can't measure. Sealed your charter generously; holds your father's ring in trust.
+- Yuri Alpha: the Commissioner's aide, a maid in armoured gauntlets and spectacles. Kind to Mira.
 - [Albedo](world/albedo.md): Prime Minister of the Sorcerous Kingdom. Unknown; her office will read every report.
 - [Ainz Ooal Gown](world/ainz-ooal-gown.md): the Sorcerer King, victor of Katze. Has never heard your name.
 - [Momon, Nabe and the court](world/nazarick-court.md): E-Rantel's famous adventurers and the inhuman servants around the throne. Distant.
@@ -55,10 +56,10 @@ where it differs, is in `secrets/`.
 
 ## Things
 
-- [The Warding Compact](world/warding-compact.md): the ancient instrument by which your house holds Veymar. Your copy is incomplete.
+- [The Warding Compact](world/warding-compact.md): the ancient instrument by which your house holds Veymar. The Warden's original is back at the Hall.
 - [The Letter of Recognition](world/letter-of-recognition.md): Re-Estize's sealed acknowledgement of the compact, bought with the Company of the Lamp. In the Hall archive.
-- [The Charter of Veymar](world/charter-of-veymar.md): the Crown's probationary charter. Terms known; to be sealed today.
-- [The Warden's Ring](world/wardens-ring.md): the plain gold ring of the Wardens. Lost at Katze with your father.
+- [The Charter of Veymar](world/charter-of-veymar.md): the Crown's probationary charter. Sealed 3 UW with amendments.
+- [The Warden's Ring](world/wardens-ring.md): the plain gold ring of the Wardens. Held in trust by the Commissioner.
 - [The confluence](world/the-confluence.md): the odd behaviour of mana in the valley. Yours to feel; nobody's to explain.
 - [Lampstone](world/lampstone.md): the pale crystal of Greyseam, prized by enchanters. The Hold's chief cash.
 - [The transit edicts](world/transit-edicts.md): the Crown's law against leaving the kingdom without a writ. Read at Lampfoot cross yesterday.

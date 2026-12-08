@@ -11,8 +11,15 @@ twelve elders; and the Holy See of the Six, by its Witness.
 ## Originals and copies
 
 - **Three originals** were sealed: the Warden's, the Folds', and the Witness's.
-- **Warden's original:** in the Hall's archive chest, as far as you know. You have
-  not opened the chest since the news of Katze.
+- **Warden's original:** not in the archive chest (3 UW): only an empty oilcloth
+  wrapper tagged "Warden's original" in your father's hand. Tobiah says Corvin
+  lodged it last summer at the **Hall of Seals in E-Rantel** (the old royal notary
+  office, now run by the Chancellery's lich clerks) with the petition for the
+  Letter of Recognition, filed as "the Veyrin deposit". **3 UW: the Commissioner
+  fetched it by a gate of black air on presentation of Tobiah's receipt; it is
+  now back in your hands at Veyrin Hall.** Seals: the Lamplighter's (a lamp, with
+  the foreign letters of the ring and relief), twelve elders' marks, and the seal
+  of the Six for the Witness, "Brother Aurelius, envoy of the Holy See".
 - **Folds' original:** in the reliquary of the Lampfoot chapel, kept by the priest
   for the Folds.
 - **Witness's original:** in the Holy City.
@@ -38,6 +45,19 @@ twelve elders; and the Holy See of the Six, by its Witness.
   send a Witness once in each generation to see the Lamp kept. While the Lamp is
   kept, the Holy See shall not claim the valley nor raise hand against the Warden's
   house. The faithful of the Folds shall have sanctuary beyond the pass.
+
+## Articles 6–9 (read from the Warden's original, 3 UW)
+
+- **6. Succession.** The Wardenship passes in the blood of the Lamplighter, to the
+  eldest of the blood **within the valley** who will swear.
+- **7. The Lamp Nights.** The Warden shall keep the Lamp in its nights, the four
+  turnings of the year at the least, and feed the Lamp's bowl with such gold of
+  the sky-folk as comes to hand.
+- **8. Accession.** Any Power that holds the lands about the valley may accede to
+  this compact by sealing it before the Warden and the Folds, and shall then stand
+  as the Holy See in the rights and duties of Witness.
+- **9. Breach.** Should the Warden fail the Lamp, or any party break this compact,
+  the others are released from it.
 
 ## Why it matters now
 
