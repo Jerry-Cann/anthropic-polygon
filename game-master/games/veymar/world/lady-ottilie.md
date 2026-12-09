@@ -18,3 +18,8 @@ married your father at nineteen.
   not tell the widows. She wants a promise from **the Crown**, not from you, that
   the valley's churchyard dead stay in the ground. Until then she says nothing
   either way about the twenty-first.
+- **5 UW, linen room:** told you Völkchenheim pushed the Company in council. Vowed as
+  Lady of the house that no one takes Mira against her will. You told her
+  everything (Lucan, Hollin, the offer, your letter). She will refuse any fostering
+  offer. Furious with Hollin. Frightened that you showed Mira to the Crown.
+  Still undecided about the 21st for herself.

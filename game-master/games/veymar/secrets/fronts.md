@@ -21,7 +21,8 @@ reaching a fold, a Völkchenheim rumour landing). What rolls it back:
   Fold herders selling ewes.
 - 3: Lower Fold widows commit. Hanna's neighbours sell cows to Völkchenheim buyers.
 - 4: Lampfoot chapel families. Bell rung at dusk for "the travellers' vigil".
-  **Lady Ottilie and Mira are committed from 4 up** unless Ottilie is turned.
+  ~~Ottilie and Mira committed from 4 up~~: Ottilie turned against the offer 5 UW;
+  neither counts at step 4. Ottilie herself still undecided (`lady-ottilie.md`).
 - 5: Hall servants, outlying farms. Two Hall maids give notice; linen missing.
 - 6–8: panic tier, reachable only through fear events. Greyseam wavers.
 After departure: camp attrition 1d6 deaths/week (`--hidden`); some return if given
@@ -115,6 +116,10 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   Matthias preaches it as a sign unless Aurel explains first: fear event).
   Ostrel's report includes the flare as "irregularity, unclassified".
 - **~8 UW:** Völkchenheim "tithe of bodies" rumour reaches the Hall (Exodus +1).
+  **Landed early, 5 UW**, via Ottilie (Marta Kral, Lower Fold). The +1 falls at the
+  7 UW world turn unless it is refuted in Lower Fold before then by someone the
+  fold believes (Aurel in person, Hanna, or Ostrel on the record). Ottilie's word
+  alone (6 UW, with the bread) does not do it: the fold sees her linen.
   No fostering offer (Hollin withholds it, per Aurel). Matthias's silence ends.
 - **Lucan, if not named:** ~9 UW herder note to Hollin asking why; ~10 UW comes
   to the Hall kitchen door with cheese, talks to Dorota (Exodus, Hall cook): she
@@ -154,4 +159,5 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 - T3 Hollin/Lucan: fully revealed 4 UW (Hollin turned, names given).
 - T4 Player descent: Chronicle "Lamp's lessons" (3 UW); Hollin's god-kin (4 UW).
 - Gate credential: Mira's three notes (5 UW); Aurel deduced ring, blood, oath. Correct.
-- T5 Völkchenheim: none yet (PA's "very attentive" hint only).
+- T5 Völkchenheim: Ottilie 5 UW (Count pushed the Company in council; buyers came
+  through Harrowgate). PA's "very attentive" hint.

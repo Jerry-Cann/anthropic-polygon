@@ -53,3 +53,25 @@ either way and "keeps her own counsel about the twenty-first". She valued his
 not lying (Corvin used to). The fostering offer (8 UW) now lands on readier
 ground: if no Crown promise for the graves exists by then, she accepts it at
 once (Severance step 3 needs no further push).
+
+## 5 UW, the linen room
+
+Aurel asked if she would let anyone take Mira against her will, then said plainly
+Mira's gift is no curse and he will never put her "in a golden cage to breed
+pedigreed children". Landed hard: she was the one who silenced Mira at six. She
+**will not send Mira anywhere against Mira's will** (fixed). She still wants Mira
+away from the undead and is still sorting linen. Has told Aurel of Völkchenheim
+in council. Waiting to hear who asked for Mira.
+Then Aurel told her everything: Lucan and the squires, Hollin the Witness, the
+fostering offer as a Windflower operation, his letter to the Commissioner naming
+Mira's Talent. **The offer is dead to her** (the lever worked): she will refuse it if
+it ever comes. She is **no longer counted toward the Exodus from step 4**; whether she
+herself goes on the 21st is still open (moves: the Crown's graves promise, or
+Aurel asking her to stay as Lady of the Hall). Furious with Hollin (wants him out
+of the Hall and away from Mira). Frightened by the letter ("you have shown her to
+them") but grants it was the lesser danger. Feelings toward Aurel +2, steadier.
+On Hollin: told he is turned, sentenced to service, and was ready to carry the
+letter to the Commissioner himself. As a woman of the Six she recognises penance
+(confessed to Matthias, a sentence served). **Working peace:** courtesy at table, no
+public breach; not forgiveness. Her condition: Mira's lessons only with someone else
+in the room, door open. She means to speak to Hollin herself once.

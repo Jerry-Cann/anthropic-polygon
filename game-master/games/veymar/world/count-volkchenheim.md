@@ -13,3 +13,8 @@ Your neighbour, 56.
   nothing". Brandt and Tobiah both heard it.
 - Rumour: he swore to the Sorcerer King on the first day.
 - Calls you "young Veyrin" to your face.
+- **5 UW, Ottilie:** your father told her (not you or Ludo) that Count Ottokar
+  pushed for the Company of the Lamp in the royal council last summer. Corvin
+  volunteered it to buy the Letter of Recognition and to take that argument away
+  from the Count. Ottilie's guess about the cattle buyers: nothing comes up the
+  gorge road unseen by the Count's toll at Harrowgate.

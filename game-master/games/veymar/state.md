@@ -11,10 +11,11 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-5 UW, near noon, Hollin's tower room with Mira and Hollin, after her lesson. Mira
-has drawn the threshold (see world/the-lantern.md); Aurel read the three notes as
-ring, blood, oath. Hollin has given the oath's words and who may Witness
-(world/house-veyrin.md). The Death Knight is back late tonight. Greyseam 6 UW.
+5 UW, early afternoon, the Hall. Ottilie has heard everything and agreed a working
+peace with Hollin (Mira's lessons only with someone else present, door open); she
+speaks to Hollin alone tonight. She goes to Lower Fold with bread at dawn 6 UW and
+will say the Warden calls the "tithe of bodies" a lie. Wendel Pruss has just come
+back with the census ledger. Death Knight back late tonight; Greyseam 6 UW.
 
 ## Character
 
@@ -64,7 +65,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **Reliable: [Tobiah Renn](world/tobiah-renn.md).** Gave the full reckoning 4 UW (the Company cost ~3 years' lampstone).
 - **[Father Matthias Orlík](world/father-matthias.md):** warmer since 4 UW. Agreed oath terms (below); silent on Lucan until 8 UW, on condition the three are not handed to the lich or the undead.
-- **[Lady Ottilie](world/lady-ottilie.md):** knows from you that the Katze dead were not left in peace; keeps it from the widows. Wants a promise for the churchyard **from the Crown**; keeps her own counsel on the 21st. You told her "the chapel is safe" (your word, not the Crown's).
+- **[Lady Ottilie](world/lady-ottilie.md):** 5 UW: told everything (Lucan, Hollin, offer, letter); vowed no one takes Mira against her will; will refuse the offer; furious with Hollin; still undecided on the 21st. Knows from you that the Katze dead were not left in peace; keeps it from the widows. Wants a promise for the churchyard **from the Crown**; keeps her own counsel on the 21st. You told her "the chapel is safe" (your word, not the Crown's).
 - **[Mira](world/mira-veyrin.md):** told you her Talent. Promise: you won't tell Ottilie, and won't let anyone take her. She climbs to the threshold at night (Hollin told you; you haven't raised it with her). 5 UW: told her everything (Lucan, Hollin); she is confined to the Hall, spur included, until Lucan is dealt with, and is to report any sight of him (she saw his disguise at the Requiem). She confessed the night climbs.
 - **[Brandt Kessel](world/brandt-kessel.md):** told you what he saw at Katze. Walks the Death Knight to Greyseam with you at dawn 5 UW.
 - **[Magister Hollin](world/edric-hollin.md):** confessed and turned 4 UW; sentenced privately to redeem himself in your service. Knows the ring is with the Commissioner and has not told the south. Will withhold the 8 UW wardship offer.
@@ -75,8 +76,9 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Oath plan (5 UW):** swear as Warden with **Matthias as Witness** before the Crown
   accedes under Art. 8, wearing the ring if the Commissioner returns it in time;
   if the Commissioner insists on being present, ask him to watch invisibly (Mira
-  would see him). Hollin's cautions: the Commissioner may want to stand at the
-  stone; Matthias has not been told where the ring has been.
+  would see him). Hollin's caution: the Commissioner may want to stand at the
+  stone. (Matthias already assumes the ring was lost with the dead at Katze; not an
+  obstacle to his terms.)
 
 - **Letter to the Commissioner (sealed 4 UW night, Aurel's signet):** names Lucan,
   Pavo and Sten at Radek's as Holy See agents after Mira, and the triggers Hollin
@@ -102,6 +104,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **The Lamp:** thinning faster weekly since midwinter (Mira: "a month, maybe two").
 
 ## Open threads
+
+- **"Tithe of bodies" rumour** in Lower Fold (5 UW): strangers from the gorge road buying cattle at half price. Ottilie suspects Völkchenheim (Harrowgate sees every purse); the Count pushed the Company in council (Corvin told her).
 
 - **The three:** "Luca" the wool factor = Lucan Ardel, Holy See agent ("Platinum"), with squires Pavo and Sten, at Radek's in Upper Fold. Mean to take Mira over the Stair (~Middle Wind); will act against you if the Commissioner stands at the threshold with you, or at once if they learn the ring is with the Crown. The census reaches Upper Fold mid-month and will record them.
 - **The tower flare (4 UW):** Lampfoot is talking ("the lamp-touched heir lost his temper again").

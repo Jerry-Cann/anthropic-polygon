@@ -13,3 +13,6 @@ Harrowgate.
 - Last autumn something came down from the west and killed forty sheep.
 - **Lately:** buyers from outside are expected, offering coin for livestock.
 - The Commissioner's carriage will come up the Gorge Road through Lower Fold.
+- **5 UW (Ottilie):** strangers "from down the gorge road" buying cattle at half
+  price; one told Widow Marta Kral the Crown will take "a tithe of bodies" by lot
+  at its review.

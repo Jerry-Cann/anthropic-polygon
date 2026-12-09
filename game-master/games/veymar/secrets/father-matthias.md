@@ -66,3 +66,9 @@ Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby; or a majority of household
 heads present). On the oath day he tells the flock that those who can wait for
 spring should wait at home: **Exodus −1 on the day, and the 21st becomes "those
 who will not wait"** (Upper Fold zealots mostly). Feelings toward Aurel +1.
+**The ring (ruled 5 UW, on the player's objection):** Matthias knows Corvin wore the
+ring always and that no body came home, and he has drawn the obvious conclusion:
+it was lost with the dead at Katze, so it is with the Crown or gone. He agreed his
+terms knowing that. A ring handed back to the rightful Warden does not by itself
+make the Lamp "a tool of the undead king" in his eyes; his terms (Art. 4 aloud,
+writs, chapel and graves) are what he witnesses on.
