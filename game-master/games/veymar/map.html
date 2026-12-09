@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map of Veymar</title>
+<meta name="claude:search" content="An illustrated winter map of a mountain valley from a fantasy campaign, drawn like a surveyor's chart from a lord's archive. Click villages, the sealed tower, passes and roads to read what is known about each. A second chart places the valley among its neighbours on the road to the capital. Also a campaign map, region map or atlas page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+/* VOICE occasion: a campaign handout, hushed winter atmosphere, precise like a survey
+   IDEA the Warden's survey chart from the Hall archive, inked over snow
+   PICTURE the valley SW to NE: river, folds, spur and Lantern, warding-stone ring, passes, gorge road
+   COLOUR snow ground, slate ink, ice-blue river, pine, one lantern gold for the tower and the selection
+   TYPE Alegreya SC for map lettering, Alegreya Sans for text
+   LAYOUT title across the top; map wide with the place notes beside it; region chart below; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f2,#0e151c);--ink:light-dark(#1d2a33,#dfe6ea);--mute:light-dark(#5b6a73,#93a3ad);--snow:light-dark(#fbfcfb,#17222c);--ridge:light-dark(#8c9aa3,#4a5a66);--ridge2:light-dark(#c4ced3,#2a3843);--river:light-dark(#6fa3c4,#3f7fa6);--pine:light-dark(#3d5a4a,#2f4a3d);--gold:light-dark(#c98a12,#f2b632);--line:light-dark(#d5dcdf,#26333d);--panel:light-dark(#ffffff,#131d26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(32px,4.4vw,48px)/1.05 "Alegreya SC",serif;letter-spacing:-.01em;margin:0}
+h2{font:700 26px/1.1 "Alegreya SC",serif;margin:0 0 6px}
+.lede{color:var(--mute);margin:8px 0 0;max-width:62ch}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px}
+.when{font:500 15px/1.4 "Alegreya Sans",sans-serif;color:var(--mute);text-align:right}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;margin-top:18px;align-items:start}
+.mapbox{background:var(--snow);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.mapbox svg{display:block;width:100%;height:auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;position:sticky;top:16px}
+.panel .kind{color:var(--mute);font-size:14px;margin:0 0 10px}
+.panel ul{margin:8px 0 0;padding-left:18px}
+.panel li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.chips button{font:500 14px/1 "Alegreya Sans",sans-serif;padding:10px 11px;min-height:40px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1408}
+.chips button:focus-visible,.pin:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+svg text{font-family:"Alegreya SC",serif;fill:var(--ink);paint-order:stroke;stroke:var(--snow);stroke-width:4px;stroke-linejoin:round}
+.pin{cursor:pointer}
+.pin .halo{fill:var(--gold);opacity:0}
+.pin.on .halo{opacity:.28}
+.pin:hover .halo{opacity:.18}
+.region{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+.region .mapbox svg{aspect-ratio:1000/520}
+.facts{margin:0;padding:0;list-style:none}
+.facts li{padding:8px 0;border-bottom:1px solid var(--line)}
+.facts b{font-weight:700}
+.note{color:var(--mute);font-size:14px;margin-top:12px}
+@keyframes glow{0%,100%{opacity:.35}50%{opacity:.75}}
+.lamp{animation:glow 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.lamp{animation:none}}
+@media(max-width:900px){.grid,.region{grid-template-columns:minmax(0,1fr)}.panel{position:static}.when{text-align:left}}
+</style>
+</head>
+<body>
+<main class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>The Hold of Veymar</h1>
+      <p class="lede">A high valley running south-west to north-east, closed by mountains on three sides and by a gorge on the fourth. Click any place on the chart.</p>
+    </div>
+    <div class="when">Upper Wind Month, 0 CE<br>deep winter, snow on the valley floor</div>
+  </div>
+
+  <div class="grid">
+    <div class="mapbox"><svg id="map" viewBox="0 0 1000 700" role="img" aria-label="Map of the valley of Veymar"></svg></div>
+    <aside class="panel" aria-live="polite">
+      <h2 id="pt">The Lantern</h2>
+      <p class="kind" id="pk"></p>
+      <div id="pb"></div>
+      <div class="chips" id="chips"></div>
+    </aside>
+  </div>
+
+  <div class="region">
+    <div class="mapbox"><svg id="reg" viewBox="0 0 1000 520" role="img" aria-label="Veymar among its neighbours"></svg></div>
+    <aside class="panel">
+      <h2>Beyond the gorge</h2>
+      <ul class="facts">
+        <li><b>Harrowgate</b>: half a day from Lower Fold. The Count's toll-gate; every cart of stone and wool passes it.</li>
+        <li><b>E-Rantel</b>: two days' ride by the Gorge Road. The capital, with the Chancellery, the Hall of Seals and the Commissioner's office.</li>
+        <li><b>Burg Völkchenheim</b>: a day's ride north-east of the gorge.</li>
+        <li><b>Warden's Vale</b>: about two days east along the foothill Marches path. Baroness Ludmila.</li>
+        <li><b>The Priory of the Witness</b>: two days beyond the Witness Pass, in the Theocracy. Pass shut until spring.</li>
+      </ul>
+      <p class="note">Distances are your household's reckoning; positions outside the valley are approximate.</p>
+    </aside>
+  </div>
+</div></main>
+<script>
+{
+const P=[
+ {id:"lantern",n:"The Lantern",k:"Sealed tower on the spur",x:540,y:330,
+  b:["A slender seamless tower about sixty metres high, no door, no window but the dark glass cupola. Five hundred years old or more.","Three hundred steps climb the spur from behind Lampfoot chapel.","The threshold stone, where Wardens swear; above it the relief of a lamp and a ringed hand; the bowl beside it.","Your reading: the gate answers to ring, blood and oath. The cupola has glimmered at dusk since the 7th."]},
+ {id:"hall",n:"Veyrin Hall",k:"Your house",x:470,y:372,
+  b:["Fortified manor of grey stone on a knoll at the edge of Lampfoot, under the spur.","Household of about thirty; six men-at-arms under Brandt; the archive chest.","Ostrel lives here, and the Death Knight stands at the courtyard well."]},
+ {id:"lampfoot",n:"Lampfoot",k:"Market village, about 520 people",x:520,y:398,
+  b:["Where the Veyna bends at the foot of the spur.","The chapel of the Six, with the Folds' original of the Compact; Father Matthias's house beside it.","Lampfoot cross, where edicts are read; the Lamp and Ewe; the mill, the tannery, the smithy building handcarts.","Reeve: Ondrej Matl, who leans the way the chapel leans."]},
+ {id:"lower",n:"Lower Fold",k:"Farms and bridge, about 430 people",x:770,y:228,
+  b:["The widest, lowest ground: the Hold's best fields, the stone bridge, a mill, the Gorge Tower where Veymar takes its own small toll.","Lost sixty men with the Company of the Lamp.","Headwoman Hanna Dvorak, pledged to you. Lung-fever since early this month; Hollin and Matthias are nursing it.","Saxl's drop: a loose stone in the bridge-tower."]},
+ {id:"grey",n:"Greyseam",k:"Lampstone diggings, about 210 people",x:700,y:470,
+  b:["Hamlet and workings on the valley's east flank; the only lampstone anyone knows of.","The north drift, cleared by the Death Knight on the 7th; the deep shaft, its galleries flooding, now pumped by forty skeletons.","Foreman Jarek Hruby, pledged to you. The seams are clouding this winter."]},
+ {id:"upper",n:"Upper Fold",k:"Herders' village, about 280 people",x:300,y:500,
+  b:["The highest village, at the south-west end: sheep, goats, cheese, wool. The most devout fold.","Headman Radek Sova, who means to go over the mountain.","The 'wool factor' lodging at Radek's is Lucan Ardel of the Holy See, with two squires. The Count's cattle buyers are here now too."]},
+ {id:"tarn",n:"Kettle Tarn",k:"Summer shielings",x:185,y:585,
+  b:["Roofed summer huts by a mountain lake about four kilometres above Upper Fold.","Inside the warding stones. Snowbound and bitter in winter.","Where the faithful mean to gather on the 21st to wait for a crossing."]},
+ {id:"pass",n:"The Witness Pass",k:"Pilgrims' road south",x:120,y:672,
+  b:["The old road over the range to the Priory of the Witness, two days beyond, and the Theocracy.","Snowbound until spring, usually Upper Water Month.","The pass top lies outside the warding stones."]},
+ {id:"stair",n:"The Smugglers' Stair",k:"Frozen gully",x:262,y:648,
+  b:["Herders' tales of a gully north-east of the pass that can be climbed in hard frost by someone who knows it. People have died on it.","Lucan's road out, by Hollin's account."]},
+ {id:"stones",n:"The warding stones",k:"Twenty-seven stones",x:860,y:420,
+  b:["They ring the valley about seven kilometres out from the spur and mark the Folds' bounds under the Compact. The Folds walk and mend them every summer.","Inside them mana returns faster, small spells bloom, and the dead do not walk. Mira sees threads of light running from them to the cupola."]},
+ {id:"gorge",n:"The Gorge Road",k:"The only road out",x:885,y:120,
+  b:["Climbs out of Lower Fold through the gorge toward Harrowgate, half a day on.","All Veymar's stone and wool goes to market this way, under the Count's toll."]}
+];
+const svgNS="http://www.w3.org/2000/svg";
+const m=document.getElementById("map");
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const peak=(x,y,s,c1,c2)=>`<path d="M${x-s} ${y} L${x} ${y-s*1.25} L${x+s} ${y}Z" fill="${c1}"/><path d="M${x} ${y-s*1.25} L${x+s} ${y} L${x+s*.15} ${y}Z" fill="${c2}"/><path d="M${x-s*.32} ${y-s*.85} L${x} ${y-s*1.25} L${x+s*.32} ${y-s*.85} L${x+s*.1} ${y-s*.7} L${x-s*.1} ${y-s*.8}Z" fill="var(--snow)"/>`;
+let ridges="";
+const chain=(pts,n,sz)=>{for(let i=0;i<n;i++){const t=i/(n-1),j=Math.min(pts.length-2,Math.floor(t*(pts.length-1))),f=t*(pts.length-1)-j;const x=pts[j][0]+(pts[j+1][0]-pts[j][0])*f+(rnd()-.5)*40,y=pts[j][1]+(pts[j+1][1]-pts[j][1])*f+(rnd()-.5)*30;ridges+=peak(x,y,sz*(.7+rnd()*.6),"var(--ridge2)","var(--ridge)")}};
+chain([[20,420],[180,300],[340,190],[520,110],[700,40]],22,34);
+chain([[340,700],[470,620],[600,600],[760,560],[900,470],[990,380]],20,32);
+chain([[0,560],[40,640],[60,700]],5,40);
+chain([[200,700],[300,700]],3,36);
+let pines="";for(let i=0;i<46;i++){const a=rnd()*Math.PI*2,r=60+rnd()*200;const x=540+Math.cos(a)*r*1.4,y=360+Math.sin(a)*r*.7;if(y<150||y>600||x<120||x>950)continue;pines+=`<path d="M${x} ${y-10} l5 10 h-10z" fill="var(--pine)" opacity=".8"/>`}
+let stones="";for(let i=0;i<27;i++){const a=i/27*Math.PI*2,cx=520,cy=370,rx=440,ry=255,rot=-0.5;const ex=Math.cos(a)*rx,ey=Math.sin(a)*ry;const x=cx+ex*Math.cos(rot)-ey*Math.sin(rot),y=cy+ex*Math.sin(rot)+ey*Math.cos(rot);stones+=`<rect x="${x-3}" y="${y-6}" width="6" height="10" rx="1.5" fill="var(--ink)" opacity=".75"/>`}
+const pin=p=>{const big=p.id==="lantern";const icon=p.id==="lantern"?`<circle class="lamp" r="26" fill="var(--gold)"/><rect x="-6" y="-34" width="12" height="38" rx="2" fill="var(--ink)"/><circle cy="-36" r="6" fill="var(--gold)"/>`:p.id==="hall"?`<rect x="-10" y="-12" width="20" height="14" fill="var(--ink)"/><rect x="4" y="-20" width="7" height="22" fill="var(--ink)"/>`:["lampfoot","lower","upper","grey"].includes(p.id)?`<rect x="-11" y="-8" width="9" height="9" fill="var(--ink)"/><rect x="1" y="-11" width="10" height="12" fill="var(--ink)"/><path d="M-12 -8 l5.5 -5 l5.5 5z M0 -11 l6 -6 l6 6z" fill="var(--ink)"/>`:p.id==="tarn"?`<ellipse rx="22" ry="11" fill="var(--river)"/><rect x="18" y="-14" width="8" height="6" fill="var(--ink)"/>`:p.id==="stones"?`<rect x="-4" y="-9" width="8" height="12" rx="2" fill="var(--ink)"/>`:`<circle r="6" fill="var(--ink)"/>`;
+ const lx=p.id==="pass"||p.id==="tarn"?24:16,anchor="start";
+ return `<g class="pin" data-id="${p.id}" tabindex="0" role="button" aria-label="${p.n}" transform="translate(${p.x} ${p.y})"><circle class="halo" r="${big?40:26}"/>${icon}<text x="${big?20:lx}" y="${big?-30:5}" font-size="${big?24:19}" text-anchor="${anchor}">${p.n}</text></g>`};
+m.innerHTML=`
+<rect width="1000" height="700" fill="var(--snow)"/>
+<path d="M150 610 C230 560 260 520 310 505 C380 480 440 430 505 402 C580 370 640 300 700 270 C760 240 780 225 805 205 C850 170 880 140 905 115 C930 90 960 70 1000 50 L1000 700 Z" fill="none"/>
+${ridges}${pines}
+<path d="M150 600 C220 560 270 525 310 505 S450 430 505 402 S650 300 720 262 S820 200 870 150 S950 80 1000 46" fill="none" stroke="var(--river)" stroke-width="5" stroke-linecap="round"/>
+<text x="610" y="320" font-size="17" font-style="italic" fill="var(--river)">Veyna</text>
+<path d="M760 230 C820 190 860 160 900 120 S960 70 1000 60" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="7 6" opacity=".7"/>
+<path d="M520 398 C600 360 700 280 770 228" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="4 5" opacity=".55"/>
+<path d="M520 398 C420 440 360 480 300 500 C250 530 210 560 185 585 C160 620 135 650 120 672" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="4 5" opacity=".55"/>
+<path d="M545 360 C600 400 650 440 700 470" fill="none" stroke="var(--ink)" stroke-width="1.4" stroke-dasharray="3 5" opacity=".5"/>
+${stones}
+<path d="M540 335 L520 398" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="2 3" opacity=".6"/>
+<g transform="translate(70 70)"><circle r="26" fill="none" stroke="var(--ink)" stroke-width="1.2"/><path d="M0 -24 L6 0 L0 24 L-6 0Z" fill="var(--ink)" opacity=".85"/><text y="-32" text-anchor="middle" font-size="16">N</text></g>
+<g transform="translate(70 640)"><rect width="140" height="6" fill="var(--ink)"/><rect width="70" height="6" fill="var(--snow)" stroke="var(--ink)"/><text y="-8" font-size="14">about 5 km</text></g>
+${P.map(pin).join("")}`;
+const pt=document.getElementById("pt"),pk=document.getElementById("pk"),pb=document.getElementById("pb"),ch=document.getElementById("chips");
+ch.innerHTML=P.map(p=>`<button type="button" data-id="${p.id}" aria-pressed="false">${p.n}</button>`).join("");
+const show=id=>{const p=P.find(q=>q.id===id)||P[0];pt.textContent=p.n;pk.textContent=p.k;pb.innerHTML="<ul>"+p.b.map(t=>"<li></li>").join("")+"</ul>";pb.querySelectorAll("li").forEach((li,i)=>li.textContent=p.b[i]);
+ m.querySelectorAll(".pin").forEach(g=>g.classList.toggle("on",g.dataset.id===p.id));ch.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.id===p.id))};
+m.addEventListener("click",e=>{const g=e.target.closest(".pin");if(g)show(g.dataset.id)});
+m.addEventListener("keydown",e=>{const g=e.target.closest(".pin");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(g.dataset.id)}});
+ch.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.id)});
+show("lantern");
+
+const r=document.getElementById("reg");
+seed=11;let rr="";chain2();function chain2(){const pts=[[60,470],[200,430],[340,440],[520,470],[700,460],[860,480]];for(let i=0;i<26;i++){const t=i/25,j=Math.min(4,Math.floor(t*5)),f=t*5-j;const x=pts[j][0]+(pts[j+1][0]-pts[j][0])*f+(rnd()-.5)*30,y=pts[j][1]+(pts[j+1][1]-pts[j][1])*f+(rnd()-.5)*20;rr+=peak(x,y,28*(.7+rnd()*.6),"var(--ridge2)","var(--ridge)")}for(let i=0;i<7;i++){const x=40+rnd()*60,y=180+i*40;rr+=peak(x,y,24,"var(--ridge2)","var(--ridge)")}}
+const node=(x,y,t,sub,hot)=>`<g transform="translate(${x} ${y})"><circle r="${hot?11:7}" fill="${hot?"var(--gold)":"var(--ink)"}"/><text x="14" y="5" font-size="${hot?22:19}">${t}</text>${sub?`<text x="14" y="25" font-size="14" fill="var(--mute)">${sub}</text>`:""}</g>`;
+r.innerHTML=`<rect width="1000" height="520" fill="var(--snow)"/>${rr}
+<ellipse cx="200" cy="340" rx="90" ry="48" fill="none" stroke="var(--gold)" stroke-width="2" stroke-dasharray="5 5" transform="rotate(-30 200 340)"/>
+<path d="M240 312 C330 260 380 230 430 210 C520 175 620 140 760 110" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-dasharray="8 6"/>
+<path d="M240 330 C380 360 520 380 700 360" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3 6" opacity=".7"/>
+<path d="M160 380 C150 420 140 450 130 510" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3 6" opacity=".7"/>
+<rect x="330" y="120" width="260" height="170" rx="40" fill="var(--ridge2)" opacity=".35"/>
+<text x="360" y="150" font-size="17" fill="var(--mute)">County of Völkchenheim</text>
+${node(200,340,"Veymar","the valley",true)}
+${node(430,210,"Harrowgate","toll-gate, half a day")}
+${node(520,250,"Burg Völkchenheim","the Count's seat")}
+${node(760,110,"E-Rantel","capital, two days")}
+${node(700,360,"Warden's Vale","two days east")}
+${node(130,500,"to the Priory","and the Theocracy")}
+<text x="300" y="470" font-size="18" fill="var(--mute)">the mountains of the Witness</text>
+<g transform="translate(940 70)"><circle r="22" fill="none" stroke="var(--ink)" stroke-width="1.2"/><path d="M0 -20 L5 0 L0 20 L-5 0Z" fill="var(--ink)"/><text y="-28" text-anchor="middle" font-size="14">N</text></g>`;
+}
+</script>
+</body>
+</html>
