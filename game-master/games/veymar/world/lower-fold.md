@@ -16,3 +16,6 @@ Harrowgate.
 - **5 UW (Ottilie):** strangers "from down the gorge road" buying cattle at half
   price; one told Widow Marta Kral the Crown will take "a tithe of bodies" by lot
   at its review.
+- **7 UW, fever:** lung-fever in the fold. Old Matej Brož and the Hlavač baby dead;
+  Hanna's youngest, Ema (5), sick. Several widows' households have loaded handcarts
+  for the Tarn ("no fever up there"; "this realm spent our men for a paper").

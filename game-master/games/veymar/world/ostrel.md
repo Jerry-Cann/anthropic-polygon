@@ -36,3 +36,9 @@ weekly" (Charter Art. VII). Arrives with the Commissioner today.
     Private letters are "not a record"; it does not carry them. Letters for the
     Commissioner go by rider to his office in the palace at E-Rantel, marked for
     his hand. It does not record questions, only declarations and reports.
+- **7 UW report (its own summary to you):** Lampfoot count; one irregularity
+  unclassified (the tower discharge); the delegation of skeleton command to Jarek
+  "authorized pending ruling"; a survey of the threshold and field (it climbed
+  the steps on 7 UW): "spell efficiency 88 per cent; environmental interference";
+  Lampfoot's unexplained absences "to be reviewed against domicile" in the 14 UW
+  report.

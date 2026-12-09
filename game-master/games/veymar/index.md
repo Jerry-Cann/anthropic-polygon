@@ -54,7 +54,7 @@ where it differs, is in `secrets/`.
 - [Veyrin Hall](world/veyrin-hall.md): your house, on its knoll above Lampfoot. The Commissioner arrives here today.
 - [Lampfoot](world/lampfoot.md): the market village under the Lantern, with the chapel of the Six. The Requiem is today.
 - [The Lantern](world/the-lantern.md): the sealed tower on the spur above Lampfoot. Unopened in living memory; its Lamp Night was missed.
-- [Lower Fold](world/lower-fold.md): farms and bridge at the gorge mouth, nearest Völkchenheim. Lost sixty men at Katze.
+- [Lower Fold](world/lower-fold.md): farms and bridge at the gorge mouth, nearest Völkchenheim. Lost sixty men at Katze. Lung-fever from 7 UW.
 - [Upper Fold](world/upper-fold.md): herders' village under the Witness Pass, with the Kettle Tarn shielings. The most devout fold.
 - [Greyseam](world/greyseam.md): the lampstone diggings on the east flank. Short of hands since Katze.
 - [E-Rantel](world/e-rantel.md): capital of the new kingdom, two days' ride by the Gorge Road. Death Knights in its streets.

@@ -40,3 +40,5 @@ The sealed tower on the spur above Lampfoot.
   Mira's blood answers; the ring (with the Commissioner) and the oath (unsworn)
   do not. Hollin: that is what the south's records hold, as near as he knows. Not
   proven: nobody living has opened the gate.
+- **7 UW dusk:** the cupola glimmered, seen valley-wide. Matthias at vespers: "the
+  Lamp calls for its Warden".

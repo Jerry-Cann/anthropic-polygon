@@ -7,7 +7,7 @@ Upper Wind (deep winter); Water spring, Fire summer, Earth autumn. UW/MW/LW, UWa
 
 ## Hidden clocks
 
-**The Exodus [2/8]** — a measure, not a trigger. Driver: Father Matthias, backed
+**The Exodus [3/8]** — a measure, not a trigger. Driver: Father Matthias, backed
 by Lady Ottilie and the Theocracy's promise (Lucan). Reason: the faithful think
 the undead crown takes souls (Katze's 70,000 harvested souls make this no mere
 superstition) and that compact Articles 4–5 promise free passage and sanctuary.
@@ -30,7 +30,7 @@ a reason. Crossing 11 MW by the Stair only if Lucan still guides (Matthias now
 won't follow him); else they wait for the pass (~5 UWa). Default: Narberal burns
 any crossing party. Populace −1 per ~150 gone. Matthias's oath deal: −1 on oath day.
 
-**The Lamp Gutters [2/8]** — impersonal; the Lantern's reserve, burning three
+**The Lamp Gutters [3/8]** — impersonal; the Lantern's reserve, burning three
 times faster since its guild ring entered Nazarick's Treasury (~15 Lower Earth,
 last year). +1 every world turn, except: a week with a full vigil by the
 *sworn* Warden (costs him an action, leaves Mana-spent) → no tick; the Lamp Night
@@ -44,7 +44,7 @@ Fill: Emergency (`the-lantern.md`): three days of intruder protocol, Nazarick
 arrives within the hour, base then goes dark and is broken open. Article VI
 failed, Regard −3, the confluence gone for good. Untouched, fills ~14 MW.
 
-**Völkchenheim's Petition [1/6]** — Count Ottokar via notary Gerold Saxl.
+**Völkchenheim's Petition [2/6]** — Count Ottokar via notary Gerold Saxl.
 Reason: debt, ambition, fear of exposure (`house-volkchenheim.md`).
 - 1 (done): Saxl drafting a Petition of Attachment in E-Rantel (Grant of Arenhof).
 - 2: half-price livestock buyers in Lower/Upper Fold from 5 UW, spreading "the
@@ -76,11 +76,39 @@ ring is with Nazarick → Lucan tries to kill Aurel within a week (poison via
 Dorota, Hall cook joining the Exodus; or a fall on the spur steps at night).
 Hollin would warn plainly now. 6 fill: Mira over the Stair to the Holy City.
 
-**Faction agendas:** Crown: Lantern Survey [1/6] (`the-crown.md`). Southern
+**Faction agendas:** Crown: Lantern Survey [2/6] (`the-crown.md`). Southern
 vassals: Southern League [0/6], canon background (`southern-vassals.md`).
 
 **Crown enforcement** (procedure and what changes it: `the-crown.md`). Default:
 absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11 MW.
+
+
+## World turn, week 1 (7 UW): results
+
+- Exodus 2→3 (#14): Lower Fold widows' households commit (~100), not for the
+  tithe story (dead there) but for the fever and for what Ottilie told them: "this
+  realm spent our men for a paper; we'll go where we're kept". Handcarts at Lower
+  Fold. Hanna holding the rest. Cupola glimmer NOT a fear event: Matthias preached
+  it at vespers as "the Lamp calling for its Warden".
+- Petition 1→2 (#15): buyers moved to Upper Fold (lodging near Radek's); tithe
+  rumour spreading there among the zealots. Count knows the Veyrins know his men.
+- Event 3, crisis (#16): **Lower Fold fever [1/6]** (lung-fever, winter, thin
+  houses). Two dead by 7 UW (old Matej Brož; the Hlavač infant); Hanna's youngest,
+  Ema (5), sick. +1 a week untreated (+2 if crowded, e.g. a Tarn camp). Each tick
+  ~3 deaths among the weak; fill ~25 dead and the fold half-empties up the valley.
+  Treatment: healing potions (E-Rantel, ~1 Treasury per dozen doses); Matthias's
+  prayers (Tier 1: eases, does not cure); Hollin's herb-lore (slows: −1 tick a
+  week if he nurses in person); isolating the sick; the Crown (a Nazarick healer
+  cures it outright: proof the Crown keeps people, and a fear event for the
+  devout unless framed). Fear: widows say "no fever at the Tarn".
+- Lamp Gutters 2→3: glimmer at dusk 7 UW, valley-wide.
+- Survey 1→2: Ostrel climbed the 300 steps 7 UW, measured the threshold and the
+  field (88% casting; "environmental interference"); reported.
+- Ostrel's 7 UW report: Lampfoot count; flare "irregularity, unclassified";
+  skeleton delegation "authorized pending ruling"; field measurement; Lampfoot's
+  28 unexplained absences "to be reviewed against domicile in the next report"
+  (14 UW: flagged if still away over 3 days).
+- Death Knight cleared the north-drift fall by dusk 7 UW. First stone 8 UW.
 
 ## What is really going on
 
