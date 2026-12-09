@@ -1,8 +1,8 @@
 # State: The Hold of Veymar
 
-- **When:** 8th day of Upper Wind Month, 0 CE; early afternoon. Deep winter.
-- **Where:** the valley road from Lower Fold back to the Hall
-- **Session:** 3
+- **When:** 8th day of Upper Wind Month, 0 CE; late afternoon, about two hours to dusk. Deep winter.
+- **Where:** Veyrin Hall, the storeroom
+- **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 1 / 3 (Lower Fold: Hanna and the fever).
 
 Only what is true right now. This file is read in full at the start of every
@@ -11,12 +11,16 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-8 UW, early afternoon. Aurel is riding back up the valley from Lower Fold, having
-won Hanna Dvorak's voice for the acclamation. Hollin stays in Lower Fold nursing
-the fever; Matthias is going house to house; two men-at-arms with them. Ema
-Dvorak is sleeping easier. Two widows' handcarts stand loaded in the lane.
-Ostrel's census of Lower Fold begins about now (Hanna asked that it count the
-sick-houses from the lane). Two actions left this week.
+8 UW, late afternoon, the Hall storeroom. Back from Lower Fold, Aurel sent Jarek's
+10-gold first-stone purse up to Greyseam with Kuba and Aldo, and floated hauling
+stone to E-Rantel with the Death Knight. Tobiah: 8 kg fits a saddlebag, the lack
+is a seller, the Knight obeys only you, bulk isn't worth it; shelved until there's
+more stone. Mira (kept her confinement) saw the 7 UW glimmer: every thread pulled
+like a breath, then dimmer; the east thread (Greyseam) flickered longest. In the
+storeroom she saw lampstone **lit through like the threads**, last year's and the
+newest bag (early LE) alike. She reasons the north drift's cloudy edges grew so in
+the seam. Aurel has just ordered a rider after Kuba to bring the north drift's
+first kilo down. Tobiah and Mira present. Two actions left this week.
 
 ## Character
 
@@ -44,14 +48,14 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 2 (strongbox ~170 gold on 8 UW; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
+- **Treasury:** 2 (strongbox ~160 gold on 8 UW after the first-stone purse; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
 - **Influence:** 4 (with mortals)
 - **Regard:** 3 (with the Crown)
 - **Standing:** 4
 - **Populace:** 6 (about 1,640 living; one point ≈ 150 people; the charter's 1,100 ≈ 3)
 - **Favours:** none
 - **Debts:** none beyond ordinary accounts
-- **Upkeep:** Greyseam winter wage ~7 gold a month (reviewed at Midsummer); first-stone purse, 10 gold to the crew on the north seam's first kilo (due ~8 UW); the Lower Fold widows' relief (Hall grain and wood), now formal. Saxl's gold a week (via Wendel) comes in.
+- **Upkeep:** Greyseam winter wage ~7 gold a month (reviewed at Midsummer); the Lower Fold widows' relief (Hall grain and wood), now formal. Saxl's gold a week (via Wendel) comes in.
 
 ## Assets and people
 

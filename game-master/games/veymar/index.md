@@ -66,5 +66,5 @@ where it differs, is in `secrets/`.
 - [The Charter of Veymar](world/charter-of-veymar.md): the Crown's probationary charter. Sealed 3 UW with amendments.
 - [The Warden's Ring](world/wardens-ring.md): the plain gold ring of the Wardens. Held in trust by the Commissioner.
 - [The confluence](world/the-confluence.md): the odd behaviour of mana in the valley. Yours to feel; nobody's to explain.
-- [Lampstone](world/lampstone.md): the pale crystal of Greyseam, prized by enchanters. The Hold's chief cash.
+- [Lampstone](world/lampstone.md): the pale crystal of Greyseam, prized by enchanters. The Hold's chief cash. Mira sees it lit like the field threads.
 - [The transit edicts](world/transit-edicts.md): the Crown's law against leaving the kingdom without a writ. Read at Lampfoot cross yesterday.

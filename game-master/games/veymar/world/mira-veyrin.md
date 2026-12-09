@@ -27,3 +27,7 @@ Your sister, 14.
   dealt with. Then told you herself: she has climbed to the threshold at night,
   twice; the stone warms under her hand and she hears "a chime, like a bell under
   water".
+- **8 UW:** saw the 7 UW dusk glimmer from her window (kept her promise): every
+  thread lit and "pulled" like a breath, then all dimmer; the east thread, toward
+  Greyseam, flickered longest. In the storeroom she saw lampstone lit like the
+  threads. Bored of linen; wants a job.

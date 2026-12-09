@@ -63,3 +63,13 @@ herders' dialect when she thinks no one is listening.
   climbs herself (stone warm, the underwater chime). If something at the Lantern
   frightens her (the cupola glimmers of 7 UW), she comes to Aurel first instead of
   climbing alone.
+
+## Fixed 8 UW (before Aurel asked)
+
+- **Saw the 7 UW dusk glimmer from her window.** The cupola brightened for a few
+  breaths; every thread from the warding stones lit at once and "pulled", like
+  someone drawing breath; afterwards all of them were dimmer than before. The
+  eastern thread (toward Greyseam) flickered longest. She kept to her promise and
+  did not climb; waited to tell Aurel, who was away.
+- Has spent three days indoors sorting linen with Ottilie. Bored, restless, wants
+  a job. Asks about Lower Fold and Hanna (she knows the barn story).

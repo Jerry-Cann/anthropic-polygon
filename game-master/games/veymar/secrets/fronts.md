@@ -141,7 +141,7 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 ## Clues handed out
 
 - T1 ring with PA: shown outright 3 UW. Not yet known as the Lantern's key.
-- T2 failing field: Art. 7 (3 UW); Mira's Talent (3 UW); Chronicle (3 UW);
+- T2 failing field: Art. 7 (3 UW); Mira's Talent (3 UW); Chronicle (3 UW); Mira on the 7 UW pulse + lampstone lit (8 UW);
   Hollin on the vigil (4 UW).
 - T3 Hollin/Lucan: fully revealed 4 UW (Hollin turned, names given).
 - T4 Player descent: Chronicle "Lamp's lessons" (3 UW); Hollin's god-kin (4 UW).

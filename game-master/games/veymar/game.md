@@ -33,6 +33,15 @@ wants it.
   life goes on, competence is rewarded, and not every scene is grim.
 - **Narration:** second person, present tense. One to four paragraphs a beat;
   longer for arrivals, audiences with Nazarick, and reversals.
+- **Style (set 8 UW, from `likbez/writing-style-sample.md`):** plain, functional
+  prose in the manner of *Valkyrie's Shadow*. Dialogue carries the scene: quick
+  exchanges, simple tags ("Tobiah said"), each voice with its own tics. Exposition
+  comes as the viewpoint's practical reasoning about how things work (rates,
+  leases, distances, classes), with short italic-free inner asides ("Right. Eight
+  kilos."). Dry humour from the gap between people and their circumstances. No
+  lyrical imagery, no stage business with props, no dramatic one-line closers, no
+  "not X but Y" or rhetorical triplets. British spelling; ellipses "…" and spaced
+  dashes " – ".
 - **Fade to black on:** sex; drawn-out torture (its results can be stated).
 - **Never include:** none stated.
 
