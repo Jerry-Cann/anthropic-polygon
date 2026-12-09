@@ -153,4 +153,5 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   Hollin on the vigil (4 UW).
 - T3 Hollin/Lucan: fully revealed 4 UW (Hollin turned, names given).
 - T4 Player descent: Chronicle "Lamp's lessons" (3 UW); Hollin's god-kin (4 UW).
+- Gate credential: Mira's three notes (5 UW); Aurel deduced ring, blood, oath. Correct.
 - T5 Völkchenheim: none yet (PA's "very attentive" hint only).

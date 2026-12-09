@@ -107,3 +107,20 @@ presence, the story used by Matthias or the Count as proof the blood is cursed.
 (The Katze Debt and the Sanctuary Letter were offered and not chosen: they do
 not exist. Corvin paid for the Company from the treasury and the sale of plate;
 Aurel wrote no letter to the Priory.)
+
+## The oath as the south's book records it (fixed 5 UW, before Hollin tells it)
+
+Hollin read it at twenty: *De Lucerna*, a Holy See digest of the Witnesses' reports.
+- **Words** (Ilsabet's, kept since): "I keep the Lamp. I keep the Stones. I keep the
+  Folds free. The valley is in my blood and my blood is the valley's." Then the
+  Warden's bare right hand flat on the threshold stone.
+- **Every recorded oath was sworn wearing the ring.** The book does not say whether
+  an oath without it counts; it never came up. (Truth: it counts. The Lantern reads
+  the oath with Witness and acclamation behind it; the ring is a separate part of
+  the credential.)
+- The Witness speaks a set reply ("The Six have seen it") and the Folds answer
+  by name or by headman. The Holy See records the Lampfoot priest standing in "in
+  need" three times, noted grudgingly as valid.
+- On the vigil after: the Witnesses' reports say the Lamp "answered" (cupola lit
+  from within, the stone warm through the night). No report says what happens if
+  it does not answer. Hollin does not know.

@@ -48,3 +48,18 @@ herders' dialect when she thinks no one is listening.
   it", and has her **draw what she sees**; he keeps the drawings in his tower room
   (with the "herbal"). He teaches theory, not how to use it.
 - 3 UW: Aurel now knows she sees magic as light, and what she saw on the ring.
+
+## Fixed 5 UW (before it came up)
+
+- Lucan attended the Requiem on 3 UW at the back of the chapel with Radek's
+  household (he saw Aurel kneel). Mira noticed him: a man whose ring was lit and
+  whose face "sat on him like a film of light, wrong at the edges". She thought
+  it some pedlar's charm and forgot it until told of him 5 UW.
+- **5 UW:** Aurel told her everything: Lucan, Pavo, Sten at Radek's; the plan to
+  take her over the Stair; Hollin the Witness, the drawings, his confession and
+  sentence. Toward Hollin: hurt, cold (feelings −1 for now). Toward Aurel: +3.
+- **5 UW:** Aurel forbade the Hall grounds, spur included, until Lucan is dealt
+  with. Because he told her the truth she **keeps to it**, and confessed the night
+  climbs herself (stone warm, the underwater chime). If something at the Lantern
+  frightens her (the cupola glimmers of 7 UW), she comes to Aurel first instead of
+  climbing alone.

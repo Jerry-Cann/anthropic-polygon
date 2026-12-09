@@ -74,3 +74,19 @@ spears, mostly old men and boys now. Money is thin: Tobiah has the figures.
   records don't say; "the Lamp's lessons" follow.
 - **Art. 6:** if you died while Mira was beyond the pass, the Wardenship would not
   go to her but to the eldest of the blood still in the valley.
+- **Hollin on the oath (5 UW), from *De Lucerna*, the Holy See's digest:** the words
+  are Ilsabet's: "I keep the Lamp. I keep the Stones. I keep the Folds free. The valley
+  is in my blood and my blood is the valley's." Then the bare right hand flat on
+  the threshold stone. The Witness answers "The Six have seen it"; the Folds answer
+  by name or by headman. Every recorded oath was sworn **wearing the ring**; the book
+  never says whether one without it counts. The Lampfoot priest has stood in as
+  Witness "in need" three times, which the Holy See noted, grudgingly, as valid. On
+  the vigil after, the reports say the Lamp "answered": the cupola lit from within,
+  the stone warm all night. None says what happens if it doesn't.
+- **Hollin on who may Witness (5 UW):** (1) an envoy the Holy See sends (none will
+  come for you); (2) a priest of the Six "in need": Matthias, as for the last three
+  oaths; (3) under Art. 8, a Power holding the lands about that accedes to the
+  compact: the Crown, once the King agrees, meaning the Commissioner or whoever he
+  names, standing at the stone. Hollin himself: a hidden agent sent in breach of
+  the one-Witness-a-generation rule; "a forgery with a true seal", and he would
+  not trust it.

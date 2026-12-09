@@ -27,3 +27,16 @@ The sealed tower on the spur above Lampfoot.
   his mana; "the Lamp knows its Warden", and the saying about the ring is meant
   literally in the south's records: the Warden's ring is how it knows him. Only a
   sworn Warden's vigil feeds it. Sky-folk gold in the bowl feeds it too.
+- **Mira's drawing (5 UW), from her two night climbs:** the threads gather into
+  the threshold stone "like a knot" and run up the wall; the pulse is weaker and
+  slower than in autumn. The relief's ring is "a keyhole lit from behind". The bowl
+  has its own thread into the wall; the copper in it is "dead grey"; it "looks
+  thirsty". With her hand on the stone she hears three notes, the first clear and
+  the next two only as gaps where notes should be, then waiting, then again,
+  slower each night. With her hand on the relief's palm: one long note, and the
+  stone goes hot. Hollin's sheets 40–41 have the relief's foreign letters copied
+  stroke for stroke.
+- **5 UW, your reading of it:** three notes = **ring, blood, oath** (a sworn Warden).
+  Mira's blood answers; the ring (with the Commissioner) and the oath (unsworn)
+  do not. Hollin: that is what the south's records hold, as near as he knows. Not
+  proven: nobody living has opened the gate.

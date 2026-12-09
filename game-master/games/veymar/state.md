@@ -11,11 +11,10 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-4 UW, night. The sealed letter has gone to the Commissioner by the Death Knight,
-sent cross-country to E-Rantel (round-trip ~10–12 hours each way, back late 5 UW).
-Hollin stays at the Hall. Aurel has told Brandt that Greyseam slips a day because
-the Crown demanded extra documents (a lie). Greyseam is now **6 UW**, the day the 20
-extra skeletons arrive (action 3). Jarek has not yet been told of the delay.
+5 UW, near noon, Hollin's tower room with Mira and Hollin, after her lesson. Mira
+has drawn the threshold (see world/the-lantern.md); Aurel read the three notes as
+ring, blood, oath. Hollin has given the oath's words and who may Witness
+(world/house-veyrin.md). The Death Knight is back late tonight. Greyseam 6 UW.
 
 ## Character
 
@@ -66,12 +65,18 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Reliable: [Tobiah Renn](world/tobiah-renn.md).** Gave the full reckoning 4 UW (the Company cost ~3 years' lampstone).
 - **[Father Matthias Orlík](world/father-matthias.md):** warmer since 4 UW. Agreed oath terms (below); silent on Lucan until 8 UW, on condition the three are not handed to the lich or the undead.
 - **[Lady Ottilie](world/lady-ottilie.md):** knows from you that the Katze dead were not left in peace; keeps it from the widows. Wants a promise for the churchyard **from the Crown**; keeps her own counsel on the 21st. You told her "the chapel is safe" (your word, not the Crown's).
-- **[Mira](world/mira-veyrin.md):** told you her Talent. Promise: you won't tell Ottilie, and won't let anyone take her. She climbs to the threshold at night (Hollin told you; you haven't raised it with her).
+- **[Mira](world/mira-veyrin.md):** told you her Talent. Promise: you won't tell Ottilie, and won't let anyone take her. She climbs to the threshold at night (Hollin told you; you haven't raised it with her). 5 UW: told her everything (Lucan, Hollin); she is confined to the Hall, spur included, until Lucan is dealt with, and is to report any sight of him (she saw his disguise at the Requiem). She confessed the night climbs.
 - **[Brandt Kessel](world/brandt-kessel.md):** told you what he saw at Katze. Walks the Death Knight to Greyseam with you at dawn 5 UW.
 - **[Magister Hollin](world/edric-hollin.md):** confessed and turned 4 UW; sentenced privately to redeem himself in your service. Knows the ring is with the Commissioner and has not told the south. Will withhold the 8 UW wardship offer.
 - **[Pandora's Actor](world/pandoras-actor.md):** generous at the sealing; holds the ring in trust; carries Art. 8 and the teacher request to the King.
 
 ## Plans and promises
+
+- **Oath plan (5 UW):** swear as Warden with **Matthias as Witness** before the Crown
+  accedes under Art. 8, wearing the ring if the Commissioner returns it in time;
+  if the Commissioner insists on being present, ask him to watch invisibly (Mira
+  would see him). Hollin's cautions: the Commissioner may want to stand at the
+  stone; Matthias has not been told where the ring has been.
 
 - **Letter to the Commissioner (sealed 4 UW night, Aurel's signet):** names Lucan,
   Pavo and Sten at Radek's as Holy See agents after Mira, and the triggers Hollin

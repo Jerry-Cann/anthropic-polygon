@@ -18,3 +18,6 @@ What Upper Fold gossip says, as it reached the Hall.
 - They sleep at Radek Sova's house in Upper Fold. Lucan knows the Smugglers' Stair.
 - Lucan's orders: take Mira to the Holy City, keep the Lamp from the undead king,
   and act against you if the Lamp is opened for him.
+- **Mira (5 UW):** at the Requiem on 3 UW she saw a stranger at the back with
+  Radek's household: a lit ring, and a face "like a film of light, wrong at the
+  edges". A disguise, by the sound of it.

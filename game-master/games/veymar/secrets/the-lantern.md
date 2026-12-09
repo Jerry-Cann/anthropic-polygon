@@ -161,3 +161,20 @@ and sit at the threshold. It will see anyone who approaches the stone.
   Kings. They do not know the ring was lost at Katze.
 - **House Veyrin:** custom and legend only (world files). *Lessons for the Lamp*
   is inside; the Hall Chronicle holds the habits but not the reasons.
+
+## What Mira perceives at the threshold (fixed 5 UW, before she draws it)
+
+- The field threads from the warding stones run up the spur and gather into the
+  threshold stone "like a knot", then up the wall into the tower. They pulse
+  slowly; the pulse is weaker and the gaps longer than in autumn.
+- The relief's hand is outlined in faint light, and the ring on it is a bright
+  empty socket: "like a keyhole that's lit from behind".
+- The bowl has its own thread into the wall; the copper in it is "dead grey",
+  nothing. The bowl "looks thirsty".
+- **The chime:** with her hand on the stone she hears three notes, the first
+  clear, the second and third only as their *gaps*, then a waiting, then it
+  repeats, slower each night. (The gate testing the credential: blood present,
+  ring and oath missing.) With her hand on the relief's palm, one long note and
+  the stone under her goes hot.
+- Hollin's two earlier night sheets (nos. 40–41) agree and show the relief's
+  foreign letters copied carefully, stroke for stroke.

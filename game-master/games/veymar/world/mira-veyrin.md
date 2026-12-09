@@ -15,3 +15,15 @@ Your sister, 14.
   valley to the spur, enchanted things. She saw your father's ring "lit" on the
   Commissioner's glove, its thread pulling toward the Lantern. She thought everyone
   saw it.
+- **5 UW, Hollin's lesson:** saw the Death Knight leave in the night ("like a coal
+  somebody threw"; the threads by the gorge bent away from it). You told her the
+  truth: you wrote to the Commissioner about her Talent, to keep her here, and
+  that you would sooner burn the valley than let anything happen to her.
+- **5 UW:** you told her everything (Lucan and the squires at Radek's, the plan to
+  take her over the Stair, Hollin's part and his sentence). She remembered a man at
+  the back of the Requiem with a lit ring and a face "like a film of light, wrong at
+  the edges".
+- **5 UW:** agreed to stay inside the Hall, spur and steps included, until Lucan is
+  dealt with. Then told you herself: she has climbed to the threshold at night,
+  twice; the stone warms under her hand and she hears "a chime, like a bell under
+  water".
