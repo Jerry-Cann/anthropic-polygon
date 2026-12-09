@@ -178,3 +178,19 @@ and sit at the threshold. It will see anyone who approaches the stone.
   the stone under her goes hot.
 - Hollin's two earlier night sheets (nos. 40–41) agree and show the relief's
   foreign letters copied carefully, stroke for stroke.
+
+## The 7 UW flare and the east thread (fixed 8 UW, before Aurel tested it)
+
+- The cupola flare at dusk 7 UW was the Gutters step-3 sign (the reserve's dusk
+  pulse straining); it would have happened wherever anyone stood.
+- The **east thread flickered longest** because the Death Knight (level 35) was at
+  Greyseam on the line: suppressing a strong outside undead draws on the field in
+  proportion to its strength, and the draw shows on the nearest thread at the
+  pulse. Forty Skeleton Workers are a small, steady draw (no visible flicker).
+  Aurel's presence makes no difference: unsworn and without the ring, the Lamp
+  does not register him beyond any Veyrin blood (a faint warmth on the nearest
+  thread, too faint for Mira to separate from the rest).
+- Test: Death Knight at Greyseam at dusk again → the east thread flickers again;
+  Death Knight at the Hall → the spur thread flickers (Mira would see it from her
+  window). Not a Gutters tick by itself; heavy undead use in the valley is
+  invisible wear, too small to move the clock week to week.

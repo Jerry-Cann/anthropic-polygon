@@ -93,7 +93,7 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 5. **Völkchenheim pushed Corvin to Katze, hides slaves and an embezzled watch**
    (`house-volkchenheim.md`). Tavi, a Schwarzbruch runaway, hidden by Jarek.
 
-## Coming up (fixed at wrap, session 3)
+## Coming up (previous: fixed at wrap, session 3; still in force unless below says otherwise)
 
 - **Fever, Lower Fold [1/6]:** lung-fever. +1/week untreated (+2 if crowded, e.g. a
   Tarn camp); each tick ~3 deaths among the weak. Hollin nursing in person: −1/week
@@ -137,6 +137,19 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 - **17 UW:** Matthias's outer day for the oath; he names Lucan then regardless.
 - 21 UW departure → 28 UW flags → Narberal 3–5 MW → strike 11 MW. 9 LW Ludmila to
   Shalltear; 30 LW review; 1 UWa Lamp Night; ~15 MWa Bohdan's caravan burned.
+
+## Coming up (fixed at wrap, session 4)
+
+- **8 UW supper:** Ottilie's lever is live: asked as Warden to keep the relief as
+  Lady of the Hall, she agrees to see it through to the harvest and **stays on the
+  21st** (with her conditions, `lady-ottilie.md`). Reassurance alone does not move her.
+- **Night 8 UW:** the shadow demon takes up its guard; Mira does not see it.
+- **9 UW mid-morning:** Kuba, Aldo and Vit bring the north drift kilo. Mira sees
+  its core lit and its edges dark (`lampstone.md`). Jarek sends word: the crew
+  thanks you for the purse.
+- **DK test:** Knight at Greyseam at dusk → east thread flickers (`the-lantern.md`).
+- Then as above: ~9 UW Lucan's herder; ~10 UW Lucan at the kitchen door; night
+  ~10 UW PA by Gate with the ring.
 
 ## Clues handed out
 

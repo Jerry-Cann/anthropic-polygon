@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 8th day of Upper Wind Month, 0 CE; late afternoon, about two hours to dusk. Deep winter.
-- **Where:** Veyrin Hall, the storeroom
+- **When:** 8th day of Upper Wind Month, 0 CE; supper, after dusk. Deep winter.
+- **Where:** Veyrin Hall, the small hall at supper
 - **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 1 / 3 (Lower Fold: Hanna and the fever).
 
@@ -11,16 +11,18 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-8 UW, late afternoon, the Hall storeroom. Back from Lower Fold, Aurel sent Jarek's
-10-gold first-stone purse up to Greyseam with Kuba and Aldo, and floated hauling
-stone to E-Rantel with the Death Knight. Tobiah: 8 kg fits a saddlebag, the lack
-is a seller, the Knight obeys only you, bulk isn't worth it; shelved until there's
-more stone. Mira (kept her confinement) saw the 7 UW glimmer: every thread pulled
-like a breath, then dimmer; the east thread (Greyseam) flickered longest. In the
-storeroom she saw lampstone **lit through like the threads**, last year's and the
-newest bag (early LE) alike. She reasons the north drift's cloudy edges grew so in
-the seam. Aurel has just ordered a rider after Kuba to bring the north drift's
-first kilo down. Tobiah and Mira present. Two actions left this week.
+8 UW, supper in the small hall: Aurel, Lady Ottilie, Mira. Aurel has told Ottilie
+about Lower Fold (Ema mending, two dead, ordinary fever, Hollin nursing, Matthias
+visiting), Hanna's pledge and terms, and his apology for the barn ("Good. It was
+owed."). Ottilie has just asked who will see to the formal widows' relief: Tobiah
+counts sacks but the widows tell *her* which houses lack boots or wood. She has
+run it alone since autumn and still has not said whether she goes on the 21st.
+Aurel is deciding his answer. Mira is busy with her bread.
+
+Earlier today: Mira saw lampstone lit like the field threads (cut stone keeps its
+light); a rider (Vit) went after Kuba to bring the north drift's first kilo down,
+due mid-morning 9 UW. At dusk Mira saw the spur thread "stutter" by the courtyard,
+where the Death Knight stands. Two actions left this week.
 
 ## Character
 
@@ -97,6 +99,9 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Lower Fold fever [1/6]:** two dead; Hollin nursing, Matthias praying. Worse if the sick crowd into a camp.
 
 ## Open threads
+
+- **The field and the dead:** 7 UW the east thread flickered longest (Death Knight and you at Greyseam); 8 UW the spur thread stuttered by the courtyard (Death Knight at the Well). Test planned: you at the Hall, the Knight at Greyseam at dusk, Mira watching. The north drift kilo for Mira to look at, 9 UW.
+- **Selling stone:** shelved until there is more. Tobiah: haulage is not the problem, a seller is; the Knight obeys only you.
 
 - **The three at Radek's:** Lucan Ardel ("Luca", Platinum) with Pavo and Sten. Will act if the Commissioner stands at the threshold with a sworn Warden, or at once if they learn the ring is with the Crown. A herder brings Hollin's letters; Lucan expects word of the offer.
 - **Völkchenheim:** buyers run out of Lower Fold (5 UW), now at Upper Fold telling the tithe story. Saxl (a notary, likely the Count's) is being fed false figures. Ottilie: the Count asked the King's council for Veymar's sons.

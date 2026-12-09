@@ -31,7 +31,7 @@ wants it.
   happen and are shown plainly when they happen (Katze, the caravans, what
   Nazarick does to those it judges). Misery is not added for texture: ordinary
   life goes on, competence is rewarded, and not every scene is grim.
-- **Narration:** second person, present tense. One to four paragraphs a beat;
+- **Narration:** third person, past tense, close on Aurel (changed 8 UW; see House rules). One to four paragraphs a beat;
   longer for arrivals, audiences with Nazarick, and reversals.
 - **Style (set 8 UW, from `likbez/writing-style-sample.md`):** plain, functional
   prose in the manner of *Valkyrie's Shadow*. Dialogue carries the scene: quick
@@ -113,3 +113,7 @@ each with the in-game date it took effect.
 - **Spells known** (session zero): a sorcerer knows a fixed repertoire (Aurel
   at Sorcerer 5: five Tier 1 spells, three Lifestyle cantrips). It grows only
   through advancement or study.
+- **Narration in third person, past tense** (8 UW 0 CE, session 4). Close on
+  Aurel, as *Valkyrie's Shadow* is close on Ludmila: his practical reasoning and
+  short inner asides carry the exposition. Plain statements; no invented history to
+  heighten a moment.

@@ -151,3 +151,39 @@ voice; Lucan's herder and the offer that never came; the fever; Lower Fold's
 loaded carts and the 21st; Ostrel's 14 UW review of Lampfoot's absences; Saxl and
 the Count; the census at Upper Fold; Ottilie's graves promise. Two actions left in
 week 2.
+
+## Session 4: The Stone Is Lit (8 UW, mid-afternoon – supper, 0 CE)
+
+**Events.** Aurel rode back from Lower Fold to the Hall. He sent Jarek's 10-gold
+first-stone purse up to Greyseam with Kuba and Aldo. He proposed using the Death
+Knight to haul lampstone to E-Rantel. Tobiah: the city probably pays over twenty a
+kilo now (fifteen at the Hall last summer), but eight kilos fit in a saddlebag; the
+house lacks a seller, not a carter; the Knight obeys only Aurel; bulk goods are not
+worth the trip; Harrowgate would tell the Count. Shelved until Greyseam yields more.
+Mira, who had kept her confinement, reported the 7 UW dusk flare: every thread
+pulled like a breath and went dimmer; the east thread toward Greyseam flickered
+longest. In the storeroom she saw lampstone **lit through, the same light as the
+threads**; the newest bag (early Lower Earth) the same as the old, so cut stone keeps
+its light and the north drift's cloudy edges must have grown so in the seam. A rider
+(Vit) went after Kuba for the north drift's first kilo. At dusk Mira saw the spur
+thread "stutter" by the courtyard where the Death Knight stood. She explained her
+Talent: living people, casters included, are not lit except while casting; enchanted
+things and undead are (the Knight a coal, skeletons sparks, Ostrel a cold flame). At
+supper Aurel told Ottilie about Lower Fold and the apology for the barn ("Good. It
+was owed."). She asked who will see to the formal widows' relief.
+
+**Decisions and consequences.** First-stone purse paid (~170 → ~160 gold). Lampstone
+sale shelved. Rider sent for the north drift kilo. A test planned: the Knight at
+Greyseam at dusk while Aurel stays at the Hall. Table: narration switched to third
+person, past tense, close on Aurel, after the style sample (`game.md`).
+
+**People.** Mira: useful and taken seriously, thinking alongside Aurel. Tobiah: wary
+of the Knight as a trade scheme. Ottilie: approved the apology; the relief question
+open.
+
+**Rolls that mattered.** None.
+
+**Left hanging.** Aurel's answer to Ottilie on the relief (and her 21st); the north
+drift kilo (9 UW); the Death Knight test; the Commissioner's answer and the ring;
+Lucan's herder; Matthias by the 17th; Ostrel's 14 UW report; the fever. Two actions
+left in week 2.

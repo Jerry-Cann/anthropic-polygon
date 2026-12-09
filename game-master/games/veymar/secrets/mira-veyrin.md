@@ -73,3 +73,17 @@ herders' dialect when she thinks no one is listening.
   did not climb; waited to tell Aurel, who was away.
 - Has spent three days indoors sorting linen with Ottilie. Bored, restless, wants
   a job. Asks about Lower Fold and Hanna (she knows the barn story).
+
+## What her Talent shows of people (fixed 8 UW, before Aurel asked)
+
+- **Living people are not lit**, casters included, herself and Aurel included. A
+  caster lights up only while a spell is being shaped (a weave of light at the
+  hands for a breath) and stays faintly "smoky" for a minute after. Her own sparks
+  show the same way. Enchanted things on a person are lit (Lucan's ring and
+  disguise).
+- **Undead are lit:** the Death Knight "like a coal", the skeletons as dim sparks,
+  Ostrel like a lantern with a cold flame. She has never told anyone how Ostrel
+  looks; it frightens her a little.
+- **Hollin:** not lit, except when casting; his Second-tier attempts look "frayed",
+  and she has seen the valley tug the weave loose (the slip).
+- She half expected the blood to show, because she feels the hum; it never has.
