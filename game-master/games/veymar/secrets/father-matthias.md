@@ -72,3 +72,13 @@ it was lost with the dead at Katze, so it is with the Crown or gone. He agreed h
 terms knowing that. A ring handed back to the rightful Warden does not by itself
 make the Lamp "a tool of the undead king" in his eyes; his terms (Art. 4 aloud,
 writs, chapel and graves) are what he witnesses on.
+
+**Extending the silence (fixed 5 UW night, before Aurel asks):** he chose the 8th
+because it was the offer day. If asked, with the offer withheld and Mira kept
+safe, he will extend it **to the oath day**, on one condition: Aurel names that day
+now, aloud, to him. He will not hold his tongue open-ended. Unless Lucan moves on
+Mira first.
+**6 UW dawn, agreed:** silence extended to the oath day; Aurel would not fix a date,
+so Matthias set the **outer day: 17 UW** (he needs days after the oath to tell the
+flock to wait). Sooner if Lucan stirs or the ring comes. Aurel to bring him the
+offer letter (Hollin has it) as proof for the denunciation.

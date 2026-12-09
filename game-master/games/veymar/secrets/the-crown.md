@@ -172,3 +172,13 @@ to carry a sealed letter to the palace and return. Hand-delivered at the palace
 gate to the Commissioner's office. If used: arrival changes the PA reading date to
 3 days after arrival (rolled delay #6 stands); Greyseam slips; it is seen leaving
 Lampfoot and passing Harrowgate (talk in the valley and at Völkchenheim).
+
+## Delegating command of leased undead (ruled 6 UW)
+
+Skeleton Workers take simple orders from anyone the Warden-Administrator names to
+them, within the scope he sets ("obey Jarek Hruby in the work of the diggings").
+The Death Knight obeys only the Warden-Administrator and Crown servants. Ostrel
+records a delegation as a line in the next report ("authorized pending ruling");
+the Chancellery does not object to a vassal's foreman directing skeletons.
+Tested at Greyseam 6 UW: works. At the dusk pulse the skeletons stall for some
+minutes (the field), seen by Jarek's crew.

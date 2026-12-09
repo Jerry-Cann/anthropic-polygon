@@ -3,7 +3,7 @@
 - **When:** 4th day of Upper Wind Month, 0 CE; late afternoon. Deep winter, snow on the valley floor.
 - **Where:** Lampfoot, by the chapel
 - **Session:** 2
-- **Week:** 1 (UW 1–7). Actions used: 2 / 3 (the charter sealing; Hollin's confession to Matthias).
+- **Week:** 1 (UW 1–7). Actions used: 3 / 3 (the charter sealing; Hollin's confession to Matthias; Greyseam).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,11 +11,10 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-5 UW, early afternoon, the Hall. Ottilie has heard everything and agreed a working
-peace with Hollin (Mira's lessons only with someone else present, door open); she
-speaks to Hollin alone tonight. She goes to Lower Fold with bread at dawn 6 UW and
-will say the Warden calls the "tithe of bodies" a lie. Wendel Pruss has just come
-back with the census ledger. Death Knight back late tonight; Greyseam 6 UW.
+6 UW, early afternoon. Aurel has left Greyseam after the skeletons arrived and were
+put under Jarek; the Death Knight is clearing the north drift (done by evening of
+7 UW). Week 1's actions are spent; a visit to Hanna Dvorak at Lower Fold is a week-2
+action (from 8 UW). World turn for week 1 on 7 UW.
 
 ## Character
 
@@ -43,13 +42,14 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 2. One unit is about 100 gold. Tobiah: "forty-one days of silver if nobody eats."
+- **Treasury:** 2. One unit is about 100 gold (1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8). Tobiah: "forty-one days of silver if nobody eats."
 - **Influence:** 4 (with mortals)
 - **Regard:** 3 (with the Crown)
 - **Standing:** 4
 - **Populace:** 6 (about 1,640 living; one point is about 150 people; the charter's 1,200 is about 3)
 - **Favours:** none
 - **Debts:** none beyond the house's ordinary accounts
+- **Upkeep added 6 UW:** Greyseam winter wage, ~7 gold a month (reviewed at Midsummer); first-stone purse, 10 gold to the crew when the north seam gives its first kilo.
 
 ## Assets and people
 
@@ -64,7 +64,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 ## Ties
 
 - **Reliable: [Tobiah Renn](world/tobiah-renn.md).** Gave the full reckoning 4 UW (the Company cost ~3 years' lampstone).
-- **[Father Matthias Orlík](world/father-matthias.md):** warmer since 4 UW. Agreed oath terms (below); silent on Lucan until 8 UW, on condition the three are not handed to the lich or the undead.
+- **[Father Matthias Orlík](world/father-matthias.md):** warmer since 4 UW. Agreed oath terms (below); silent on Lucan until the oath (**17 UW at the latest**), on condition the three are not handed to the lich or the undead. You owe him the offer letter (Hollin has it) as proof.
 - **[Lady Ottilie](world/lady-ottilie.md):** 5 UW: told everything (Lucan, Hollin, offer, letter); vowed no one takes Mira against her will; will refuse the offer; furious with Hollin; still undecided on the 21st. Knows from you that the Katze dead were not left in peace; keeps it from the widows. Wants a promise for the churchyard **from the Crown**; keeps her own counsel on the 21st. You told her "the chapel is safe" (your word, not the Crown's).
 - **[Mira](world/mira-veyrin.md):** told you her Talent. Promise: you won't tell Ottilie, and won't let anyone take her. She climbs to the threshold at night (Hollin told you; you haven't raised it with her). 5 UW: told her everything (Lucan, Hollin); she is confined to the Hall, spur included, until Lucan is dealt with, and is to report any sight of him (she saw his disguise at the Requiem). She confessed the night climbs.
 - **[Brandt Kessel](world/brandt-kessel.md):** told you what he saw at Katze. Walks the Death Knight to Greyseam with you at dawn 5 UW.
@@ -72,6 +72,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **[Pandora's Actor](world/pandoras-actor.md):** generous at the sealing; holds the ring in trust; carries Art. 8 and the teacher request to the King.
 
 ## Plans and promises
+
+- **Deferred (5 UW night):** writs to be announced at the oath ceremony; see Hanna when time allows; ask the Commissioner for Ottilie's graves promise at his next visit. 
 
 - **Oath plan (5 UW):** swear as Warden with **Matthias as Witness** before the Crown
   accedes under Art. 8, wearing the ring if the Commissioner returns it in time;
@@ -92,6 +94,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
   the Lantern, your first duty under the charter. Carrier: the Death
   Knight, to the Commissioner's office in the palace at E-Rantel, marked for his hand.
 
+- **Acclamation count (need 3 of 4):** Jarek Hruby (Greyseam) **for**, pledged 6 UW. Ondrej Matl (Lampfoot) leans for if Matthias stands Witness. Hanna Dvorak (Lower Fold) open; wants to see you. Radek Sova (Upper Fold) devout, going, Lucan's host: against or absent.
+- **Skeletons at Greyseam:** 6 UW, ordered to obey Jarek in the work of the diggings; works. They stall for some minutes at the dusk pulse.
 - **Oath terms with Matthias (4 UW):** he witnesses your oath at the stone on a day you name **before 21 UW**, if you swear Art. 4 aloud before the Folds, undertake to seek lawful writs for those who must go, and keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby) or most household heads present. That day he tells his flock those who can wait for spring should wait at home.
 - **Aurel's plan:** Hollin withholds the offer on the 8th; report the three to the Commissioner quietly (sound out Ostrel first: who reads its reports, does it have a form); Matthias denounces; attempt a trial under high justice; ask for the ring ("I know what it is for"); swear. Open question: what to tell the Crown about Hollin.
 - **6 UW (moved from 5 UW):** the Death Knight to Greyseam with Brandt, to clear the north-drift fall (action 3). Jarek will want shares. **Told Brandt** the delay is because the Crown demanded extra documents (not true).
@@ -100,7 +104,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **First charter review:** 30 Lower Wind (about 12 weeks). Shows 1,100 living, order, 200 gold (Treasury 2), and the innovation report.
 - **The departure:** **21 UW**, to the Kettle Tarn: ~200 committed, as many wavering. Without Lucan there is no Stair; Matthias is reconsidering a winter camp.
-- **Matthias's silence on Lucan:** ends **8 UW**.
+- **Matthias's silence on Lucan:** extended to the oath day; **17 UW at the latest** (oath by then), sooner if Lucan stirs or the ring comes.
 - **The Lamp:** thinning faster weekly since midwinter (Mira: "a month, maybe two").
 
 ## Open threads

@@ -102,3 +102,11 @@ recorded with Ostrel). Knelt and accepted. **Turned.** On the walk to Lampfoot h
 named Lucan Ardel ("Luca"), Pavo and Sten, at Radek Sova's in Upper Fold;
 Platinum-grade, a disguise ring; the Stair; Lucan's plan for Mira. Confessed to
 Matthias with Aurel present. Feelings +3.
+
+## The offer letter (fixed 6 UW, before it is asked for)
+
+Hollin holds the fostering offer itself: a letter on heavy paper in a Holy City
+chancery hand, sealed with the arms of House Aldrova (a minor great house of the
+Holy City, a front Windflower uses), addressed to Lady Ottilie; it came over the
+Stair at midwinter with Lucan's herder. In the locked box under his cot with the
+"herbal". Hollin will hand it over when Aurel asks.

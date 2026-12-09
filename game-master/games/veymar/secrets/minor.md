@@ -29,6 +29,10 @@ Dark Young took him and Ludo; the body was never found; afterwards skeletons
 walked the field gathering the dead "like gleaners". At the muster a Völkchenheim
 envoy told Corvin "the King will remember who sent nothing". **Feelings:** +3.
 **Talk:** few words, soldier's grammar, never says "Katze", says "the field".
+**Presence 1, Command 2** (fixed 6 UW). **6 UW:** froze on the upper track near the
+Death Knight (#12 FAILURE). Talked back to himself by Aurel; sent ahead by the lower path to
+warn Jarek. Aurel means him to try again and again: each later exposure with
+Aurel beside him, in daylight and with a task, counts toward clearing the fear.
 
 ## Hanna Dvorak, headwoman of Lower Fold
 
@@ -61,7 +65,11 @@ north seam, the clearest stone Greyseam had (~2 Treasury of stone a season once
 reopened, no pumping needed). Tavi hides in the outer old workings of that same
 drift. If the Death Knight is sent to clear the fall, Jarek tries to steer it to
 the deep galleries instead, then moves Tavi to the shieling huts above the
-diggings by night. **Feelings:** +1. **Talk:** gravel voice,
+diggings by night. **6 UW:** warned half an hour ahead by Brandt, he sent Tavi up
+to the shieling huts at once, in daylight: fresh tracks in the snow from the north
+adit up the slope (a visible sign). **6 UW (#13 CRITICAL):** took the winter wage and first-stone purse, no shares.
+Warmed: pledged Greyseam's voice at the acclamation, and told Aurel the seams are
+"less clear this winter". Tavi still hidden (shielings). **Feelings:** +2. **Talk:** gravel voice,
 mining words, a cough.
 
 ## Radek Sova, headman of Upper Fold

@@ -18,3 +18,11 @@ people.
   says forty pair of hands: twenty on pumps, twenty digging and hauling.
 - The 40 Skeleton Workers (from 6 UW) are meant for the pumps and hauling; the
   Death Knight for the fall. Plan: let it work where the men aren't.
+- **Tobiah's figures (6 UW):** about 45 diggers at ~5 silver a month (~22 gold a
+  month in all). Jarek is likely to ask a fifth of whatever the deep levels yield,
+  for ever: about 30 gold a year at first, more later. Tobiah's alternative: a
+  **winter wage**, +1½ silver a month per digger (~7 gold a month, ~85 a year)
+  while the skeletons work, reviewed at Midsummer, plus a **first-stone purse** of
+  10 gold to the crew when the north seam gives its first kilo. Dearer now, but
+  fixed, and the house keeps the whole yield. Cash is the problem: no dealers
+  until the thaw.

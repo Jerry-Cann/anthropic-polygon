@@ -21,3 +21,9 @@ Known effects:
 - **Bounds:** the twenty-seven **warding stones** ring the valley about seven km
   out from the spur and mark the Folds' bounds under the Compact. The Folds walk
   and mend them every summer.
+- **The dusk pulse (6 UW, Jarek's word next morning):** at sunset the leased
+  Skeleton Workers at Greyseam all stopped dead for several minutes, then went on
+  as if nothing had happened. You feel the field swell at dusk yourself, like a
+  breath; Mira has called it a slow heart. Since Midwinter, by the herders' talk.
+  "The dead don't walk in Veymar": it seems to apply, a little, to the Crown's
+  dead too.
