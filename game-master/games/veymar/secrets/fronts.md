@@ -101,6 +101,8 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   week if he nurses in person); isolating the sick; the Crown (a Nazarick healer
   cures it outright: proof the Crown keeps people, and a fear event for the
   devout unless framed). Fear: widows say "no fever at the Tarn".
+  **8 UW:** Hollin nursing in person at Lower Fold (−1 tick/week while he stays),
+  Matthias praying over the sick, two men-at-arms. Ema (#17) turns within days.
 - Lamp Gutters 2→3: glimmer at dusk 7 UW, valley-wide.
 - Survey 1→2: Ostrel climbed the 300 steps 7 UW, measured the threshold and the
   field (88% casting; "environmental interference"); reported.

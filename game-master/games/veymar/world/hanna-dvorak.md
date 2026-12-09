@@ -12,3 +12,11 @@ and did not come back. Three children.
 - **5 UW:** at Ottilie's asking, before the fold, named the cattle buyers as the
   Count's men (they paid some in Völkchenheim scrip) and called the "tithe of
   bodies" a lie. The buyers went back down the gorge.
+- **8 UW:** you apologised for the barn, to her face. She took it. Why no one sent
+  for help: a cough at first; Lower Fold buries its own; the Hall never had a
+  healer to send. She sent for your mother when Ema fell ill, not for you.
+- **8 UW, pledged Lower Fold's voice at your acclamation.** Her terms, which you
+  accepted: a seat on your council while she is headwoman; the spring ploughing by
+  the undead only where and when she says, never near a house with children, and
+  she sees it safe first. The widows' relief made formal, which she insists is owed,
+  not traded. Hollin's fever recipe in writing.

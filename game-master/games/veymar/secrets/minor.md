@@ -44,6 +44,12 @@ Count. **Knows:** the livestock buyers are the Count's men (they paid some in
 Völkchenheim scrip); last autumn's sheep-killers came down from the west, where
 the Western Watch should be. **5 UW:** before her fold, at Ottilie's asking, named the buyers as the Count's
 men and called the tithe rumour a lie; Feelings toward the house −1 → 0.
+**8 UW:** Aurel apologised to her face for the barn, honestly, the first time anyone
+of the house had. With the healers at Ema's bed: Feelings 0 → +1. Grudge eased,
+not gone. **Pledged Lower Fold's voice at the acclamation** (committed) for: a seat on
+the Warden's council while headwoman; spring ploughing by undead only where and when
+she says, never near houses with children; widows' relief formal (she insists it is
+owed, not traded). Got Hollin's fever recipe in writing.
 **Price for staying:** widows' relief, a seat on
 whatever council the Warden keeps, help with the ploughing she can see is safe.
 **Feelings:** −1 (the barn: Jan Dvorak was her husband's uncle). **Talk:** blunt,

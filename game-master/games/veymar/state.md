@@ -3,7 +3,7 @@
 - **When:** 8th day of Upper Wind Month, 0 CE; morning. Deep winter.
 - **Where:** Veyrin Hall
 - **Session:** 2
-- **Week:** 2 (UW 8–14). Actions used: 0 / 3.
+- **Week:** 2 (UW 8–14). Actions used: 1 / 3 (Lower Fold: Hanna and the fever).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,11 +11,11 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-8 UW, morning brief at the Hall after the week-1 world turn (7 UW). News: Ostrel's
-report gone; cupola glimmered at dusk 7 UW (Matthias: "the Lamp calls for its
-Warden"); north drift cleared, first stone today; **lung-fever in Lower Fold** (two
-dead, Hanna's Ema sick, widows loading handcarts for the Tarn); cattle buyers now
-at Upper Fold with the tithe story. Aurel to choose week 2's actions.
+8 UW, late morning, Hanna Dvorak's house at Lower Fold. Aurel came down with Hollin,
+Matthias and two men-at-arms. Matthias has prayed over Ema (5); Hollin is setting
+up steam and willow-bark and will stay to nurse the fold; Matthias goes house to
+house after. Hanna and Aurel are about to talk. Ostrel's census of Lower Fold is
+due to begin about now.
 
 ## Character
 
@@ -74,7 +74,9 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Plans and promises
 
-- **Deferred (5 UW night):** writs to be announced at the oath ceremony; see Hanna when time allows; ask the Commissioner for Ottilie's graves promise at his next visit. 
+- **Promises to Hanna (8 UW):** a seat for her on the Warden's council while she is headwoman; spring ploughing by the undead only where and when she says, never near houses with children, and she sees it safe first; the widows' relief made formal (Hall grain and wood for the Lower Fold widows' houses), given as owed; Hollin's fever recipe in writing.
+
+- **Deferred (5 UW night):** writs to be announced at the oath ceremony; ask the Commissioner for Ottilie's graves promise at his next visit. 
 
 - **Oath plan (5 UW):** swear as Warden with **Matthias as Witness** before the Crown
   accedes under Art. 8, wearing the ring if the Commissioner returns it in time;
@@ -95,7 +97,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
   the Lantern, your first duty under the charter. Carrier: the Death
   Knight, to the Commissioner's office in the palace at E-Rantel, marked for his hand.
 
-- **Acclamation count (need 3 of 4):** Jarek Hruby (Greyseam) **for**, pledged 6 UW. Ondrej Matl (Lampfoot) leans for if Matthias stands Witness. Hanna Dvorak (Lower Fold) open; wants to see you. Radek Sova (Upper Fold) devout, going, Lucan's host: against or absent.
+- **Acclamation count (need 3 of 4):** Jarek Hruby (Greyseam) **for**, pledged 6 UW. Ondrej Matl (Lampfoot) leans for if Matthias stands Witness. **Hanna Dvorak (Lower Fold) for**, pledged 8 UW. Radek Sova (Upper Fold) devout, going, Lucan's host: against or absent.
 - **Skeletons at Greyseam:** 6 UW, ordered to obey Jarek in the work of the diggings; works. They stall for some minutes at the dusk pulse.
 - **Oath terms with Matthias (4 UW):** he witnesses your oath at the stone on a day you name **before 21 UW**, if you swear Art. 4 aloud before the Folds, undertake to seek lawful writs for those who must go, and keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby) or most household heads present. That day he tells his flock those who can wait for spring should wait at home.
 - **Aurel's plan:** Hollin withholds the offer on the 8th; report the three to the Commissioner quietly (sound out Ostrel first: who reads its reports, does it have a form); Matthias denounces; attempt a trial under high justice; ask for the ring ("I know what it is for"); swear. Open question: what to tell the Crown about Hollin.
