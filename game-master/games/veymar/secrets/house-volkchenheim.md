@@ -62,7 +62,8 @@ Völkchenheim's Petition [1/6] (`fronts.md`).
 
 - **Adelheid** (`adelheid-volkchenheim.md`) wants him deposed and the county kept.
 - **Gerold Saxl**, his notary in E-Rantel: ambitious, careful, guilty of the
-  forgery. Shown that the Count is going down, he brings his own copies of the
+  forgery. **Intrigue 3, Charter and Lore 4** (fixed 5 UW). Cross-checks what he
+  can against the Count's buyers' gossip from the Folds. Shown that the Count is going down, he brings his own copies of the
   forged authority to the Crown in exchange for clemency.
 - **Konrad Weil**, bailiff at Harrowgate: loyal while paid, and wages are three
   weeks late.

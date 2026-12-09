@@ -9,3 +9,6 @@ and did not come back. Three children.
   priest".
 - Lower Fold lost sixty men; she is worried about spring ploughing.
 - Not warm toward the house since Katze, but not hostile.
+- **5 UW:** at Ottilie's asking, before the fold, named the cattle buyers as the
+  Count's men (they paid some in Völkchenheim scrip) and called the "tithe of
+  bodies" a lie. The buyers went back down the gorge.

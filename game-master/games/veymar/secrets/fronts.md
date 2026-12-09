@@ -59,6 +59,11 @@ Reason: debt, ambition, fear of exposure (`house-volkchenheim.md`).
 - 6 fill: at the first review (30 LW) the Count presents the petition, evidence
   of disorder and an offer to administer Veymar and guard the Lantern. Albedo
   recommends termination and attachment if Retention or Order has failed.
+**False feed (5 UW, #11 SUCCESS, hidden):** Wendel turned; Tobiah drafts false totals
+and fake concealments for the drop. Saxl swallows them and builds the petition on
+them. When it is filed (step 3) the figures collapse against Ostrel's forms: clock
+−1 then, step 6 badly weakened, Saxl discredited at the Chancellery. Unsealed, so
+the papers cannot be used against the house.
 Weak points: Schwarzbruch slaves, unmanned western watch, Adelheid, Saxl's
 self-interest, Ludmila's canon investigation (due Lower Water).
 
@@ -120,6 +125,10 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   7 UW world turn unless it is refuted in Lower Fold before then by someone the
   fold believes (Aurel in person, Hanna, or Ostrel on the record). Ottilie's word
   alone (6 UW, with the bread) does not do it: the fold sees her linen.
+  **Refuted 5 UW (#10 SUCCESS):** Ottilie, Tobiah, Brandt at Lower Fold; Hanna named
+  the buyers as the Count's men (Völkchenheim scrip) and denounced the rumour.
+  Buyers left down the gorge. **No Exodus tick from it.** Lower Fold selling stops.
+  The Count hears by 7 UW: reacts at the world turn (he knows the Veyrins know).
   No fostering offer (Hollin withholds it, per Aurel). Matthias's silence ends.
 - **Lucan, if not named:** ~9 UW herder note to Hollin asking why; ~10 UW comes
   to the Hall kitchen door with cheese, talks to Dorota (Exodus, Hall cook): she

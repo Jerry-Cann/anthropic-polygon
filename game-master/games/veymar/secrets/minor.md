@@ -38,7 +38,9 @@ remembered. **Fears:** a winter camp with children; undead near children; the
 Count's men. **Limits:** will not let her fold be bought; will not bow to the
 Count. **Knows:** the livestock buyers are the Count's men (they paid some in
 Völkchenheim scrip); last autumn's sheep-killers came down from the west, where
-the Western Watch should be. **Price for staying:** widows' relief, a seat on
+the Western Watch should be. **5 UW:** before her fold, at Ottilie's asking, named the buyers as the Count's
+men and called the tithe rumour a lie; Feelings toward the house −1 → 0.
+**Price for staying:** widows' relief, a seat on
 whatever council the Warden keeps, help with the ploughing she can see is safe.
 **Feelings:** −1 (the barn: Jan Dvorak was her husband's uncle). **Talk:** blunt,
 counts in mouths.
@@ -83,6 +85,17 @@ Fold bridge-tower).
 knowing of the dicing). He passes Saxl the running census figures and any
 "concealment" Ostrel records, via the drop, weekly. He will not alter Ostrel's
 forms (he is afraid of it). Ostrel would notice any tampering at once.
+**5 UW:** missed Ostrel's noon call (night at the Lamp and Ewe: dicing, and paying
+Weil's man with Saxl's silver). Aurel dressed him down (Insight #8 FAILURE, Fortune reroll
+#9 SUCCESS: Aurel read that someone else holds him, beyond the debt; no name). Frightened straight: punctual at the census from now on,
+no more nights out before census days. Still makes the weekly drop, more careful.
+**5 UW afternoon: confessed to Aurel** under pressure: the debt (~3 gold) was to a man
+of bailiff Konrad Weil's at Harrowgate; a notary, Gerold Saxl, paid it and pays him
+(a gold a week) for the running census figures and any "concealment" Ostrel
+records, left weekly in a loose stone in the Lower Fold bridge-tower. One drop made
+(night of 4 UW: Lampfoot pages). Knows nothing else. Begging; terrified of Ostrel.
+**Turned (5 UW):** kept in place, not given to Ostrel. Carries Tobiah's false figures
+to the drop weekly; Saxl's gold goes to the house treasury. Feelings +1 (grateful).
 
 ## Dorota, Hall kitchen
 

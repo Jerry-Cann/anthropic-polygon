@@ -33,7 +33,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Metamagic:** Widen Magic (costs about one extra casting; more prone to bloom or slip in the field)
 - About 5–6 meaningful castings a day; recovers fastest of anyone in the valley.
 
-**Fortune:** 3 / 3
+**Fortune:** 2 / 3
 
 **Conditions:** none
 
@@ -44,7 +44,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 ## Resources
 
 - **Treasury:** 2. One unit is about 100 gold. Tobiah: "forty-one days of silver if nobody eats."
-- **Influence:** 3 (with mortals)
+- **Influence:** 4 (with mortals)
 - **Regard:** 3 (with the Crown)
 - **Standing:** 4
 - **Populace:** 6 (about 1,640 living; one point is about 150 people; the charter's 1,200 is about 3)
@@ -105,14 +105,14 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Open threads
 
-- **"Tithe of bodies" rumour** in Lower Fold (5 UW): strangers from the gorge road buying cattle at half price. Ottilie suspects Völkchenheim (Harrowgate sees every purse); the Count pushed the Company in council (Corvin told her).
+- **"Tithe of bodies" rumour** (5 UW): Völkchenheim's buyers in Lower Fold. **Answered the same day:** Ottilie, with Tobiah and Brandt, got Hanna to name them as the Count's men (Völkchenheim scrip) and call the rumour a lie before her fold; the buyers went back down the gorge. The Count pushed the Company in council (Corvin told Ottilie).
+- **Wendel Pruss confessed (5 UW):** notary **Gerold Saxl** paid his dice debt (owed to a man of bailiff Konrad Weil's, Harrowgate) and pays a gold a week for census figures and any "concealment", left in a loose stone in the Lower Fold bridge-tower. One drop made so far (Lampfoot pages). **Turned 5 UW:** kept in place, spared the lich; carries false totals and invented "concealments" that Tobiah drafts; Saxl's gold goes to the treasury. Ostrel's records untouched.
 
 - **The three:** "Luca" the wool factor = Lucan Ardel, Holy See agent ("Platinum"), with squires Pavo and Sten, at Radek's in Upper Fold. Mean to take Mira over the Stair (~Middle Wind); will act against you if the Commissioner stands at the threshold with you, or at once if they learn the ring is with the Crown. The census reaches Upper Fold mid-month and will record them.
 - **The tower flare (4 UW):** Lampfoot is talking ("the lamp-touched heir lost his temper again").
 - **Art. 8 accession and a sorcerer teacher:** with the King (1–2 weeks). The Commissioner wants an answer on Art. 5 "shall not claim the valley".
 - **The Company's effects:** the Commissioner will search the Katze spoils and bring them next visit (~17–24 UW). He asked you not to ask about the bodies "today".
 - **Writs:** possible under Art. V magistrate powers; the Commissioner would see them first. Each name counts against Retention. Census only at Lampfoot so far.
-- **Wendel Pruss** at the census beside Ostrel; new boots; dices at the Lamp and Ewe. Went there, not home, after the census on 4 UW.
 - The Warden's oath is unsworn (custom: by ~3 MW). The Lamp Night of 1 UW was missed. The Warden's Ring is with the Commissioner "in trust".
 - The Warden's original of the Compact is back at the Hall (Arts. 6–9 known).
 - Commissioner's hints: Völkchenheim "very attentive to the Chancellery"; the southern heirs swear in E-Rantel this month; Warden's Vale has its own exodus.

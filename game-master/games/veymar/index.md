@@ -14,13 +14,15 @@ where it differs, is in `secrets/`.
 - [Mira Veyrin](world/mira-veyrin.md): your sister, 14; sees magic as light (a Talent). Climbs to the threshold at night. Trusts you.
 - [Tobiah Renn](world/tobiah-renn.md): steward. Loyal; won you two concessions at the sealing.
 - Kuba: Tobiah's boy, a Hall runner.
-- Wendel Pruss: Hall under-clerk, 26; the house's clerk at the census. Dices; new boots.
+- Wendel Pruss: Hall under-clerk, 26; the house's clerk at the census. Confessed 5 UW to selling census figures to Saxl.
+- Gerold Saxl: a notary (E-Rantel?), Wendel's paymaster; wants census figures. Never met.
+- Konrad Weil: bailiff at Harrowgate (the Count's toll); one of his men held Wendel's dice debt.
 - Dorota: the Hall cook.
 - The Death Knight: the Crown's, assigned to you. Sent with your sealed letter to E-Rantel the night of 4 UW; back late 5 UW; to Greyseam 6 UW.
 - [Brandt Kessel](world/brandt-kessel.md): master-at-arms, Katze survivor. Told you of the gleaners; walks the Death Knight to Greyseam.
 - [Magister Edric Hollin](world/edric-hollin.md): your tutor; confessed 4 UW to being the Holy See's hidden Witness. Sentenced to redeem himself in your service. Disclosed to the Commissioner in your letter.
 - [Father Matthias Orlík](world/father-matthias.md): priest of the Six, leads the Exodus. Agreed to witness your oath on terms before 21 UW.
-- [Hanna Dvorak](world/hanna-dvorak.md): headwoman of Lower Fold, widowed at Katze. Undecided; her fold follows her.
+- [Hanna Dvorak](world/hanna-dvorak.md): headwoman of Lower Fold, widowed at Katze. 5 UW: named the buyers as the Count's men and called the rumour a lie. Undecided on the 21st; her fold follows her.
 - [Jarek "Flint" Hruby](world/jarek-hruby.md): foreman of the Greyseam lampstone diggings. Pragmatic; stays if the diggings pay.
 - [Ondrej Matl](world/lampfoot.md): reeve of Lampfoot. Cautious; leans the way the chapel leans.
 - [Radek Sova](world/upper-fold.md): headman of Upper Fold. Devout; means to go.

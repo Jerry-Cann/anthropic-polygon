@@ -75,3 +75,5 @@ letter to the Commissioner himself. As a woman of the Six she recognises penance
 (confessed to Matthias, a sentence served). **Working peace:** courtesy at table, no
 public breach; not forgiveness. Her condition: Mira's lessons only with someone else
 in the room, door open. She means to speak to Hollin herself once.
+
+**Ratings (as agent, fixed 5 UW):** Presence 3 (Lady of the Hall; carries a room in mourning), Oratory 2 (chapel readings), Insight 2, Stewardship 2 (runs the relief), others 0. In Lower Fold her relief work gives her standing with the widows.
