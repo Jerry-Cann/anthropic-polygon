@@ -1,9 +1,9 @@
 # State: The Hold of Veymar
 
-- **When:** 4th day of Upper Wind Month, 0 CE; late afternoon. Deep winter, snow on the valley floor.
-- **Where:** Lampfoot, by the chapel
+- **When:** 8th day of Upper Wind Month, 0 CE; morning. Deep winter.
+- **Where:** Veyrin Hall
 - **Session:** 2
-- **Week:** 1 (UW 1–7). Actions used: 3 / 3 (the charter sealing; Hollin's confession to Matthias; Greyseam).
+- **Week:** 2 (UW 8–14). Actions used: 0 / 3.
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,10 +11,11 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-6 UW, early afternoon. Aurel has left Greyseam after the skeletons arrived and were
-put under Jarek; the Death Knight is clearing the north drift (done by evening of
-7 UW). Week 1's actions are spent; a visit to Hanna Dvorak at Lower Fold is a week-2
-action (from 8 UW). World turn for week 1 on 7 UW.
+8 UW, morning brief at the Hall after the week-1 world turn (7 UW). News: Ostrel's
+report gone; cupola glimmered at dusk 7 UW (Matthias: "the Lamp calls for its
+Warden"); north drift cleared, first stone today; **lung-fever in Lower Fold** (two
+dead, Hanna's Ema sick, widows loading handcarts for the Tarn); cattle buyers now
+at Upper Fold with the tithe story. Aurel to choose week 2's actions.
 
 ## Character
 
@@ -42,7 +43,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 2. One unit is about 100 gold (1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8). Tobiah: "forty-one days of silver if nobody eats."
+- **Treasury:** 2 (strongbox ~170 gold on 8 UW; about five gold a day goes out). One unit is about 100 gold (1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8). Tobiah: "forty-one days of silver if nobody eats."
 - **Influence:** 4 (with mortals)
 - **Regard:** 3 (with the Crown)
 - **Standing:** 4
@@ -105,7 +106,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **First charter review:** 30 Lower Wind (about 12 weeks). Shows 1,100 living, order, 200 gold (Treasury 2), and the innovation report.
 - **The departure:** **21 UW**, to the Kettle Tarn: ~200 committed, as many wavering. Without Lucan there is no Stair; Matthias is reconsidering a winter camp.
 - **Matthias's silence on Lucan:** extended to the oath day; **17 UW at the latest** (oath by then), sooner if Lucan stirs or the ring comes.
-- **The Lamp:** thinning faster weekly since midwinter (Mira: "a month, maybe two").
+- **The Lamp:** thinning faster weekly since midwinter (Mira: "a month, maybe two"). Cupola glimmered at dusk 7 UW, seen valley-wide.
+- **Lower Fold fever [1/6]:** lung-fever; two dead by 7 UW; Hanna's daughter Ema sick. Worse each week untreated, worse still if the sick crowd into a camp.
 
 ## Open threads
 
