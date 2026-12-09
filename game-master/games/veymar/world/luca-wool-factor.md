@@ -8,3 +8,13 @@ What Upper Fold gossip says, as it reached the Hall.
 - Says he is waiting to buy the spring clip early, before the Corelyn agents come.
 - Goes to the chapel at Lampfoot on feast days; on friendly terms with the priest.
 - You have not met him.
+
+## The truth, from Hollin (4 UW, on the road)
+
+- **Lucan Ardel**, about 34, a field agent of the Holy See. Not a wool buyer. Wears
+  a ring that makes him look older, broken-nosed and grey. "Platinum, as the
+  adventurers reckon it", a hunter and scout who can disappear in open country.
+- His "drovers" **Pavo and Sten** are young squires of the Six, real soldiers.
+- They sleep at Radek Sova's house in Upper Fold. Lucan knows the Smugglers' Stair.
+- Lucan's orders: take Mira to the Holy City, keep the Lamp from the undead king,
+  and act against you if the Lamp is opened for him.

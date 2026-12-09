@@ -21,3 +21,6 @@ The congregation of the Six in Veymar, preparing to leave.
   Kettle Tarn shielings first and crossing "when the Gods open the way".
 - **Mood toward the house:** cool. Many blame your father and brother for the
   Company of the Lamp. They expect you to kneel to the undead king.
+- **Burial:** the faithful bury their dead whole, facing the Witness Pass, so they
+  "rise whole" and a priest may raise them if the Gods allow. Burning is for plague
+  dead and the damned.

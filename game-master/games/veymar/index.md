@@ -15,13 +15,13 @@ where it differs, is in `secrets/`.
 - [Tobiah Renn](world/tobiah-renn.md): steward of Veyrin Hall. Loyal; worried about money.
 - Kuba: Tobiah's boy, a Hall runner. Brought word of the Commissioner to the chapel.
 - [Brandt Kessel](world/brandt-kessel.md): master-at-arms, one of eleven who came back from Katze. Loyal; haunted.
-- [Magister Edric Hollin](world/edric-hollin.md): your tutor since you were nine; hedge wizard. Fond of you; now teaching Mira.
+- [Magister Edric Hollin](world/edric-hollin.md): your tutor; confessed 4 UW to being the Holy See's hidden Witness. Sentenced to redeem himself in your service.
 - [Father Matthias Orlík](world/father-matthias.md): priest of the Six at Lampfoot, leading the faithful toward the Theocracy. Once your confessor; now cool.
 - [Hanna Dvorak](world/hanna-dvorak.md): headwoman of Lower Fold, widowed at Katze. Undecided; her fold follows her.
 - [Jarek "Flint" Hruby](world/jarek-hruby.md): foreman of the Greyseam lampstone diggings. Pragmatic; stays if the diggings pay.
 - [Ondrej Matl](world/lampfoot.md): reeve of Lampfoot. Cautious; leans the way the chapel leans.
 - [Radek Sova](world/upper-fold.md): headman of Upper Fold. Devout; means to go.
-- [Luca the wool factor](world/luca-wool-factor.md): Re-Estize wool buyer wintering at Upper Fold. A stranger.
+- [Luca the wool factor](world/luca-wool-factor.md): really Lucan Ardel, Holy See agent, at Radek's in Upper Fold with two squires (Pavo, Sten). Means to take Mira. Does not know you know.
 - [Assessor Ostrel](world/ostrel.md): Elder Lich of the Chancellery, Resident Assessor. Lives at the Hall; counts everything; reports every 7th day.
 - [Pandora's Actor](world/pandoras-actor.md): Royal Commissioner for Veymar; egg-faced, theatrical, a level of power you can't measure. Sealed your charter generously; holds your father's ring in trust.
 - Yuri Alpha: the Commissioner's aide, a maid in armoured gauntlets and spectacles. Kind to Mira.

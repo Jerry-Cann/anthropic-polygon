@@ -58,3 +58,47 @@ explains the vigil. Exposed to Nazarick, he is dead, or left in place as a chann
 **Talk:** dry, kindly, Latinate asides, schoolmaster patience; deflects personal
 questions with a joke about his chilblains. "A sorcerer reads the world the way a
 cat reads a room, my lord: badly, and with complete confidence."
+
+## Mira's drawings (fixed 4 UW)
+
+About forty sheets since Middle Earth, each dated in Hollin's hand. He has sent
+three originals (nos. 12, 19, 27: the field map and two cupola sheets) south with
+his "sister" letter. Two recent sheets show the **threshold stone and relief from close up,
+at night**, dated within the past fortnight: Mira drew them after her climbs.
+Numbered 1–41; nos. 12, 19, 27 are missing. Asked, he says she spoiled them and
+they went in the brazier (a lie; Insight DC 14 to sense it).
+
+**4 UW:** asked about the missing sheets, he lied (brazier). Aurel sensed the
+answer was too ready (Insight PARTIAL) and Hollin saw him sense it. Hollin is now
+wary: tonight he moves the "herbal" from the second shelf into the locked box
+under his cot, and his next letter south (via the Upper Fold herder) says the
+heir "begins to ask the right questions".
+**4 UW, second visit (Mira present):** admitted sending the three sheets "south,
+to the old priories, to learn what she is". Named "Brother Aldric, archivist of
+the Priory of the Witness", carried "by an Upper Fold herder who knows the Stair"
+at midwinter. Aldric is invented (Aurel sensed it: Insight SUCCESS). The herder
+part is true: the sheets went to Lucan at Upper Fold, who sent them over the
+Stair. Hollin is now badly frightened of exposure.
+
+## 4 UW: confession (half-turned)
+
+Confessed to Aurel he is the Holy See's unannounced Witness in the Hall (did not
+say "Windflower"). Told everything but Lucan's name: the south's beliefs (vigil,
+"the Lamp knows its Warden", god-kin, the Magocrat path as the south records it),
+Art. 6 within-the-valley succession, Lucan's Art. 9 argument, the fostering offer
+he is to carry to Ottilie on 8 UW, the plan to take Mira separately over the
+Stair "before the faithful cross", and that the men beyond the pass will act
+against Aurel if the Lamp seems opened for Nazarick.
+**He knows (from Mira, this morning) that the ring is with the Commissioner. He
+has NOT reported it and will not:** he knows it would trigger Severance. Unless
+Aurel tells him otherwise he will still carry the fostering offer on 8 UW, because
+refusing would alert Lucan. Feelings +2 (ashamed, relieved). Not yet fully turned:
+he still will not name Lucan inside the Hall while Ostrel lives there.
+
+## 4 UW: turned
+
+Sentenced privately by Aurel for high treason "to redemption by service" (not
+recorded with Ostrel). Knelt and accepted. **Turned.** On the walk to Lampfoot he
+named Lucan Ardel ("Luca"), Pavo and Sten, at Radek Sova's in Upper Fold;
+Platinum-grade, a disguise ring; the Stair; Lucan's plan for Mira. Confessed to
+Matthias with Aurel present. Feelings +3.

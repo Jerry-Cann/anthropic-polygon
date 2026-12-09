@@ -47,3 +47,22 @@ expects Aurel to kneel. He prays for him nightly and would be glad to be wrong.
 **Talk:** warm baritone, sermon cadence, plain words for plain people; with Aurel,
 the old confessor's bluntness. "I am not asking you to defy them, Aurel. I am
 asking you to let us go before they finish counting us."
+
+## 4 UW: told by Hollin's confession (Aurel present)
+
+Knows Lucan's designs on Mira, and that Hollin was the "Witness among us". Has
+broken with Lucan in his heart. **Agreed to hold off naming him until the 8th**
+(the offer day), unless Lucan moves on Mira first; condition: the three are not
+handed to the lich or the Crown's undead. Without Lucan there is no Stair
+crossing; he now doubts a winter Tarn camp. He still wants the faithful **out of
+the census** ("not written in its book") above all, which is why the 21st stands
+for now. What would move the 21st: a way for the faithful not to be counted or
+not to fear the count (Kettle Tarn registered as a winter fold, or the Crown's
+promise on souls and graves), or the pass. Feelings toward Aurel: 0 (was −1).
+**4 UW: terms accepted.** Aurel accepted his three terms (Art. 4 aloud; seek writs;
+keep the chapel and the graves). Matthias will witness the oath at the stone on a
+day Aurel names before 21 UW, with the acclamation (three of the four headmen:
+Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby; or a majority of household
+heads present). On the oath day he tells the flock that those who can wait for
+spring should wait at home: **Exodus −1 on the day, and the 21st becomes "those
+who will not wait"** (Upper Fold zealots mostly). Feelings toward Aurel +1.

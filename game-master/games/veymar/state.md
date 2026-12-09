@@ -1,9 +1,9 @@
 # State: The Hold of Veymar
 
-- **When:** night of the 3rd day of Upper Wind Month, 0 CE. Deep winter, snow on the valley floor.
-- **Where:** Veyrin Hall
+- **When:** 4th day of Upper Wind Month, 0 CE; late afternoon. Deep winter, snow on the valley floor.
+- **Where:** Lampfoot, by the chapel
 - **Session:** 1
-- **Week:** 1 (UW 1–7). Actions used: 1 / 3 (the charter sealing).
+- **Week:** 1 (UW 1–7). Actions used: 2 / 3 (the charter sealing; Hollin's confession to Matthias).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,11 +11,12 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-Night of 3 UW, going on to the morning of 4 UW. Aurel has spent the evening with
-the Hall Chronicle (findings in `world/house-veyrin.md`); no action spent. He
-means to talk to Tobiah, Hollin and Brandt. Mira is asleep; she told him of her
-Talent (`world/mira-veyrin.md`). Ottilie keeps her own counsel. Ostrel is lodged
-in a locked, hearthless room; the census of Lampfoot begins at first light.
+4 UW, late afternoon, leaving Father Matthias's house in Lampfoot with Hollin.
+Aurel has accepted Matthias's oath terms (see Open threads). Matthias will hear
+Hollin's full confession at the altar rail later. Ostrel and Wendel are finishing
+the day's census at Lampfoot cross. Aurel means to sound out Ostrel about its
+reports, then back to the Hall; before dawn on 5 UW, the Death Knight goes to
+Greyseam with Brandt (action 3).
 
 ## Character
 
@@ -33,7 +34,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Metamagic:** Widen Magic (costs about one extra casting; more prone to bloom or slip in the field)
 - About 5–6 meaningful castings a day; recovers fastest of anyone in the valley.
 
-**Fortune:** 2 / 3
+**Fortune:** 3 / 3
 
 **Conditions:** none
 
@@ -57,6 +58,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Greyseam lampstone:** the Hold's main cash; short of hands, deep levels flooding. Sold to enchanters through dealers. [world](world/greyseam.md)
 - **[Tobiah Renn](world/tobiah-renn.md), steward (reliable tie):** honest to the copper; runs the accounts and the household (Stewardship 4). Will arrange true figures as favourably as they go; will not forge them.
 - **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** Fighter, veteran, one of the eleven from Katze. Commands the household men. Freezes near the undead.
+- **Census clerk:** Wendel Pruss, under-clerk, sits beside Ostrel from 4 UW. Tobiah warned he dices at the Lamp and Ewe ("said it was paid off").
 - **Aurel's own signet:** a small silver seal ring cut at his majority, the house lamp with a crescent for a younger son. Not the Warden's seal (that was the lost ring's bezel).
 - **Charter grants (sealed 3 UW):** one Death Knight and twenty Skeleton Workers free for the season (+20 more agreed at sealing); undead labour at half rate; low and high justice; Crown magistrate's powers "as needful"; exemption from levy and assessment.
 
@@ -65,6 +67,12 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Reliable: [Tobiah Renn](world/tobiah-renn.md).**
 - **Complicated: [Father Matthias Orlík](world/father-matthias.md):** once his confessor; leads the Exodus; blames the house for the Company of the Lamp. Will stand Witness to Aurel's oath only if he swears Art. 4 before the Folds.
 
+- **The tower flare (4 UW, late morning):** in anger at Hollin, Aurel's magic bloomed: brazier roared, Mira's drawings scorched, flash seen from the yard. Will be talk in Lampfoot by evening ("the lamp-touched heir lost his temper again").
+- **Oath terms agreed with Matthias (4 UW):** he will witness Aurel's oath at the stone on a day Aurel names **before 21 UW**, if Aurel swears Art. 4 aloud before the Folds, undertakes to seek lawful writs for those who must go, and to keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek, Hanna, Ondrej, Jarek) or most household heads present. On that day Matthias tells his flock those who can wait for spring should wait at home.
+- **Matthias's silence on Lucan:** until 8 UW (or sooner if Lucan moves on Mira); the three not to be handed to the lich or the undead.
+- **Aurel's plan:** stop the offer on the 8th; report the three to the Commissioner quietly (via Ostrel, to be sounded out); Matthias denounces; attempt a trial; ask for the ring; swear.
+- **Hollin:** confessed and turned 4 UW, sentenced privately to redemption by service. Knows the ring is with PA and has not told the south.
+- **Tomorrow (5 UW):** Death Knight to Greyseam with Brandt before first light (action 3).
 - **Promise to Mira (3 UW):** he will not tell Ottilie about her Talent, and will not let anyone take her; "a good future, here, together as family".
 
 ## Clocks the character knows about

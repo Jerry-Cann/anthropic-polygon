@@ -23,3 +23,7 @@ The sealed tower on the spur above Lampfoot.
   the past fortnight. You have not seen it. The Lamp Night of 1 UW was missed.
 - **Under the charter** the Lantern is reserved to the Crown: no one may open,
   enter or damage it without the Commissioner's leave.
+- **Hollin (4 UW):** the Lamp feeds on the sworn Warden's vigil, his strength or
+  his mana; "the Lamp knows its Warden", and the saying about the ring is meant
+  literally in the south's records: the Warden's ring is how it knows him. Only a
+  sworn Warden's vigil feeds it. Sky-folk gold in the bowl feeds it too.

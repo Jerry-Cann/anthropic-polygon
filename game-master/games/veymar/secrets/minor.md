@@ -53,7 +53,13 @@ sharpens this). **Secret:** sheltering **Tavi**, 19, a runaway debtor-slave from
 Schwarzbruch, in the old north drift. Tavi has whip scars and can describe the
 pens, the guards and the ledger-keeper. Tavi fears being sent back above all.
 Jarek would take Skeleton Workers for pumping and hauling in the deep levels in
-exchange for shares of the yield. **Feelings:** +1. **Talk:** gravel voice,
+exchange for shares of the yield.
+**The north-drift fall (fixed 4 UW):** a roof fall last autumn sealed the inner
+north seam, the clearest stone Greyseam had (~2 Treasury of stone a season once
+reopened, no pumping needed). Tavi hides in the outer old workings of that same
+drift. If the Death Knight is sent to clear the fall, Jarek tries to steer it to
+the deep galleries instead, then moves Tavi to the shieling huts above the
+diggings by night. **Feelings:** +1. **Talk:** gravel voice,
 mining words, a cough.
 
 ## Radek Sova, headman of Upper Fold
@@ -73,6 +79,10 @@ Ottilie's example or by Crown guarantees made in public. **Feelings:** 0.
 him. He will steal the Letter of Recognition at Petition step 5. Weak; confesses
 under pressure; knows only Saxl's name and the drop (a loose stone in the Lower
 Fold bridge-tower).
+**From 4 UW he is the house clerk beside Ostrel at the census** (Aurel's choice,
+knowing of the dicing). He passes Saxl the running census figures and any
+"concealment" Ostrel records, via the drop, weekly. He will not alter Ostrel's
+forms (he is afraid of it). Ostrel would notice any tampering at once.
 
 ## Dorota, Hall kitchen
 

@@ -64,3 +64,11 @@ the thaw.
 −1 toward the house. Many blame Corvin and Ludo for the Company of the Lamp's dead.
 They know the edicts were read at Lampfoot cross. They do not believe the Crown
 would burn a caravan of families: they have no precedent yet.
+
+## Burial (fixed 4 UW)
+
+The Six's faithful in Veymar bury whole, facing the Witness Pass, so the dead
+"rise whole" and can be raised by a priest if the Gods allow. Burning is for
+plague dead and the damned. A Warden ordering the dead burned would read as
+desecration and as an admission that the undead crown takes bodies: a fear
+event (Exodus +1) and Matthias would oppose it from the pulpit.

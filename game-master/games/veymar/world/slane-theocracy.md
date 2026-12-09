@@ -16,3 +16,10 @@ The realm of the Six Great Gods, south beyond the mountains.
 - **Toward the undead king:** everyone assumes enmity. Nobody in Veymar knows
   anything for certain.
 - Your mother's family are of the Six; she speaks of the Holy City with reverence.
+- **Hollin (4 UW):** the Holy See has kept an unannounced Witness in the Hall for
+  twelve years (Hollin). Men of the Six are in the valley now; Hollin won't name
+  them. Their reading: the missed Lamp Night of 1 UW is a breach under Art. 9
+  that releases the Holy See from Art. 5 ("shall not raise hand against the
+  Warden's house"). Hollin calls it sophistry, since no Warden was sworn. If the
+  Lamp seems opened for the undead king, they will act against you. They mean to
+  take Mira to the Holy City.

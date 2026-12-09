@@ -129,6 +129,9 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 - **3 UW** (done): Requiem; 21 UW named; Aurel stayed, so PA waited in the Hall
   (no walk-down, no Exodus tick). Charter sealed with amendments
   (`pandoras-actor.md`). PA leaves at dusk; Ostrel and the Death Knight stay.
+- 4 UW: tower flare (hard bargain): Lampfoot talk by evening; Ostrel hears it at
+  census and files it as "irregularity, unclassified: uncontrolled casting by the
+  Warden-Administrator" in the 7 UW report. Hanna hears it by 6 UW.
 - 4 UW: census begins at Lampfoot; Lower Fold 8–10, Greyseam 11–12, Upper Fold
   13–15 (Radek's herders hide three households; Ostrel reports "concealment").
 - 5 UW: Völkchenheim buyers at Lower Fold. 6 UW: 40 Skeleton Workers arrive (20 + 20 agreed at sealing).
@@ -150,5 +153,7 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   Aurel does not yet know it is the Lantern's key, only the house's ring.
 - Truth 2: Art. 7 text read 3 UW; Mira's Talent (thinning, faster since midwinter;
   ring is "our gold") 3 UW; Hall Chronicle (vigil, Brigida's coin) 3 UW night.
-- Truth 3: Mira says Hollin keeps her Talent drawings (3 UW).
+- Truth 3: Mira says Hollin keeps her Talent drawings (3 UW). **4 UW: Hollin
+  confessed** (all but Lucan's name); Aurel knows the fostering offer and Mira's
+  separate crossing are coming.
 - Truth 4: "took the Lamp's lessons" (Chronicle, 3 UW).

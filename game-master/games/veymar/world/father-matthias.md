@@ -16,3 +16,8 @@ power: healing, cures for fever and poison.
   threshold within the month if you swear as your fathers did, before the Folds,
   with Article 4 in your mouth: no one of the valley barred from the pass. He
   will not witness an oath that "hands the Lamp to that king's book-keepers".
+- **4 UW:** heard Hollin's confession with you. Will hold off naming "Luca" until
+  the 8th, unless Mira is threatened first, provided the three are not handed to
+  the lich or the undead. Without a guide he doubts the Stair and a winter camp.
+  The 21st stands for now because his people want to be gone "before they're
+  written in its book": the census is the fear.

@@ -62,3 +62,15 @@ spears, mostly old men and boys now. Money is thin: Tobiah has the figures.
 - Tamas and Brigida are both said to have "taken the Lamp's lessons". Nothing says
   what those were.
 - The coppers folk drop in the bowl stay there; the steward empties them yearly.
+
+## What Hollin says the south believes (4 UW)
+
+- **God-kin:** the Lamplighter was one of the sky-folk, like the gods the Six were
+  and the Kings of Greed; his blood runs in the house. The Holy See counts the
+  Veyrins as god-kin, which is why it watches the blood and wants Mira.
+- **The Magocrat path** (as the south records it): blood, rule, the oath at the
+  stone before a Witness and the acclamation of the Folds, then one full night's
+  vigil spent to the last drop, and the Lamp answering. What it gives, the
+  records don't say; "the Lamp's lessons" follow.
+- **Art. 6:** if you died while Mira was beyond the pass, the Wardenship would not
+  go to her but to the eldest of the blood still in the valley.
