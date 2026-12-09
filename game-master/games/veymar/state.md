@@ -2,7 +2,7 @@
 
 - **When:** 4th day of Upper Wind Month, 0 CE; late afternoon. Deep winter, snow on the valley floor.
 - **Where:** Lampfoot, by the chapel
-- **Session:** 1
+- **Session:** 2
 - **Week:** 1 (UW 1–7). Actions used: 2 / 3 (the charter sealing; Hollin's confession to Matthias).
 
 Only what is true right now. This file is read in full at the start of every
@@ -64,31 +64,35 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Ties
 
-- **Reliable: [Tobiah Renn](world/tobiah-renn.md).**
-- **Complicated: [Father Matthias Orlík](world/father-matthias.md):** once his confessor; leads the Exodus; blames the house for the Company of the Lamp. Will stand Witness to Aurel's oath only if he swears Art. 4 before the Folds.
+- **Reliable: [Tobiah Renn](world/tobiah-renn.md).** Gave the full reckoning 4 UW (the Company cost ~3 years' lampstone).
+- **[Father Matthias Orlík](world/father-matthias.md):** warmer since 4 UW. Agreed oath terms (below); silent on Lucan until 8 UW, on condition the three are not handed to the lich or the undead.
+- **[Lady Ottilie](world/lady-ottilie.md):** knows from you that the Katze dead were not left in peace; keeps it from the widows. Wants a promise for the churchyard **from the Crown**; keeps her own counsel on the 21st. You told her "the chapel is safe" (your word, not the Crown's).
+- **[Mira](world/mira-veyrin.md):** told you her Talent. Promise: you won't tell Ottilie, and won't let anyone take her. She climbs to the threshold at night (Hollin told you; you haven't raised it with her).
+- **[Brandt Kessel](world/brandt-kessel.md):** told you what he saw at Katze. Walks the Death Knight to Greyseam with you at dawn 5 UW.
+- **[Magister Hollin](world/edric-hollin.md):** confessed and turned 4 UW; sentenced privately to redeem himself in your service. Knows the ring is with the Commissioner and has not told the south. Will withhold the 8 UW wardship offer.
+- **[Pandora's Actor](world/pandoras-actor.md):** generous at the sealing; holds the ring in trust; carries Art. 8 and the teacher request to the King.
 
-- **The tower flare (4 UW, late morning):** in anger at Hollin, Aurel's magic bloomed: brazier roared, Mira's drawings scorched, flash seen from the yard. Will be talk in Lampfoot by evening ("the lamp-touched heir lost his temper again").
-- **Oath terms agreed with Matthias (4 UW):** he will witness Aurel's oath at the stone on a day Aurel names **before 21 UW**, if Aurel swears Art. 4 aloud before the Folds, undertakes to seek lawful writs for those who must go, and to keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek, Hanna, Ondrej, Jarek) or most household heads present. On that day Matthias tells his flock those who can wait for spring should wait at home.
-- **Matthias's silence on Lucan:** until 8 UW (or sooner if Lucan moves on Mira); the three not to be handed to the lich or the undead.
-- **Aurel's plan:** stop the offer on the 8th; report the three to the Commissioner quietly (via Ostrel, to be sounded out); Matthias denounces; attempt a trial; ask for the ring; swear.
-- **Hollin:** confessed and turned 4 UW, sentenced privately to redemption by service. Knows the ring is with PA and has not told the south.
-- **Tomorrow (5 UW):** Death Knight to Greyseam with Brandt before first light (action 3).
-- **Promise to Mira (3 UW):** he will not tell Ottilie about her Talent, and will not let anyone take her; "a good future, here, together as family".
+## Plans and promises
+
+- **Oath terms with Matthias (4 UW):** he witnesses your oath at the stone on a day you name **before 21 UW**, if you swear Art. 4 aloud before the Folds, undertake to seek lawful writs for those who must go, and keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby) or most household heads present. That day he tells his flock those who can wait for spring should wait at home.
+- **Aurel's plan:** Hollin withholds the offer on the 8th; report the three to the Commissioner quietly (sound out Ostrel first: who reads its reports, does it have a form); Matthias denounces; attempt a trial under high justice; ask for the ring ("I know what it is for"); swear. Open question: what to tell the Crown about Hollin.
+- **Tomorrow (5 UW), before first light:** the Death Knight to Greyseam by the upper track with Brandt, to clear the north-drift fall (action 3). Jarek will want shares.
 
 ## Clocks the character knows about
 
 - **First charter review:** 30 Lower Wind (about 12 weeks). Shows 1,100 living, order, 200 gold (Treasury 2), and the innovation report.
-- **The departure:** named for **21 UW**: the faithful go up to the Kettle Tarn shielings after the morning office. How many go is unknown.
+- **The departure:** **21 UW**, to the Kettle Tarn: ~200 committed, as many wavering. Without Lucan there is no Stair; Matthias is reconsidering a winter camp.
+- **Matthias's silence on Lucan:** ends **8 UW**.
+- **The Lamp:** thinning faster weekly since midwinter (Mira: "a month, maybe two").
 
 ## Open threads
 
-- Art. 8 accession and a sorcerer teacher: PA carries both to Ainz (1–2 weeks). He wants an answer on Art. 5 "shall not claim the valley"; Aurel said his actions would answer.
-- PA will search the Katze spoils for the Company's personal effects and bring them next visit (2–3 weeks). He asked Aurel not to ask about the bodies today: "ask another day, alone, and decide first whether you want the answer."
-- **Said to Ottilie (3 UW dusk):** "the chapel is safe". PA promised nothing about the chapel; nothing threatens it yet. Told her of the effects search.
-- PA hinted: Völkchenheim "very attentive to the Chancellery"; the southern heirs all swear in E-Rantel this month; Warden's Vale has its own exodus.
-- Writs of transit: possible under Art. V magistrate powers; PA would see them first. Each name still counts against Retention.
-- Assessor Ostrel (Elder Lich) arrives with the Commissioner to live in Veymar and count everyone.
-- The Lamp Night of 1 UW passed with no sworn Warden: the first missed in the house chronicle.
-- The Warden's oath is unsworn (custom: within a month of today's rite). The Warden's Ring is held by Pandora's Actor "in trust".
-- The Warden's original of the Compact is back at the Hall (Arts. 6–9 now known).
-- The Lantern's cupola glimmered twice at dusk this fortnight (herders' report).
+- **The three:** "Luca" the wool factor = Lucan Ardel, Holy See agent ("Platinum"), with squires Pavo and Sten, at Radek's in Upper Fold. Mean to take Mira over the Stair (~Middle Wind); will act against you if the Commissioner stands at the threshold with you, or at once if they learn the ring is with the Crown. The census reaches Upper Fold mid-month and will record them.
+- **The tower flare (4 UW):** Lampfoot is talking ("the lamp-touched heir lost his temper again").
+- **Art. 8 accession and a sorcerer teacher:** with the King (1–2 weeks). The Commissioner wants an answer on Art. 5 "shall not claim the valley".
+- **The Company's effects:** the Commissioner will search the Katze spoils and bring them next visit (~17–24 UW). He asked you not to ask about the bodies "today".
+- **Writs:** possible under Art. V magistrate powers; the Commissioner would see them first. Each name counts against Retention. Census only at Lampfoot so far.
+- **Wendel Pruss** at the census beside Ostrel; new boots; dices at the Lamp and Ewe.
+- The Warden's oath is unsworn (custom: by ~3 MW). The Lamp Night of 1 UW was missed. The Warden's Ring is with the Commissioner "in trust".
+- The Warden's original of the Compact is back at the Hall (Arts. 6–9 known).
+- Commissioner's hints: Völkchenheim "very attentive to the Chancellery"; the southern heirs swear in E-Rantel this month; Warden's Vale has its own exodus.

@@ -12,3 +12,9 @@ people.
 - **Mood:** practical. Few here talk of leaving; they talk of wages.
 - **Old grudge:** some years ago Völkchenheim offered to buy the diggings and then
   sent men to "inspect" when refused. Greyseam remembers.
+- **North drift:** a roof-fall last autumn sealed the inner north seam, by Jarek's
+  word the clearest stone in the diggings. Clearing it opens a face at once.
+- **Deep galleries:** flooded since Earth Month; the pump crew died at Katze. Jarek
+  says forty pair of hands: twenty on pumps, twenty digging and hauling.
+- The 40 Skeleton Workers (from 6 UW) are meant for the pumps and hauling; the
+  Death Knight for the fall. Plan: let it work where the men aren't.

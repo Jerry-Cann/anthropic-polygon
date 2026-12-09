@@ -10,13 +10,16 @@ where it differs, is in `secrets/`.
 
 ## People
 
-- [Lady Ottilie Veyrin](world/lady-ottilie.md): your mother, widowed at Katze, devout of the Six. Loving, grieving, afraid of the new crown.
-- [Mira Veyrin](world/mira-veyrin.md): your sister, 14; the blood runs strong in her. Close, restless, keeping something back.
-- [Tobiah Renn](world/tobiah-renn.md): steward of Veyrin Hall. Loyal; worried about money.
-- Kuba: Tobiah's boy, a Hall runner. Brought word of the Commissioner to the chapel.
-- [Brandt Kessel](world/brandt-kessel.md): master-at-arms, one of eleven who came back from Katze. Loyal; haunted.
+- [Lady Ottilie Veyrin](world/lady-ottilie.md): your mother. Wants the Crown's promise for the graves; keeps her counsel on the 21st.
+- [Mira Veyrin](world/mira-veyrin.md): your sister, 14; sees magic as light (a Talent). Climbs to the threshold at night. Trusts you.
+- [Tobiah Renn](world/tobiah-renn.md): steward. Loyal; won you two concessions at the sealing.
+- Kuba: Tobiah's boy, a Hall runner.
+- Wendel Pruss: Hall under-clerk, 26; the house's clerk at the census. Dices; new boots.
+- Dorota: the Hall cook.
+- The Death Knight: the Crown's, assigned to you; stood at the Hall well since 3 UW. To Greyseam 5 UW.
+- [Brandt Kessel](world/brandt-kessel.md): master-at-arms, Katze survivor. Told you of the gleaners; walks the Death Knight to Greyseam.
 - [Magister Edric Hollin](world/edric-hollin.md): your tutor; confessed 4 UW to being the Holy See's hidden Witness. Sentenced to redeem himself in your service.
-- [Father Matthias Orlík](world/father-matthias.md): priest of the Six at Lampfoot, leading the faithful toward the Theocracy. Once your confessor; now cool.
+- [Father Matthias Orlík](world/father-matthias.md): priest of the Six, leads the Exodus. Agreed to witness your oath on terms before 21 UW.
 - [Hanna Dvorak](world/hanna-dvorak.md): headwoman of Lower Fold, widowed at Katze. Undecided; her fold follows her.
 - [Jarek "Flint" Hruby](world/jarek-hruby.md): foreman of the Greyseam lampstone diggings. Pragmatic; stays if the diggings pay.
 - [Ondrej Matl](world/lampfoot.md): reeve of Lampfoot. Cautious; leans the way the chapel leans.
