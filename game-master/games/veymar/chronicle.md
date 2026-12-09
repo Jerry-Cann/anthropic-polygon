@@ -101,3 +101,53 @@ skeletons). #4–5 Aurel reading Hollin's lies about the drawings.
 deadline; Ottilie's demand for a Crown promise on the graves; the oath date and the
 four headmen (Radek is Lucan's host); the Lamp thinning; Greyseam at dawn; the
 world turn on 7 UW.
+
+## Session 3: Letters and Wages (4 UW late afternoon – 8 UW early afternoon, 0 CE)
+
+**Events.** At Lampfoot cross Ostrel explained its protocol: weekly reports to the
+Chancellery (copy to the Commissioner); absences over three days flagged unless the
+Warden registers a change of domicile within the domain; writs registered
+"authorized pending ruling"; no form for the Commissioner alone. That night Aurel
+wrote a sealed letter to the Commissioner (Lucan and the squires, Hollin's role and
+turning, Mira's Talent, the plea to deal with the three quietly after denunciation,
+and the ring as the Lantern's key) and sent it to E-Rantel by the Death Knight,
+cross-country by night. On 5 UW Mira asked where the Knight had gone; Aurel told her
+the truth, then everything (Lucan, Hollin), confined her to the Hall and spur, and
+she confessed her night climbs and drew the threshold: threads knotted in the stone,
+the ring a lit keyhole, a thirsty bowl, and three notes of which only the first
+sounds. Aurel read it as **ring, blood, oath**; Hollin gave the oath's words and who
+may Witness. Ottilie told Aurel of the cattle buyers' "tithe of bodies" story and
+that the Count had asked the King's council for Veymar's sons; Aurel told her
+everything, and she turned against the fostering offer and made a working peace
+with Hollin. She led Tobiah, Brandt and four men to Lower Fold, where Hanna named the
+buyers as the Count's men and called the rumour a lie. Wendel Pruss confessed that a
+notary, Gerold Saxl, paid his debt (to a man of bailiff Weil's) for census figures.
+On 6 UW Matthias extended his silence; Brandt froze near the Death Knight and went
+ahead; at Greyseam Jarek took wages not shares, and the Knight cleared the north
+drift. World turn 7 UW: cupola glimmered (Matthias: "the Lamp calls for its Warden");
+lung-fever in Lower Fold, two dead; Lower Fold widows loaded carts for the Tarn;
+the buyers moved to Upper Fold. On 8 UW Aurel took Hollin and Matthias to Lower Fold.
+
+**Decisions and consequences.** Mira's Talent disclosed to the Crown, to keep her in
+the valley. Wendel kept in place and turned: Tobiah's false totals and invented
+"concealments" go to Saxl's drop, Saxl's gold to the treasury. Matthias: silence to
+the oath, **17 UW at the latest** (16th or earlier welcome if the ring comes); Aurel
+owes him the offer letter. Greyseam: winter wage (+1½ silver a digger a month, ~7
+gold) and a 10-gold first-stone purse; skeletons under Jarek's orders. Hanna: Aurel
+apologised for the barn; promised her a council seat, ploughing on her terms and
+formal widows' relief. Fortune spent on a reroll (3 → 2). Influence 3 → 4.
+
+**People.** Mira: told everything, closer than ever, cold to Hollin. Ottilie: turned
+from the offer; fierce for Mira; civil to Hollin. Hollin: relieved, nursing the fever.
+Matthias: an ally on a date. Hanna: from grudge to pledge. Jarek: pledged. Brandt:
+ashamed, steadied. Wendel: frightened straight, turned.
+
+**Rolls that mattered.** #9 Insight reroll on Wendel: SUCCESS (someone holds him).
+#10 Ottilie's Presence at Lower Fold: SUCCESS. #12 Brandt's nerve: FAILURE. #13
+Bargaining with Jarek: natural 20, CRITICAL. #11 the false feed to Saxl (hidden).
+
+**Left hanging.** The Commissioner's answer; the ring; the oath day and Ondrej's
+voice; Lucan's herder and the offer that never came; the fever; Lower Fold's
+loaded carts and the 21st; Ostrel's 14 UW review of Lampfoot's absences; Saxl and
+the Count; the census at Upper Fold; Ottilie's graves promise. Two actions left in
+week 2.

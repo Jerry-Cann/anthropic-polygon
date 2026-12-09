@@ -1,8 +1,8 @@
 # State: The Hold of Veymar
 
-- **When:** 8th day of Upper Wind Month, 0 CE; morning. Deep winter.
-- **Where:** Veyrin Hall
-- **Session:** 2
+- **When:** 8th day of Upper Wind Month, 0 CE; early afternoon. Deep winter.
+- **Where:** the valley road from Lower Fold back to the Hall
+- **Session:** 3
 - **Week:** 2 (UW 8–14). Actions used: 1 / 3 (Lower Fold: Hanna and the fever).
 
 Only what is true right now. This file is read in full at the start of every
@@ -11,18 +11,19 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-8 UW, late morning, Hanna Dvorak's house at Lower Fold. Aurel came down with Hollin,
-Matthias and two men-at-arms. Matthias has prayed over Ema (5); Hollin is setting
-up steam and willow-bark and will stay to nurse the fold; Matthias goes house to
-house after. Hanna and Aurel are about to talk. Ostrel's census of Lower Fold is
-due to begin about now.
+8 UW, early afternoon. Aurel is riding back up the valley from Lower Fold, having
+won Hanna Dvorak's voice for the acclamation. Hollin stays in Lower Fold nursing
+the fever; Matthias is going house to house; two men-at-arms with them. Ema
+Dvorak is sleeping easier. Two widows' handcarts stand loaded in the lane.
+Ostrel's census of Lower Fold begins about now (Hanna asked that it count the
+sick-houses from the lane). Two actions left this week.
 
 ## Character
 
 **Lord Aurel Veyrin**, 21, head of House Veyrin and unsworn Warden of Veymar;
-Warden-Administrator of the Chartered Domain (charter sealed 3 UW). A tall, spare young man in
-mourning black, with his father's long face and his own ink-stained fingers.
-He was raised as the spare, tutored as the scholar, and is now the last.
+Warden-Administrator of the Chartered Domain (charter sealed 3 UW). A tall, spare
+young man in mourning black, with his father's long face and his own ink-stained
+fingers. Raised as the spare, tutored as the scholar, now the last.
 
 **Skills:** Sorcery 4 · Stewardship 3 · Charter and Lore 2 · Insight 2 ·
 Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
@@ -30,7 +31,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 **Levels:** Sorcerer 5 / Noble 3 (level 8, DR ~24). Casts Tier 1.
 - **Spells:** Magic Arrow (3 bolts), Shield, Appraisal Magic Item, Floating Board, Comprehend Languages
 - **Cantrips:** Mend, Spark, Mage Hand
-- **Metamagic:** Widen Magic (costs about one extra casting; more prone to bloom or slip in the field)
+- **Metamagic:** Widen Magic (about one extra casting; more prone to bloom or slip in the field)
 - About 5–6 meaningful castings a day; recovers fastest of anyone in the valley.
 
 **Fortune:** 2 / 3
@@ -39,88 +40,63 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 **Traits and troubles:**
 - Bloodline sorcerer of the Lamplighter's line; scholar's education from a hedge wizard; no Nemel schooling. Aims at the Magocrat.
-- **Lamp-touched (trouble):** at sixteen his magic flared in a quarrel at the tithe barn; the barn burned and the carter Jan Dvorak died. The house paid blood-money. In the valley, under strong emotion, his casting can run out of control, toward light and heat. Father Matthias calls him lamp-touched; part of Lower Fold fears him; Hanna Dvorak (Jan's kin by marriage) holds it against him.
+- **Lamp-touched (trouble):** at sixteen his magic flared in a quarrel at the tithe barn; the barn burned and the carter Jan Dvorak died. The house paid blood-money; Aurel apologised to Hanna Dvorak in person on 8 UW. In the valley, under strong emotion, his casting can run out of control, toward light and heat.
 
 ## Resources
 
-- **Treasury:** 2 (strongbox ~170 gold on 8 UW; about five gold a day goes out). One unit is about 100 gold (1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8). Tobiah: "forty-one days of silver if nobody eats."
+- **Treasury:** 2 (strongbox ~170 gold on 8 UW; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
 - **Influence:** 4 (with mortals)
 - **Regard:** 3 (with the Crown)
 - **Standing:** 4
-- **Populace:** 6 (about 1,640 living; one point is about 150 people; the charter's 1,200 is about 3)
+- **Populace:** 6 (about 1,640 living; one point ≈ 150 people; the charter's 1,100 ≈ 3)
 - **Favours:** none
-- **Debts:** none beyond the house's ordinary accounts
-- **Upkeep added 6 UW:** Greyseam winter wage, ~7 gold a month (reviewed at Midsummer); first-stone purse, 10 gold to the crew when the north seam gives its first kilo.
+- **Debts:** none beyond ordinary accounts
+- **Upkeep:** Greyseam winter wage ~7 gold a month (reviewed at Midsummer); first-stone purse, 10 gold to the crew on the north seam's first kilo (due ~8 UW); the Lower Fold widows' relief (Hall grain and wood), now formal. Saxl's gold a week (via Wendel) comes in.
 
 ## Assets and people
 
-- **Veyrin Hall and household:** the house on its knoll above Lampfoot, a household of about thirty, six men-at-arms under Brandt, the archive chest. [world](world/veyrin-hall.md)
-- **Greyseam lampstone:** the Hold's main cash; short of hands, deep levels flooding. Sold to enchanters through dealers. [world](world/greyseam.md)
-- **[Tobiah Renn](world/tobiah-renn.md), steward (reliable tie):** honest to the copper; runs the accounts and the household (Stewardship 4). Will arrange true figures as favourably as they go; will not forge them.
-- **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** Fighter, veteran, one of the eleven from Katze. Commands the household men. Freezes near the undead.
-- **Census clerk:** Wendel Pruss, under-clerk, sits beside Ostrel from 4 UW. Tobiah warned he dices at the Lamp and Ewe ("said it was paid off").
-- **Aurel's own signet:** a small silver seal ring cut at his majority, the house lamp with a crescent for a younger son. Not the Warden's seal (that was the lost ring's bezel).
-- **Charter grants (sealed 3 UW):** one Death Knight and twenty Skeleton Workers free for the season (+20 more agreed at sealing); undead labour at half rate; low and high justice; Crown magistrate's powers "as needful"; exemption from levy and assessment.
+- **Veyrin Hall and household:** about thirty, six men-at-arms under Brandt, the archive chest. [world](world/veyrin-hall.md)
+- **Greyseam:** north drift cleared 7 UW (stone good, "cloudy at the edges"); 40 skeletons on the pumps under Jarek's orders; they stall a few minutes at the dusk pulse. [world](world/greyseam.md)
+- **Death Knight:** the Crown's, obeys only you. Back at the Hall well.
+- **[Tobiah Renn](world/tobiah-renn.md), steward (reliable):** Stewardship 4. Drafts the false figures for Saxl.
+- **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** froze near the Death Knight 6 UW; you mean him to try again, with you, in daylight, with a task.
+- **Wendel Pruss (turned 5 UW):** census clerk beside Ostrel; carries Tobiah's false totals and invented "concealments" to Saxl's drop (loose stone, Lower Fold bridge-tower), weekly. Saxl's gold to the treasury.
+- **Aurel's own signet:** small silver seal, the house lamp with a younger son's crescent.
+- **Charter grants:** one Death Knight and 40 Skeleton Workers free for the season; undead labour at half rate; low and high justice; Crown magistrate's powers "as needful"; exemption from levy and assessment.
 
 ## Ties
 
-- **Reliable: [Tobiah Renn](world/tobiah-renn.md).** Gave the full reckoning 4 UW (the Company cost ~3 years' lampstone).
-- **[Father Matthias Orlík](world/father-matthias.md):** warmer since 4 UW. Agreed oath terms (below); silent on Lucan until the oath (**17 UW at the latest**), on condition the three are not handed to the lich or the undead. You owe him the offer letter (Hollin has it) as proof.
-- **[Lady Ottilie](world/lady-ottilie.md):** 5 UW: told everything (Lucan, Hollin, offer, letter); vowed no one takes Mira against her will; will refuse the offer; furious with Hollin; still undecided on the 21st. Knows from you that the Katze dead were not left in peace; keeps it from the widows. Wants a promise for the churchyard **from the Crown**; keeps her own counsel on the 21st. You told her "the chapel is safe" (your word, not the Crown's).
-- **[Mira](world/mira-veyrin.md):** told you her Talent. Promise: you won't tell Ottilie, and won't let anyone take her. She climbs to the threshold at night (Hollin told you; you haven't raised it with her). 5 UW: told her everything (Lucan, Hollin); she is confined to the Hall, spur included, until Lucan is dealt with, and is to report any sight of him (she saw his disguise at the Requiem). She confessed the night climbs.
-- **[Brandt Kessel](world/brandt-kessel.md):** told you what he saw at Katze. Walks the Death Knight to Greyseam with you at dawn 5 UW.
-- **[Magister Hollin](world/edric-hollin.md):** confessed and turned 4 UW; sentenced privately to redeem himself in your service. Knows the ring is with the Commissioner and has not told the south. Will withhold the 8 UW wardship offer.
-- **[Pandora's Actor](world/pandoras-actor.md):** generous at the sealing; holds the ring in trust; carries Art. 8 and the teacher request to the King.
+- **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). Vowed no one takes Mira against her will; will burn any fostering offer. Working peace with Hollin (Mira's lessons only with someone else present, door open). Wants the **Crown's** promise for the churchyard; undecided on the 21st.
+- **[Mira](world/mira-veyrin.md):** knows everything. Confined to the Hall, spur included, until Lucan is dealt with; would know his disguise on sight. Drew the threshold (world/the-lantern.md). Cold to Hollin.
+- **[Father Matthias](world/father-matthias.md):** silent on Lucan until the oath, **17 UW at the latest**, sooner if Lucan stirs or the ring comes (then oath, acclamation and denunciation the same day; he'd gladly do it the 16th or earlier). Condition: the three not handed to the lich or undead. You owe him the offer letter (Hollin has it).
+- **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner in your letter. Nursing at Lower Fold. Holds the offer letter.
+- **[Hanna Dvorak](world/hanna-dvorak.md):** took your apology; **pledged Lower Fold's voice** (terms under Plans).
+- **[Jarek Hruby](world/jarek-hruby.md):** took wages, not shares; **pledged Greyseam's voice**.
+- **[Pandora's Actor](world/pandoras-actor.md):** holds the ring "in trust"; carrying Art. 8 and the teacher request to the King; your letter awaits him.
 
 ## Plans and promises
 
-- **Promises to Hanna (8 UW):** a seat for her on the Warden's council while she is headwoman; spring ploughing by the undead only where and when she says, never near houses with children, and she sees it safe first; the widows' relief made formal (Hall grain and wood for the Lower Fold widows' houses), given as owed; Hollin's fever recipe in writing.
-
-- **Deferred (5 UW night):** writs to be announced at the oath ceremony; ask the Commissioner for Ottilie's graves promise at his next visit. 
-
-- **Oath plan (5 UW):** swear as Warden with **Matthias as Witness** before the Crown
-  accedes under Art. 8, wearing the ring if the Commissioner returns it in time;
-  if the Commissioner insists on being present, ask him to watch invisibly (Mira
-  would see him). Hollin's caution: the Commissioner may want to stand at the
-  stone. (Matthias already assumes the ring was lost with the dead at Katze; not an
-  obstacle to his terms.)
-
-- **Letter to the Commissioner (sealed 4 UW night, Aurel's signet):** names Lucan,
-  Pavo and Sten at Radek's as Holy See agents after Mira, and the triggers Hollin
-  gave; discloses Hollin as the Witness, turned and bound to service, ready to
-  cooperate fully; asks that the three be dispatched quietly *after* they are
-  denounced, for a quiet transition and a stable populace; asks for the ring as
-  the Lantern's key (the Lamp thinning since about when it left the valley; the
-  vigils; Art. 7; the Chronicle). Fourth draft adds **Mira's Talent** (she sees
-  magic as light; essential to the Lantern's future; compact, land and blood are
-  one; your only heir and support); god-kin left out. Framed throughout as saving
-  the Lantern, your first duty under the charter. Carrier: the Death
-  Knight, to the Commissioner's office in the palace at E-Rantel, marked for his hand.
-
-- **Acclamation count (need 3 of 4):** Jarek Hruby (Greyseam) **for**, pledged 6 UW. Ondrej Matl (Lampfoot) leans for if Matthias stands Witness. **Hanna Dvorak (Lower Fold) for**, pledged 8 UW. Radek Sova (Upper Fold) devout, going, Lucan's host: against or absent.
-- **Skeletons at Greyseam:** 6 UW, ordered to obey Jarek in the work of the diggings; works. They stall for some minutes at the dusk pulse.
-- **Oath terms with Matthias (4 UW):** he witnesses your oath at the stone on a day you name **before 21 UW**, if you swear Art. 4 aloud before the Folds, undertake to seek lawful writs for those who must go, and keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby) or most household heads present. That day he tells his flock those who can wait for spring should wait at home.
-- **Aurel's plan:** Hollin withholds the offer on the 8th; report the three to the Commissioner quietly (sound out Ostrel first: who reads its reports, does it have a form); Matthias denounces; attempt a trial under high justice; ask for the ring ("I know what it is for"); swear. Open question: what to tell the Crown about Hollin.
-- **6 UW (moved from 5 UW):** the Death Knight to Greyseam with Brandt, to clear the north-drift fall (action 3). Jarek will want shares. **Told Brandt** the delay is because the Crown demanded extra documents (not true).
+- **Oath:** with **Matthias as Witness**, Art. 4 sworn aloud, the acclamation; wearing the ring if the Commissioner returns it in time; if he insists on attending, ask him to watch invisibly (Mira would see him). Words (Ilsabet's): "I keep the Lamp. I keep the Stones. I keep the Folds free. The valley is in my blood and my blood is the valley's." Every recorded oath was sworn wearing the ring. Writs for those who must go to be announced at the ceremony.
+- **Acclamation (need 3 of 4):** Jarek (Greyseam) **for** · Hanna (Lower Fold) **for** · Ondrej Matl (Lampfoot) leans for with Matthias at the stone · Radek Sova (Upper Fold) against or absent (Lucan's host).
+- **Promises to Hanna (8 UW):** a seat on your council while she is headwoman; spring ploughing by the undead only where and when she says, never near houses with children, seen safe first; widows' relief formal; Hollin's fever recipe in writing (given).
+- **Letter to the Commissioner (4 UW, by Death Knight, at the palace since 5 UW):** names Lucan, Pavo, Sten at Radek's and the triggers; discloses Hollin, turned; Mira's Talent; asks the three be dealt with quietly *after* denunciation; asks for the ring as the Lantern's key. No answer yet.
+- **To ask the Commissioner:** Ottilie's graves promise.
+- **Told Brandt** the Greyseam delay (5 UW) was "extra documents for the Crown" (not true).
 
 ## Clocks the character knows about
 
-- **First charter review:** 30 Lower Wind (about 12 weeks). Shows 1,100 living, order, 200 gold (Treasury 2), and the innovation report.
-- **The departure:** **21 UW**, to the Kettle Tarn: ~200 committed, as many wavering. Without Lucan there is no Stair; Matthias is reconsidering a winter camp.
-- **Matthias's silence on Lucan:** extended to the oath day; **17 UW at the latest** (oath by then), sooner if Lucan stirs or the ring comes.
-- **The Lamp:** thinning faster weekly since midwinter (Mira: "a month, maybe two"). Cupola glimmered at dusk 7 UW, seen valley-wide.
-- **Lower Fold fever [1/6]:** lung-fever; two dead by 7 UW; Hanna's daughter Ema sick. Worse each week untreated, worse still if the sick crowd into a camp.
+- **First charter review:** 30 Lower Wind. Show 1,100 living, order, 200 gold, the innovation report.
+- **The departure:** **21 UW**, to the Kettle Tarn. Committed now include Lower Fold widows' households (carts loaded); about 300 in all. Without Lucan there is no Stair.
+- **Matthias's silence:** to the oath; 17 UW at the latest.
+- **Ostrel's next report: 14 UW.** Lampfoot's unexplained absences "reviewed against domicile". (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
+- **The Lamp:** thinning; cupola glimmered at dusk 7 UW. Ring, blood and oath open the gate (your reading of Mira's three notes).
+- **Lower Fold fever [1/6]:** two dead; Hollin nursing, Matthias praying. Worse if the sick crowd into a camp.
 
 ## Open threads
 
-- **"Tithe of bodies" rumour** (5 UW): Völkchenheim's buyers in Lower Fold. **Answered the same day:** Ottilie, with Tobiah and Brandt, got Hanna to name them as the Count's men (Völkchenheim scrip) and call the rumour a lie before her fold; the buyers went back down the gorge. The Count pushed the Company in council (Corvin told Ottilie).
-- **Wendel Pruss confessed (5 UW):** notary **Gerold Saxl** paid his dice debt (owed to a man of bailiff Konrad Weil's, Harrowgate) and pays a gold a week for census figures and any "concealment", left in a loose stone in the Lower Fold bridge-tower. One drop made so far (Lampfoot pages). **Turned 5 UW:** kept in place, spared the lich; carries false totals and invented "concealments" that Tobiah drafts; Saxl's gold goes to the treasury. Ostrel's records untouched.
-
-- **The three:** "Luca" the wool factor = Lucan Ardel, Holy See agent ("Platinum"), with squires Pavo and Sten, at Radek's in Upper Fold. Mean to take Mira over the Stair (~Middle Wind); will act against you if the Commissioner stands at the threshold with you, or at once if they learn the ring is with the Crown. The census reaches Upper Fold mid-month and will record them.
-- **The tower flare (4 UW):** Lampfoot is talking ("the lamp-touched heir lost his temper again").
-- **Art. 8 accession and a sorcerer teacher:** with the King (1–2 weeks). The Commissioner wants an answer on Art. 5 "shall not claim the valley".
-- **The Company's effects:** the Commissioner will search the Katze spoils and bring them next visit (~17–24 UW). He asked you not to ask about the bodies "today".
-- **Writs:** possible under Art. V magistrate powers; the Commissioner would see them first. Each name counts against Retention. Census only at Lampfoot so far.
-- The Warden's oath is unsworn (custom: by ~3 MW). The Lamp Night of 1 UW was missed. The Warden's Ring is with the Commissioner "in trust".
-- The Warden's original of the Compact is back at the Hall (Arts. 6–9 known).
-- Commissioner's hints: Völkchenheim "very attentive to the Chancellery"; the southern heirs swear in E-Rantel this month; Warden's Vale has its own exodus.
+- **The three at Radek's:** Lucan Ardel ("Luca", Platinum) with Pavo and Sten. Will act if the Commissioner stands at the threshold with a sworn Warden, or at once if they learn the ring is with the Crown. A herder brings Hollin's letters; Lucan expects word of the offer.
+- **Völkchenheim:** buyers run out of Lower Fold (5 UW), now at Upper Fold telling the tithe story. Saxl (a notary, likely the Count's) is being fed false figures. Ottilie: the Count asked the King's council for Veymar's sons.
+- **Ostrel's 7 UW report** carried the tower flare (unclassified), your skeleton delegation, its threshold survey ("88 per cent; environmental interference").
+- **Art. 8 accession and a teacher:** with the King. The Company's effects: promised at the Commissioner's next visit.
+- **Census:** Lower Fold now, Greyseam ~11–12, Upper Fold 13–15 (it will record the wool factor).
+- The Lamp Night of 1 UW was missed. The Warden's original of the Compact is at the Hall.
