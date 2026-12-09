@@ -16,9 +16,9 @@ where it differs, is in `secrets/`.
 - Kuba: Tobiah's boy, a Hall runner.
 - Wendel Pruss: Hall under-clerk, 26; the house's clerk at the census. Dices; new boots.
 - Dorota: the Hall cook.
-- The Death Knight: the Crown's, assigned to you; stood at the Hall well since 3 UW. To Greyseam 5 UW.
+- The Death Knight: the Crown's, assigned to you. Sent with your sealed letter to E-Rantel the night of 4 UW; back late 5 UW; to Greyseam 6 UW.
 - [Brandt Kessel](world/brandt-kessel.md): master-at-arms, Katze survivor. Told you of the gleaners; walks the Death Knight to Greyseam.
-- [Magister Edric Hollin](world/edric-hollin.md): your tutor; confessed 4 UW to being the Holy See's hidden Witness. Sentenced to redeem himself in your service.
+- [Magister Edric Hollin](world/edric-hollin.md): your tutor; confessed 4 UW to being the Holy See's hidden Witness. Sentenced to redeem himself in your service. Disclosed to the Commissioner in your letter.
 - [Father Matthias Orlík](world/father-matthias.md): priest of the Six, leads the Exodus. Agreed to witness your oath on terms before 21 UW.
 - [Hanna Dvorak](world/hanna-dvorak.md): headwoman of Lower Fold, widowed at Katze. Undecided; her fold follows her.
 - [Jarek "Flint" Hruby](world/jarek-hruby.md): foreman of the Greyseam lampstone diggings. Pragmatic; stays if the diggings pay.

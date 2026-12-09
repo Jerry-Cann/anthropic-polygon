@@ -163,3 +163,12 @@ the standard probationary ratio, rounded to 1,200. The roll includes the 120 men
 of the Company of the Lamp (109 dead). Applied to today's ~1,640 the same ratio
 gives ~1,150. This is a fact-based argument PA accepts as sound (DC 12 with
 Tobiah's figures, per `pandoras-actor.md`).
+
+## Death Knight as courier (ruled 4 UW, asked out of character)
+
+Tireless, never stops; on the snowbound Gorge Road it covers the two days' ride
+in about 10–12 hours each way. Obeys a plain order from the Warden-Administrator
+to carry a sealed letter to the palace and return. Hand-delivered at the palace
+gate to the Commissioner's office. If used: arrival changes the PA reading date to
+3 days after arrival (rolled delay #6 stands); Greyseam slips; it is seen leaving
+Lampfoot and passing Harrowgate (talk in the valley and at Völkchenheim).

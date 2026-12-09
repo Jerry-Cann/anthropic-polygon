@@ -50,3 +50,20 @@ It has no malice and no mercy.
 
 "Your Grace's household numbers twenty-nine. I count twenty-eight. Kindly
 produce the twenty-ninth or a form explaining her."
+
+## Channels to the Crown (fixed 4 UW, before tested)
+
+- **Declaration of foreign presence** (a census-schedule form): the Warden may
+  declare, under seal, that a resident foreigner is the agent of a foreign
+  power. It goes in the next weekly report under "Security", to the Chancellery
+  with the usual copy to PA. Albedo's office reads it first and acts on it
+  (default: assigns a Pleiad or the watcher to take the named persons).
+- **No Commissioner-only form.** Ostrel's channel is Chancellery-with-copy-to-PA
+  and nothing else. Private correspondence "is not a record" and it does not
+  carry it. Letters for PA go by rider (2 days) to the Commissioner's office in
+  the palace at E-Rantel, marked for his hand; they reach him unopened but late
+  (he is often away as Momon: ~3–6 days to read). In person at his next visit is
+  the only sure private route; an emergency at the Lantern brings him within the
+  hour, and Ostrel will not treat anything else as one.
+- Ostrel does not record questions. It would record a declaration, or a
+  statement the Warden makes *as* a report.

@@ -29,3 +29,5 @@ with effort).
   her own, ahead of the faithful.
 - He knows the ring is with the Commissioner (Mira told him) and says he has not
   sent that south and never will: "the day they learn it, they act".
+- **4 UW night:** Aurel disclosed him to the Commissioner in a sealed letter and
+  ordered him to carry it to E-Rantel himself.

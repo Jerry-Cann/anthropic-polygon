@@ -11,12 +11,11 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-4 UW, late afternoon, leaving Father Matthias's house in Lampfoot with Hollin.
-Aurel has accepted Matthias's oath terms (see Open threads). Matthias will hear
-Hollin's full confession at the altar rail later. Ostrel and Wendel are finishing
-the day's census at Lampfoot cross. Aurel means to sound out Ostrel about its
-reports, then back to the Hall; before dawn on 5 UW, the Death Knight goes to
-Greyseam with Brandt (action 3).
+4 UW, night. The sealed letter has gone to the Commissioner by the Death Knight,
+sent cross-country to E-Rantel (round-trip ~10–12 hours each way, back late 5 UW).
+Hollin stays at the Hall. Aurel has told Brandt that Greyseam slips a day because
+the Crown demanded extra documents (a lie). Greyseam is now **6 UW**, the day the 20
+extra skeletons arrive (action 3). Jarek has not yet been told of the delay.
 
 ## Character
 
@@ -74,9 +73,21 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Plans and promises
 
+- **Letter to the Commissioner (sealed 4 UW night, Aurel's signet):** names Lucan,
+  Pavo and Sten at Radek's as Holy See agents after Mira, and the triggers Hollin
+  gave; discloses Hollin as the Witness, turned and bound to service, ready to
+  cooperate fully; asks that the three be dispatched quietly *after* they are
+  denounced, for a quiet transition and a stable populace; asks for the ring as
+  the Lantern's key (the Lamp thinning since about when it left the valley; the
+  vigils; Art. 7; the Chronicle). Fourth draft adds **Mira's Talent** (she sees
+  magic as light; essential to the Lantern's future; compact, land and blood are
+  one; your only heir and support); god-kin left out. Framed throughout as saving
+  the Lantern, your first duty under the charter. Carrier: the Death
+  Knight, to the Commissioner's office in the palace at E-Rantel, marked for his hand.
+
 - **Oath terms with Matthias (4 UW):** he witnesses your oath at the stone on a day you name **before 21 UW**, if you swear Art. 4 aloud before the Folds, undertake to seek lawful writs for those who must go, and keep the chapel and the graves. Needs the acclamation: three of the four headmen (Radek Sova, Hanna Dvorak, Ondrej Matl, Jarek Hruby) or most household heads present. That day he tells his flock those who can wait for spring should wait at home.
 - **Aurel's plan:** Hollin withholds the offer on the 8th; report the three to the Commissioner quietly (sound out Ostrel first: who reads its reports, does it have a form); Matthias denounces; attempt a trial under high justice; ask for the ring ("I know what it is for"); swear. Open question: what to tell the Crown about Hollin.
-- **Tomorrow (5 UW), before first light:** the Death Knight to Greyseam by the upper track with Brandt, to clear the north-drift fall (action 3). Jarek will want shares.
+- **6 UW (moved from 5 UW):** the Death Knight to Greyseam with Brandt, to clear the north-drift fall (action 3). Jarek will want shares. **Told Brandt** the delay is because the Crown demanded extra documents (not true).
 
 ## Clocks the character knows about
 
@@ -92,7 +103,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Art. 8 accession and a sorcerer teacher:** with the King (1–2 weeks). The Commissioner wants an answer on Art. 5 "shall not claim the valley".
 - **The Company's effects:** the Commissioner will search the Katze spoils and bring them next visit (~17–24 UW). He asked you not to ask about the bodies "today".
 - **Writs:** possible under Art. V magistrate powers; the Commissioner would see them first. Each name counts against Retention. Census only at Lampfoot so far.
-- **Wendel Pruss** at the census beside Ostrel; new boots; dices at the Lamp and Ewe.
+- **Wendel Pruss** at the census beside Ostrel; new boots; dices at the Lamp and Ewe. Went there, not home, after the census on 4 UW.
 - The Warden's oath is unsworn (custom: by ~3 MW). The Lamp Night of 1 UW was missed. The Warden's Ring is with the Commissioner "in trust".
 - The Warden's original of the Compact is back at the Hall (Arts. 6–9 known).
 - Commissioner's hints: Völkchenheim "very attentive to the Chancellery"; the southern heirs swear in E-Rantel this month; Warden's Vale has its own exodus.

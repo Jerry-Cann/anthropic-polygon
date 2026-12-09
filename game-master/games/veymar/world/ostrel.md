@@ -13,3 +13,26 @@ weekly" (Charter Art. VII). Arrives with the Commissioner today.
 - "Your writing is not a record" (to Wendel); accepts what is on its forms.
 - Census of Lampfoot began 4 UW at the cross, Wendel Pruss beside it. Reports
   weekly (first on 7 UW); to whom exactly you have not asked.
+- **4 UW, at the cross and on the lane (its own account of its protocol):**
+  - Reports every 7th day by *Message* to the Chancellery (the Prime Minister's
+    office), copy to the Commissioner. First report 7 UW: Lampfoot census, the
+    Hall's accounts, the mana schedule, and "one irregularity, unclassified: a
+    discharge in the tower room of the Hall, 4 UW".
+  - Census by fold: Lower Fold ~8–10 UW, Greyseam ~11–12, Upper Fold ~13–15.
+  - **Absences:** a registered subject absent from domicile more than three
+    days is entered in the next report. Not if the Warden-Administrator has
+    registered a change of domicile *within the domain* with a stated reason:
+    then it records them present at the new place. What the Chancellery does
+    with an entry "is the Chancellery's".
+  - **Writs of transit:** it will register any writ the Warden issues under the
+    charter's magistrate powers as "authorized pending ruling", and refer it.
+    The Chancellery rules (it would not guess how, or how long: "some days").
+    An instrument carrying the Commissioner's endorsement is forwarded with that
+    endorsement attached. Unsealed copies are "noted, not admitted".
+  - Does not lie: "I report what is on my forms. Only that."
+  - **Reporting foreign agents:** a *Declaration of foreign presence*, sealed by
+    the Warden, goes in the weekly report under "Security": to the Chancellery,
+    copy to the Commissioner. There is **no form for the Commissioner alone**.
+    Private letters are "not a record"; it does not carry them. Letters for the
+    Commissioner go by rider to his office in the palace at E-Rantel, marked for
+    his hand. It does not record questions, only declarations and reports.

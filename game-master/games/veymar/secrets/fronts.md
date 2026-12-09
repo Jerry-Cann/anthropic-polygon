@@ -137,6 +137,26 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   the pass; sealed at the threshold once the Warden is sworn. Teacher: a visit by
   a Nazarick caster after PA reports on the boy. Ring: PA hands it back only on a
   plain reason that serves Ainz (`pandoras-actor.md`).
+- **Aurel's letter to PA (sealed 4 UW night):** names Lucan, Pavo, Sten at Radek's
+  as Holy See agents after Mira; discloses Hollin (Witness, turned, bound to
+  service, will cooperate fully); **Mira's Talent** disclosed (no god-kin); asks the
+  three be dispatched quietly *after* Matthias denounces them; asks for the ring
+  (key; Lamp thinning since it left; vigils; Art. 7; Chronicle). **Carried by the
+  Death Knight**, sent cross-country the night of 4 UW, unseen (#7); at the palace
+  ~dawn 5 UW, back late 5 UW. The Hall household notices it gone from the well
+  (Dorota may mention it to Lucan ~10 UW: not a trigger). Hollin stays at the Hall.
+  **PA reads it 8 UW** (#6: arrival + 3 days). Response, fixed now: delighted
+  (Regard +1 when it lands); takes it to Ainz, who brings in Demiurge. Demiurge's
+  line wins: **the three are to be left in place and watched, not taken**; Matthias
+  should NOT denounce yet; Mira guarded unseen (a shadow demon at the Hall from the
+  night of 8 UW). Mira: Ainz curious, PA delighted; she stays in the valley (Art. 6),
+  PA asks to see her Talent, the teacher visit will look at both children. PA
+  comes **quietly by Gate the night of ~10 UW with the ring**, takes Hollin for a
+  day (memories read by Ainz, no harm), returns him as a channel writing south what
+  Demiurge drafts. Not to the threshold while the three are loose.
+- **Lucan, unchanged:** ~9 UW herder note to Hollin (Hollin is home to answer it);
+  ~10 UW kitchen door with Dorota. If he takes alarm and moves on Mira after the
+  night of 8 UW, the shadow demon stops him and he is taken alive.
 - 21 UW departure → 28 UW flags → Narberal 3–5 MW → strike 11 MW. 9 LW Ludmila to
   Shalltear; 30 LW review; 1 UWa Lamp Night; ~15 MWa Bohdan's caravan burned.
 
