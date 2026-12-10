@@ -187,3 +187,80 @@ open.
 drift kilo (9 UW); the Death Knight test; the Commissioner's answer and the ring;
 Lucan's herder; Matthias by the 17th; Ostrel's 14 UW report; the fever. Two actions
 left in week 2.
+
+## Session 5: The Lamp Answers (8 UW supper – 17 UW late morning, 0 CE)
+
+**Events.** At supper on 8 UW Aurel asked his mother, as Warden, to run the widows' relief
+herself; she agreed and **stays on the 21st**, on conditions (masses for Corvin and Ludo, the
+chapel and priest's office untouched, Mira "lent to no one"; a successor priest may take the
+priest's house). Aurel's temper flared a touch at table; Mira saw his hands go "smoky". That
+night Aurel and Mira climbed to the threshold with the Death Knight; by Comprehend Languages
+he read the relief: "The Lighthouse. Guild Pharos." / "Only one who wears the ring, carries
+the blood, and has sworn the oath shall pass here." / "Veymaar, keeper of the light, sealed
+this." He heard the chime through the blood too. 9 UW: Brandt inspected the Knight's armour
+in Aurel's chamber (#18 CRITICAL); Ostrel explained its duties, the mana schedule (88%;
+skeletons ~60%, stall at dusk), the innovation measure (one entry), and that it would protect
+the Warden's person but not his family without a requisition (a mark against Order). The
+house owns no poison-sensing items. With Mira's guidance Aurel learned the north drift's
+cloudy edges are not lampstone and stored a Spark in a clear core (#19 CRITICAL): the
+spark-stone. At Lower Fold Hollin gave him the key to the offer letter, warned that Lucan
+would come himself and that Dorota would do as she was told; Hanna agreed unpaid to tell her
+fold a Tarn camp would breed fever, and said she stays. The dusk test proved the thread's
+flicker follows the Knight, not Aurel (Brandt escorted, #20). 10 UW: "Luca" came to the Hall
+kitchen; tells: five silver a stone for three-silver fleece, refused a paid errand to
+E-Rantel, the Six's two-finger sign. Dorota: he asks often after Mira, was shown her window
+in the autumn, asked if she "still" climbs to the Lamp, offered a southern sleep-herb "for
+the young lord's grief". Dorota told to ask before using any herb. Mira and Aurel swapped
+rooms (the Knight in her old one). That night **the Commissioner came by Gate**: the
+Company's effects (Havel Novák's carved lamp, a comb, a scorched banner); **the ring
+returned**; **Art. 8: the Crown accedes as Witness**; a teacher after his report; the three
+to be left watched and not denounced yet; he would attend the oath invisibly; took Hollin for
+a day; a dozen potions on account; a sealed **graves promise** (the valley's churchyards;
+not Katze); Mira "under His Majesty's protection, most discreetly". 12 UW: Hollin returned
+with the potions; **the fever was cured**; he had met the Sorcerer King and Demiurge, had his
+memories read, and is now a channel for letters south. Nazarick's note: the priest may speak
+on the 17th; the Crown will not take the three inside the stones; "should they run, they run
+toward us". Matthias agreed: oath 16 UW, vigil that night, requiem and denunciation 17 UW;
+the house hosted ~250 from the far folds. 13 UW Brandt's fear of the Knight cleared (#22).
+World turn 14 UW: no absences flagged; one Upper Fold household concealed (Hrdlička);
+Völkchenheim's petition filed for the first review; Saxl's forged withdrawal at the Hall of
+Seals on the Crown's record; Lower Fold's widows unloaded their carts; Upper Fold held to the
+21st on "the wool factor". 16 UW noon: **Aurel swore at the stone** wearing the ring, Matthias
+Witness, acclaimed by Jarek, Hanna and Ondrej (Radek silent). All three notes sounded and a
+seam of light traced a doorway in the Lantern's wall (ready, not opened; the Commissioner
+asked him to wait). His first speech as Warden landed (#32). Luca left the crowd early. That
+night, with Mira pacing him, **the vigil**: the cupola burned white all night, seen
+valley-wide; Aurel felt every warding stone for a breath and was **registered as the Lamp's
+steward** (#33). At dawn Ottilie, who had found Mira gone, said he should have told her; he
+apologised. 17 UW: at the requiem Havel's lamp went to his widow and the graves promise was
+read; Matthias named Lucan with the Aldrova letter; Lucan turned it on Aurel's ring; Aurel
+asked him to take off his own ring; Mira named it lit; he refused and walked out. Aurel
+answered the ring question openly and **banished the three**, beyond the stones by sunset
+18 UW. They left up the north road.
+
+**Decisions and consequences.** Ottilie made Lady of the relief (stays). Seventeen Lampfoot
+people registered at the Tarn with a cover reason ("winter herding and the Lamp Night
+vigil"). Lucan's errand offer and Dorota warned. Rooms swapped. Ring, Art. 8, graves promise,
+potions (Debt: the Crown, 1 Treasury, due at the review). Concealment accounted to the Crown
+as the foreign agents' doing. Denunciation moved to the requiem; ~40 gold to host the Folds.
+Mira at the vigil without telling Ottilie. Banishment rather than death or outlawry. Treasury
+2 → 1; Regard 3 → 4; Standing 4 → 5; Influence 4 → 5. Copy of the Völkchenheim petition
+applied for (~25 UW). **Chapter end:** Magocrat 1 gained; one skill raise owed (player's
+choice); Fortune stays 2.
+
+**People.** Ottilie: staying, warmer, then hurt by the secret vigil (+2). Mira: partner in the
+work; brave before the whole chapel. Matthias: kept his word, content (+3). Hanna: speaks for
+staying; carries Agata's demand. Hollin: back, unburdened, Nazarick's channel. Brandt: fear
+cleared. Dorota: warned, torn. The Commissioner: delighted, generous, watching. Lucan: exposed,
+banished. Radek: silent, shaken.
+
+**Rolls that mattered.** #18 Brandt CRITICAL; #19 the spark-stone CRITICAL; #20, #22 Brandt;
+#21 void (line withdrawn); #32 the oath speech SUCCESS; #33 the vigil SUCCESS; #34 Hanna and
+Agata PARTIAL.
+
+**Left hanging.** Whether the three cross the stones by sunset 18 UW; the Lantern's door
+(the Commissioner wants it opened once they are gone); Agata Hrdlička wants the Warden in
+person; the 21st (Upper Fold, smaller now); Ostrel's 21 UW report; the Völkchenheim petition
+and Saxl; Ottilie and the Commissioner's watching; the Commissioner's wish to see Mira's
+Talent; the innovation report (the spark-stone); money for the 200-gold review due; one
+action left this week.

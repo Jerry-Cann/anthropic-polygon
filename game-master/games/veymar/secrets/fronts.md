@@ -88,36 +88,34 @@ Narberal on the ridges 3–5 MW, strike 11 MW. Lampfoot's 17 at the Tarn are reg
    (`house-volkchenheim.md`). Tavi, a Schwarzbruch runaway, hidden by Jarek (not
    found by the Greyseam census, #30).
 
-## Coming up (fixed at the 14 UW world turn; earlier lists retired)
+## Coming up (fixed at wrap, session 5)
 
-- **15 UW:** Ostrel finishes Upper Fold: the other two concealed households found
-  (into the 21 UW report). Census complete. Ludmila reaches E-Rantel and meets Momon
-  and Yuri (Southern League → 1).
-- **~16 UW:** Pavo (or Lucan) with cheese for Dorota (`minor.md`: her Presence check).
-- **16 UW, oath day:** Lucan, Pavo and Sten come down with Upper Fold. Lucan has
-  **declined the chapel loft**; they lodge with the herders in the tithe barn. He
-  watches the stone at noon for the Commissioner and for the ring. **Night of 16:** he
-  reconnoitres the Hall (Mira's old window, the side stair) from the dark; not yet a
-  move on her. Mira, the Knight and the vigil on the spur are in his reach of sight
-  (Stealth: he goes unseen unless the shadow demon or the watcher choose otherwise).
-  PA watches the oath invisibly and appraises the threshold (Lantern Survey step 3
-  if he does). Ottilie looks in on Mira ~midnight (`lady-ottilie.md`).
-- **17 UW:** requiem (graves promise read; Havel's lamp to Lída Novák), then
-  Matthias names Lucan, Aldrova letter in hand. Crown takes none of the three inside
-  the stones; if they run, Narberal beyond.
-- **~17 UW:** Albedo's office reads the 14 UW report: foreign residents (known, left
-  alone by Ainz's order), one concealment at Upper Fold → a Chancellery query ~19 UW:
-  the Warden-Administrator to account for concealed households by the 28 UW report.
-- **~18 UW:** Saxl's figures collapse (Petition −1). **Adelheid's unsigned note**
-  (Petition reached 3) via her nurse to Lower Fold ~18 UW: "The deposit at the Hall of
-  Seals is wanted. Answer their letter." Hanna's boy brings it up.
-- **Wendel:** next drop ~18 UW; after the collapse Saxl stops paying and Weil's man
-  calls in the old debt (~20–22 UW).
-- **Lower Fold talk:** the Kral grandmother's "lady in a dark dress" and nobody up the
-  gorge: "the Crown's people fetched the Magister and the cure." Not a fear event (the
-  children lived). Hanna will ask Aurel straight at the next meeting.
-- 21 UW departure (Upper Fold mostly) → 28 UW flags (if any cross the stones) →
-  Narberal 3–5 MW → strike ~11 MW. 9 LW Ludmila to Shalltear; 30 LW review; 1 UWa
+- **Night 17 UW:** Lucan judges a strike at the Hall hopeless; packs. **18 UW before dawn**
+  the three leave by the north side for the Stair saddle; beyond the stones by late morning;
+  **Narberal takes all three alive** beyond the stones. Severance ends. Nobody in the valley
+  sees it; PA tells Aurel at his next visit (`luca-wool-factor.md`).
+- **15 UW:** Ostrel finished Upper Fold: the other two concealed households found (21 UW
+  report). Ludmila meets Momon and Yuri in E-Rantel (Southern League → 1).
+- **~18 UW:** Saxl's false figures collapse at filing (Petition −1). **Adelheid's unsigned
+  note** via her nurse to Lower Fold: "The deposit at the Hall of Seals is wanted. Answer their
+  letter." Hanna's boy brings it up. Wendel's drop ~18; after the collapse Saxl stops paying
+  and Weil's man calls in the old debt (~20–22 UW).
+- **~18 UW:** Pavo's cheese visit to Dorota does not happen (banished).
+- **~19 UW:** Chancellery query: account for concealed households by the 28 UW report (Aurel's
+  account of 15 UW is already on its way with the 21 UW report: satisfies it).
+- **Night of 19 UW: PA by Gate** (Yuri with him): the three taken beyond the stones, alive, by
+  the Crown ("they ran toward us"); asks leave to see the gate opened **at dawn 20 UW**, he
+  present, Ainz watching by scrying. Inside, the threshold hall and the dormant Doorward (it
+  admits the steward). PA asks gently to see Mira's Talent (her choice; Ottilie's condition).
+  If Ottilie learns PA watched the vigil with Mira there: a quarrel (−1).
+- **Hanna** will ask Aurel straight about "the Crown's people fetched the cure".
+- **Agata Hrdlička** waits for the Warden in person; her boys sleep in the byre.
+- **21 UW:** departure much smaller: Upper Fold zealots only (~60–90), no guide; to the Tarn
+  shielings (inside the stones; no Crown flag while they stay inside). World turn 21 UW
+  (Gutters fed, no tick; Exodus roll with Upper Fold Open; Agata out).
+- **Teacher:** after PA's report, a single visit ~5 MW by **Narberal Gamma** in her own person
+  (contempt for "lower lifeforms"; a real lesson in Tier 2 shaping if Aurel bears it).
+- 28 UW report; 9 LW Ludmila to Shalltear; 30 LW review (Count's petition weakened); 1 UWa
   Lamp Night; ~15 MWa Bohdan's caravan burned.
 
 ## Clues handed out
