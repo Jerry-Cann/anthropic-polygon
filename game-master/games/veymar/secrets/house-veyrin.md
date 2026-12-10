@@ -150,3 +150,14 @@ Twelve small books in the archive chest, a cramped hand, often funny. On the vig
 - "Never come down the steps alone after. I fell on the hundred-and-twelfth in my second
   year and Old Jakub carried me down. Have someone at the top at dawn."
 Mira reads them all on 13 UW and tells Aurel the gist.
+
+## Magocrat 1 in play (ruled 17 UW, asked out of character)
+
+Inside the warding stones Aurel counts as **casting level 7** for everything a spell does that
+scales with level (bolts, duration, range, area, strength against resistance) and for what
+metamagic can apply to. It is **not** tier access: Tier 2 still needs a real casting level 7.
+Concretely: Magic Arrow fires **four bolts** in the valley (three outside); Shield, Floating
+Board and Comprehend Languages last longer and reach further; Widened spells inside the field
+are no longer extra-prone to bloom or slip (the house-rule penalty lifts in the valley). It
+does not add to the d20 Sorcery roll. The other Magocrat gifts listed above come with later
+levels, the gate, and the steward's role; not at level 1.

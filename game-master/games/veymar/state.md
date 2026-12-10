@@ -30,7 +30,7 @@ fingers. Raised as the spare, tutored as the scholar, now the last.
 **Skills:** Sorcery 4 · Stewardship 3 · Charter and Lore 2 · Insight 2 ·
 Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
-**Levels:** Sorcerer 5 / Noble 3 / **Magocrat 1** (17 UW, chapter's end; level 9, DR ~27). Casting level 6 (Tier 2 at 7). Casts Tier 1. Inside the field: +1 effective casting level for shaping and metamagic.
+**Levels:** Sorcerer 5 / Noble 3 / **Magocrat 1** (17 UW, chapter's end; level 9, DR ~27). Casting level 6 (Tier 2 at 7). Casts Tier 1. Inside the field: counts as casting level 7 for a spell's level-scaled effects and metamagic (Magic Arrow 4 bolts; Widen no longer extra-prone to bloom/slip), not for tier access or the d20.
 **Owed at chapter's end:** +1 to one skill, player's choice (ask at the start of next session).
 - **Spells:** Magic Arrow (3 bolts), Shield, Appraisal Magic Item, Floating Board, Comprehend Languages
 - **Cantrips:** Mend, Spark, Mage Hand
