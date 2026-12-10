@@ -147,7 +147,7 @@ disguise, or if Ostrel's census turns up a "wool factor" with no wool.
   after assignment.
 - PA visits in person about once every 2–3 weeks; in an emergency at the Lantern,
   within the hour.
-- Undead lease (invented rates): the Crown standard is about 1 Treasury per month
+- Undead lease (invented rates, SUPERSEDED 17 UW by the VS rates below): the Crown standard was about 1 Treasury per month
   for a Death Knight, or per season for 20 Skeleton Workers. Veymar pays half
   under Art. V. For the first season one Death Knight (assigned at the opening)
   and 20 Skeleton Workers (arriving 6 UW) come free.

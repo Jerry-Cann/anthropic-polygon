@@ -95,8 +95,8 @@ raised against the Warden and he cannot answer it).
   say, word for word (no interpretation). Will not keep the house's own books, draft
   its letters, or act as its clerk: "not of the household".
 - **Lease:** an administrative Elder Lich of its type can be leased from the
-  Chancellery for a domain's own service (clerk, accounts, archive): Crown rate 2
-  Treasury a month, 1 under Art. V. Petition by form; ~2 weeks.
+  Chancellery for a domain's own service (clerk, accounts, archive): Crown rate ~2
+  gold a month, 1 under Art. V (revised 17 UW to VS rates). Petition by form; ~2 weeks.
 - **Auditing the house accounts:** within its duty if the Warden asks (it would find
   the scale of Corvin's spending on the Company, which Tobiah has kept from Aurel).
 

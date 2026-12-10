@@ -9,7 +9,7 @@
   enchanters at about 15 gold a kilo. It is the Hold's chief cash, roughly half the
   house's income. Wool, cheese, timber, slate and the summer pass toll make up the
   rest.
-- **This year:** down a third if the deep levels stay flooded. About 8 kg of stone is
+- **This year (as reckoned 8 UW, before the skeletons; see 17 UW below):** down a third if the deep levels stay flooded. About 8 kg of stone is
   in the Hall's storeroom, unsold.
 - **The road:** all of it goes to market through Harrowgate.
 - **Tobiah, 8 UW:** the dealers paid ~15 a kilo at the Hall last summer and sell in
@@ -28,7 +28,10 @@
   aren't lampstone at all, just crystal. Then you cast Spark into a full core and it
   **stayed**: a shaped spell held in the stone, "a seed of light, sitting still". You
   can't yet release or trigger it. The stone is in your pocket.
-- **17 UW, reckoning with Tobiah:** with the north seam open (~1 kg a week now) and the
-  skeletons pumping the deep levels (workable again ~10 Upper Water), this year could yield
-  ~65 kg, about double a pre-war good year, if crew, pumps and field hold. New growth should
-  come clear now the Lamp is fed; stone already grown keeps its dark rind.
+- **17 UW, reckoning (between sessions):** five centuries of the Lamp's field have grown stone all
+  through Greyseam's east flank; the house has only scratched a few seams. The limits are digging
+  (seams, galleries, pumps, haulage, diggers to oversee the dead), buyers (sell too much at once and
+  the price sags) and notice. You suspect the 15 a kilo the dealers paid was a frontier price, like a
+  backwoods timber deal: stone that holds a spell is likely worth far more to a buyer who knows
+  it, if you can prove the grade. Only growth since last
+  autumn has the dark rind.

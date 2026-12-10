@@ -17,7 +17,8 @@ Fixed 8 UW, before Aurel's first question about selling in winter.
   patterns is exactly what it lacks. A sale of any size at the Guild is reported
   to the Crown within ~2 weeks; if the stone is identified as a receptacle for
   Tier 2+, Demiurge/Albedo take interest: a Crown offer for the whole output at a
-  fixed price (fair, ~18/kg, binding), Regard +1 if handled well, and the Crown's
+  fixed graded price (fair: about seven-tenths of the informed-buyer worth below, binding, and
+  without the market's ceiling on volume), Regard +1 if handled well, and the Crown's
   Lantern Survey links the stone to the field (Survey +1).
 - **Haulage:** bulk goods (firewood, slate, timber) are worth little in the city
   (a ton of seasoned wood ~3 gold; the Crown hauls its own with skeletons). Wool
@@ -55,7 +56,7 @@ Spark *into* a clear core while it was full; the shaped weave settled and **held
 yet (that needs enchanter's technique: Guild treatises, a teacher, or *Lessons for the
 Lamp*). First stored spell in Veyrin hands; a fair Art. IV.4 entry if reported.
 
-## Output this year, corrected (17 UW, on the player's objection: the skeletons were omitted)
+## Output this year, corrected (17 UW) — SUPERSEDED by the third revision below
 
 - **North seam (cleared 7 UW):** the clearest seam; ~2 Treasury of stone a season at summer
   prices ≈ 1 kg a week while Jarek's crew works it. Current stone: lit core, dark rind from

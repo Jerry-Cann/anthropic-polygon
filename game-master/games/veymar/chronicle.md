@@ -242,7 +242,7 @@ answered the ring question openly and **banished the three**, beyond the stones 
 people registered at the Tarn with a cover reason ("winter herding and the Lamp Night
 vigil"). Lucan's errand offer and Dorota warned. Rooms swapped. Ring, Art. 8, graves promise,
 potions (Debt: the Crown, 1 Treasury, due at the review). Concealment accounted to the Crown
-as the foreign agents' doing. Denunciation moved to the requiem; ~40 gold to host the Folds.
+as the foreign agents' doing. Denunciation moved to the requiem; ~10 gold to host the Folds (recomputed at VS rates between sessions).
 Mira at the vigil without telling Ottilie. Banishment rather than death or outlawry. Treasury
 2 → 1; Regard 3 → 4; Standing 4 → 5; Influence 4 → 5. Copy of the Völkchenheim petition
 applied for (~25 UW). **Chapter end:** Magocrat 1 gained; one skill raise owed (player's
