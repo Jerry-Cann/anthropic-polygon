@@ -93,3 +93,12 @@ proof the crossing is death), and the census fear lands on them.
 - **Hall household:** stays with Ottilie. Dorota undecided (fond of Luca, frightened
   by the window).
 Total ~230–250. Smithy handcarts left unclaimed. Upper Fold sold more ewes.
+
+## 16 UW: the oath and the Warden's speech (#32 SUCCESS)
+
+After the Lamp answered and Matthias counselled waiting, Aurel spoke: the winter's hardships,
+the Six thanked for the fever's end, a future to be forged at home; "more pious to forge the
+path than to seek a light beyond that promises everything for no struggle". Landed. **Upper
+Fold bloc: Go → Open** (Radek's grip shaken; the old ones moved by the lit door; the census
+fear and "the wool factor knows the road" still pull). Committed from Upper Fold will drop on
+the next Exodus roll unless a fear event lands; the 17 UW denunciation would break it further.

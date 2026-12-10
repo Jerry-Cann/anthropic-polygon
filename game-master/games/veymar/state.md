@@ -1,9 +1,9 @@
 # State: The Hold of Veymar
 
-- **When:** 16th day of Upper Wind Month, 0 CE; noon. Deep winter.
+- **When:** 17th day of Upper Wind Month, 0 CE; dawn. Deep winter.
 - **Where:** the threshold stone, the spur
 - **Session:** 4
-- **Week:** 3 (UW 15–21). Actions used: 1 / 3 (the oath).
+- **Week:** 3 (UW 15–21). Actions used: 2 / 3 (the oath; the vigil).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,21 +11,20 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-16 UW, noon, the threshold stone on the spur: the oath. The Folds have climbed the three
-hundred steps and crowd the spur top: Jarek and Greyseam, Hanna and Lower Fold, Ondrej Matl and
-Lampfoot, Upper Fold with Radek (and Luca, Pavo, Sten among them). Father Matthias in his
-vestments as Witness. Ottilie, Tobiah, Brandt and his men. Hollin. The Commissioner unseen.
-Mira at the Hall tower window watching the threads. The Knight in the courtyard. The ring on
-Aurel's right hand. Aurel is about to swear: Art. 4 aloud, and Matthias's terms (not to bar
-anyone who would go; to seek writs).
+17 UW, dawn, the threshold stone: the vigil done (#33 SUCCESS). The Lamp answered; the cupola
+lit all night, seen valley-wide; Aurel registered as steward. He is Mana-spent and Exhausted,
+barely able to stand. With him: Mira (paced him all night), the Death Knight, the Commissioner
+unseen. Three hundred icy steps down; Brigida: never come down alone. At the foot, Brandt's two
+men; at the chapel, Lady Ottilie (she found Mira gone at midnight and has waited with Matthias).
+Requiem this morning, then Matthias names Lucan. Luca was seen going round the back of the
+chapel toward the spur path yesterday afternoon; Brandt's men watched the foot of the steps.
 
-15 UW: account of the Hrdlička concealment filed (cause: the foreign agents' sedition;
-resolved by the planned denunciation; no penalty). Hanna will try Agata Hrdlička after the
-requiem. Week 3: the oath is action 1.
+16 UW noon: sworn and acclaimed (Jarek, Hanna, Ondrej); the gate's seam lit; Matthias told the
+faithful to wait for spring; Aurel's speech landed (#32), Upper Fold wavering, Radek silent.
 
 ## Character
 
-**Lord Aurel Veyrin**, 21, head of House Veyrin and unsworn Warden of Veymar;
+**Lord Aurel Veyrin**, 21, head of House Veyrin and **sworn Warden of Veymar (16 UW)**;
 Warden-Administrator of the Chartered Domain (charter sealed 3 UW). A tall, spare
 young man in mourning black, with his father's long face and his own ink-stained
 fingers. Raised as the spare, tutored as the scholar, now the last.
@@ -41,18 +40,19 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 **Fortune:** 2 / 3
 
-**Conditions:** none
+**Conditions:** **Mana-spent** (disadvantage on Sorcery until rested; clears after half a night's sleep in the valley) · **Exhausted** (from the vigil: can barely stand at dawn 17 UW; clears with a day's rest)
 
 **Traits and troubles:**
+- **Steward of the Lantern (16 UW vigil):** the Lamp registered him. Magocrat prerequisites met; the level at chapter's end.
 - Bloodline sorcerer of the Lamplighter's line; scholar's education from a hedge wizard; no Nemel schooling. Aims at the Magocrat.
 - **Lamp-touched (trouble):** at sixteen his magic flared in a quarrel at the tithe barn; the barn burned and the carter Jan Dvorak died. The house paid blood-money; Aurel apologised to Hanna Dvorak in person on 8 UW. In the valley, under strong emotion, his casting can run out of control, toward light and heat.
 
 ## Resources
 
 - **Treasury:** 1 (strongbox ~125 gold on 15 UW; hosting the far folds 16 UW will cost ~40; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
-- **Influence:** 4 (with mortals)
+- **Influence:** 5 (with mortals; +1 16 UW, the oath speech)
 - **Regard:** 4 (with the Crown; +1 night of 10 UW, the Commissioner delighted by your letter)
-- **Standing:** 4
+- **Standing:** 5 (+1 16 UW: sworn and acclaimed before the Folds; the Lamp answered)
 - **Populace:** 6 (about 1,640 living; one point ≈ 150 people; the charter's 1,100 ≈ 3)
 - **Favours:** none
 - **Debts:** **the Crown: 1 Treasury** for a dozen healing potions (Nazarick stores, plain flasks, coming with Hollin ~12 UW), due at the first review (30 LW).
@@ -96,7 +96,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **The departure:** **21 UW**, to the Kettle Tarn. About 230–250 committed, mostly Upper Fold ("priest or no priest"; "the wool factor knows the road"). Lower Fold's widows unloaded their carts; Lampfoot talks of waiting for spring.
 - **The oath: noon 16 UW** at the stone; vigil that night; **17 UW** requiem, then Matthias denounces Lucan. Host ~250 the night of the 16th (Tobiah: 40 gold). **Vigil plan:** Mira comes, by the side stair without telling Ottilie; the Knight follows her. Brigida's diaries (via Mira): dusk to dawn, ring on, bare right palm on the stone, no fire, no casting that day, eat at noon, give slowly; stopping early wastes it; never come down alone.
 - **Ostrel's next report: 21 UW.** (14 UW report: no absences flagged; Upper Fold census found one concealed household, the Hrdlička widow and sons; "Luca", Pavo, Sten recorded as foreign residents; skeleton dusk stall shortened to 1–2 min since the 11th.) Previously: Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
-- **The Lamp:** the ring is home (10 UW night); Mira saw every thread thicken. The relief: only one who wears the ring, carries the blood and has sworn the oath shall pass.
+- **The Lamp:** sworn 16 UW; the gate lit (ready, not open; Art. VI: the Commissioner asks to wait until the three are dealt with); vigil kept 16 UW, the cupola lit all night; you are its steward. The ring is home (10 UW night). The relief: only one who wears the ring, carries the blood and has sworn the oath shall pass.
 - **Lower Fold fever:** cured 12 UW by the Commissioner's potions (two dead in all).
 
 ## Open threads

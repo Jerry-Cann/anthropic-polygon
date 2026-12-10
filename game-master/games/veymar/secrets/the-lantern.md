@@ -232,3 +232,35 @@ week (next tick 21 UW, not 14); the dusk pulse eases. On Aurel's finger (blood, 
 faint warmth, like a hand held near a stove; nothing opens. Mira, asleep, wakes and sees
 every thread thicken (tells Aurel in the morning). No dusk flicker from the Knight tomorrow
 is any less: the draw is the same, the reserve is just not bleeding.
+
+## 16 UW noon: the oath at the stone (fixed before narrated)
+
+Aurel swears wearing the ring, bare right palm on the stone, Witness and acclamation behind
+it (Jarek, Hanna, Ondrej: three of four). The credential is complete at the threshold: the
+chime sounds **all three notes** for the first time (Aurel hears it through the blood; the
+front of the crowd hears a faint bell-note from the stone). The relief's ring-socket lights,
+and a hairline seam of white light traces a tall doorway in the seamless wall: visible to
+everyone on the spur. **The gate is ready, not open.** It opens when the sworn Warden lays
+his ringed hand on the relief's palm (Doorward dormant; it admits him). It stays ready while
+he is at the threshold; the seam fades when he steps off the stone, returns when he stands
+on it. Art. VI: opening needs the Commissioner's leave (PA is present, invisible, and will
+grant it with joy, but Demiurge's line said "not to the threshold while the three are
+loose": PA will ask Aurel to wait until after the denunciation; he whispers it, unseen).
+Lantern Survey: PA sees the seam → Survey step 3.
+Effect on the Folds: the old saying "When the Lamp is lit, the Wardens will be needed." Older
+folk weep; the devout are shaken but this is their own Lamp and their own Warden before their
+priest, not the lich: no fear event. Matthias's "wait for spring" counsel lands: Exodus −1.
+
+## Night of 16 UW: the vigil (#33 SUCCESS)
+
+Aurel gave his whole pool, slowly, through the night (Mira pacing him). The Lamp answered:
+the cupola lit from within from about the third hour to dawn, seen valley-wide (from the
+tithe barn, the Folds watched it; no fear event: "When the Lamp is lit, the Wardens will be
+needed"). **Registered: Aurel is steward of the base** (house-veyrin.md step 5). Magocrat
+prerequisites 1–5 met; the level comes at the chapter's end. Field-sense for a breath at the
+fourth hour: every warding stone like his own fingers; the Crown's undead as weights in the
+field (the Knight beside him heavy as an anvil, Ostrel a cold stone at the Hall, the
+skeletons at Greyseam grit). He did not feel the shadow demons (not undead).
+**Gutters:** the first true Warden's vigil since Brigida counts as the missed Lamp Night made
+good: **3 → 2**, and the week is fed (no tick 21 UW; next tick 5 MW at the earliest, then
+every other week while dormant). PA watched all night, enraptured; Lantern Survey step 3 done.

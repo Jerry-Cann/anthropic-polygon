@@ -8,7 +8,7 @@ Last world turn: 14 UW (week 2), rolls #23–#30. Next: 21 UW.
 
 ## Hidden clocks
 
-**The Exodus [2/8]** — a measure, not a trigger. Driver: Father Matthias (privately
+**The Exodus [1/8]** (−1 on oath day 16 UW, Matthias's counsel) — a measure, not a trigger. Driver: Father Matthias (privately
 wavering), and now "Luca" among Upper Fold. Reason: the faithful think the undead
 crown takes souls (Katze's 70,000 harvested souls make this no mere superstition)
 and that compact Articles 4–5 promise free passage and sanctuary. Each segment ≈ 100
@@ -29,7 +29,7 @@ the Stair with "Luca" guiding (Upper Fold now follows him; Matthias won't); else
 wait for the pass (~5 UWa). Default: Narberal burns any crossing party. Populace −1
 per ~150 gone.
 
-**The Lamp Gutters [3/8]** — impersonal; the Lantern's reserve (`the-lantern.md`).
+**The Lamp Gutters [2/8]** (vigil 16 UW: −1, week fed; dormant, next tick ~5 MW) — impersonal; the Lantern's reserve (`the-lantern.md`).
 **Dormant since the ring came home (night 10 UW): ticks only every other week; next
 tick 21 UW.** Otherwise +1 every turn, except: a week with a full vigil by the
 *sworn* Warden → no tick; Lamp Night of 1 UWa → −1; old (YGGDRASIL) gold in the bowl →
@@ -56,7 +56,7 @@ failed, Regard −3, the confluence gone. Dormant, it fills far beyond MW.
 Weak points: Schwarzbruch slaves, unmanned western watch, Adelheid, Saxl's
 self-interest, Ludmila's canon investigation (due Lower Water).
 
-**Severance [1/6]** — Windflower via Lucan Ardel (`luca-wool-factor.md`). Lucan does
+**Severance [TRIGGERED 16 UW, #31]** (see luca-wool-factor.md) — was [1/6] — Windflower via Lucan Ardel (`luca-wool-factor.md`). Lucan does
 **not** know the ring is back (checked 14 UW: Dorota never saw it; Hollin's letter is
 silent on it; nobody told him). Step 4: take Mira on the 21st into the Tarn camp, over
 the Stair ~10 MW. **Trigger, any time:** Aurel sworn AND the Commissioner at the

@@ -116,3 +116,26 @@ not alarmed; plans hold for the 21st. He may send Pavo to Dorota later for the r
   ring; **that night he reconnoitres the Hall** (old window, side stair, the Knight's habits)
   from the dark. Pavo to Dorota ~16 UW stands. One more alarm sign → he moves sooner.
 - **Does not know:** that the ring is back; the denunciation; the shadow demon; the vigil.
+
+## 16 UW noon: SEVERANCE TRIGGERED (#31 SUCCESS)
+
+Saw the ring on the hand of the heir he had seen ringless 3 UW and 10 UW; reasoned it came
+back from the undead crown that took Corvin's dead; then the gate's seam lit for it. The Lamp's
+key is the lich's gift and the door is about to open for the lich. **He will kill Aurel within
+the week.** Dorota route blocked (she asks first), so: **the spur steps**, at dawn after the
+vigil (he knows from *De Lucerna* the vigil follows the oath and that the Warden comes down
+spent). Alone, by stealth, a shove on the iced 112th–120th steps; Pavo and Sten asleep in the
+tithe barn as alibi. If Aurel is not alone on the steps, or the Knight is close, he waits and
+tries another night within the week. Mira is now secondary: he still means to take her on the
+21st. Visible sign at the stone: he went very still, did not join the "Aye", and was gone from
+the Upper Fold crowd before the end. Opposition he does not know of: the watcher (shadow demon,
+on the spur, sees him), the demon guarding Mira, PA watching the rites; the Knight with Mira.
+If he moves on Aurel in front of any of them, he is taken alive (Crown interest in the key
+outranks "not inside the stones"; PA will explain it as the Warden's preservation).
+**16 UW afternoon:** scouted the foot of the spur path and the lower flights from cover; saw
+Brandt's two men posted (quietly, but amateurs) at the foot of the steps by mid-afternoon.
+Unseen by them (level gap). Reads it as the house guarding its new Warden. **Defers: no
+attempt tonight or at dawn on the 17th.** Still means it within the week (by ~23 UW), when
+the guard slackens or the Warden walks alone. Tonight he reconnoitres the Hall from the dark
+as planned, sees the side stair used at dusk (Mira out, the Knight after her) and Ottilie's
+lamp at midnight. Back in the tithe barn before dawn.
