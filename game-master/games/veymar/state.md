@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 9th day of Upper Wind Month, 0 CE; after dusk. Deep winter.
-- **Where:** Veyrin Hall, Mira's window
+- **When:** 10th day of Upper Wind Month, 0 CE; mid-morning. Deep winter.
+- **Where:** Veyrin Hall, the solar
 - **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 2 / 3 (Lower Fold: Hanna and the fever; Lower Fold 9 UW: Hollin, supplies, the key).
 
@@ -11,16 +11,16 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-9 UW, after dusk, Mira's window at the Hall: Aurel and Mira, just after the Death Knight
-test. Result: east thread flickered long again with the Knight at Greyseam and Aurel at
-home; the spur thread steady. The flicker follows the Knight. Brandt escorted it (#20,
-steady) and is bringing it back. Earlier today: Lower Fold (action 2): supplies, Hollin's
-key, Hollin's warnings (Lucan will come himself to the kitchen door within a day or two;
-Dorota would do what she is told is for the children's good without asking). Hanna agreed
-to tell her fold the Tarn means fever, and that she stays; Hollin backs her.
+10 UW, mid-morning, the solar: Brandt has just come up from the gate. "Luca the wool
+factor" (Lucan Ardel, in disguise) arrived from Upper Fold alone with cheeses for the
+kitchen, asking after the Magister; stopped at the gate, asked his business, let through
+to the kitchen door per orders (not held). He is with Dorota now. Mira is upstairs in her
+room; the Death Knight in Aurel's chamber next door. Ostrel in its office. Ottilie out
+on the relief round at Lower Fold. One action left this week.
 
-Next: Lucan expected at the kitchen door ~10 UW; one action left this week; 14 UW
-Ostrel's report and world turn.
+Last night: Aurel took the Aldrova offer letter (sealed, to Ottilie) from Hollin's box;
+left Mira's drawings and the "Herbarium" book. Dusk test 9 UW: the flicker follows the
+Knight.
 
 ## Character
 
@@ -73,8 +73,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). **Staying on the 21st;** runs the widows' relief herself (8 UW). Conditions agreed: masses for Corvin and Ludo; chapel open; Mira lent to no one. Working peace with Hollin (lessons with someone present, door open). Still wants the Crown's promise for the churchyard.
 - **[Mira](world/mira-veyrin.md):** knows everything. Confined to the Hall, spur included, until Lucan is dealt with; would know his disguise on sight. Drew the threshold (world/the-lantern.md). Cold to Hollin.
-- **[Father Matthias](world/father-matthias.md):** silent on Lucan until the oath, **17 UW at the latest**, sooner if Lucan stirs or the ring comes (then oath, acclamation and denunciation the same day; he'd gladly do it the 16th or earlier). Condition: the three not handed to the lich or undead. You owe him the offer letter (Hollin has it).
-- **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner. Nursing at Lower Fold (holding the fever, not beating it). Gave you the key to his box (offer letter, in his tower room). Warns: Lucan will come himself; Dorota is pliable.
+- **[Father Matthias](world/father-matthias.md):** silent on Lucan until the oath, **17 UW at the latest**, sooner if Lucan stirs or the ring comes (then oath, acclamation and denunciation the same day; he'd gladly do it the 16th or earlier). Condition: the three not handed to the lich or undead. You owe him the offer letter (you now hold it, sealed).
+- **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner. Nursing at Lower Fold (holding the fever, not beating it). Gave you the key to his box; you took the offer letter 9 UW (his cipher-looking "Herbarium" and Mira's drawings left in it). Warns: Lucan will come himself; Dorota is pliable.
 - **[Hanna Dvorak](world/hanna-dvorak.md):** took your apology; **pledged Lower Fold's voice** (terms under Plans). 9 UW: telling her fold the Tarn means fever; says she stays.
 - **[Jarek Hruby](world/jarek-hruby.md):** took wages, not shares; **pledged Greyseam's voice**.
 - **[Pandora's Actor](world/pandoras-actor.md):** holds the ring "in trust"; carrying Art. 8 and the teacher request to the King; your letter awaits him.

@@ -55,3 +55,12 @@ nowhere else. Dorota says the Magister is nursing at Lower Fold. Ivo leaves the 
 and takes the note back up. Brandt's gate man logs "a herder of Radek's, for the
 Magister". Aurel hears of it only if he asks at the gate or the kitchen, or Brandt
 reports at evening. Lucan, getting the note back, decides to come himself ~10 UW.
+
+## 10 UW, the kitchen door (as played)
+
+Comes himself mid-morning, alone, two cheeses, as Luca. Stopped at the gate by Brandt's
+watch and asked his business (ordinary for a lord's gate; it does not alarm him, but he
+notes the Hall now asks Upper Fold folk their business). Let through to the kitchen.
+Dorota tells him what fronts lists. He stays about half an hour, cheerful, then walks
+back. Unless something alarms him he decides on the 21st; alarmed, he moves sooner and
+the shadow demon takes him alive (fronts).
