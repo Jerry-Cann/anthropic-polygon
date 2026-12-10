@@ -86,14 +86,20 @@ proof of grade: Aurel's Appraisal Magic Item does not read capacity directly, bu
 confirm once shown. Bargaining vs the Guild buyer (rating 2) for graded prices, DC 15 (DC 12 with
 graded proof). Nazarick's interest (above) scales with the grade.
 
-## Output, second revision (17 UW, between sessions; supersedes "~65 kg this year")
+## Output, third revision (17 UW, between sessions, on the player's objection; supersedes both earlier output notes)
 
-Lampstone is grown by the field, so output is a **stock** plus a **growth rate**:
-- **Stock:** the north seam (sealed since last autumn) ~1 kg a week for about six months, then
-  thinning; the flooded deep pockets, reachable from ~10 Upper Water, hold ~30 kg grown before
-  the field failed (clear but for a thin dark rind). A one-time windfall of ~55 kg over the year.
-- **Growth (sustainable):** the old "good year" ~30 kg was close to what a healthy field grows
-  in reachable seams; with undead clearing waste rock and new galleries, ~35 kg a year once the
-  stock is gone. A sworn Magocrat's field-shaping is the only way to raise growth (house-veyrin.md).
-- **Silver-lead:** with skeletons on haulage and waste rock it pays: ~4–6 gold a month net once
-  the deep levels drain. **Slate:** roofing for the valley and neighbours; worth little in the city.
+The field has grown lampstone along every line that crosses the east flank's grey rock for ~500
+years; the house has only ever worked a few narrow seams by hand. **The mountain's reserves are
+very large** (tens of tonnes within reach of galleries over decades). Growth is not the limit.
+The limits are:
+- **Extraction:** finding seams (prospecting; following the field lines into the flank), opening
+  galleries through waste rock, pumping, hauling, and skilled diggers at the face (Miner levels;
+  each oversees ~4 skeletons on careful work). The old ~30 kg a year was the ceiling of a hand-dug,
+  hand-pumped mine. With the 40 skeletons: north seam ~1 kg a week now; deep pockets from ~10 Upper
+  Water; new galleries add capacity season by season. More diggers, more overseers, more undead
+  scale it.
+- **Quality:** only growth since ~15 LE (the ring's absence) has the dark rind; older stone is clear.
+- **The market:** what can be sold at a good price. E-Rantel's enchanters and the Guild absorb
+  perhaps 50–100 kg a year at real prices before prices sag; Nazarick's appetite is another matter.
+- **Notice:** large output draws the Crown, Völkchenheim and every enchanter in the region.
+Silver-lead and slate as in the second revision.

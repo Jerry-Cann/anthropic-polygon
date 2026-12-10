@@ -26,8 +26,9 @@ people.
   10 gold to the crew when the north seam gives its first kilo. Dearer now, but
   fixed, and the house keeps the whole yield. Cash is the problem: no dealers
   until the thaw.
-- **17 UW, reckoning:** skeletons need overseers (about four per man for careful work, more on
-  pumps and haulage loops), so the diggers stay at the face and the dead do the pumping, hauling
-  and waste rock. The flooded deep pockets hold old stone grown before the Lamp thinned: a
-  windfall once drained (~10 Upper Water). After that, what the seams grow each year is the limit.
-  Silver-lead could pay with the dead hauling.
+- **17 UW, reckoning:** five centuries of the Lamp's field have grown stone all through the east
+  flank; the house has only ever scratched a few seams by hand. The limit is digging, not the
+  mountain: finding seams, opening galleries, pumping, hauling, and diggers at the face (about four
+  skeletons per man on careful work, more on pumps and haulage). The deep pockets reopen ~10 Upper
+  Water. And a buyer: sell too much at once and the price falls. Silver-lead could pay with the
+  dead hauling.
