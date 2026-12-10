@@ -182,3 +182,28 @@ records a delegation as a line in the next report ("authorized pending ruling");
 the Chancellery does not object to a vassal's foreman directing skeletons.
 Tested at Greyseam 6 UW: works. At the dusk pulse the skeletons stall for some
 minutes (the field), seen by Jarek's crew.
+
+## The strip beyond the stones (fixed 17 UW, asked out of character)
+
+The Chancellery's map: the Chartered Domain is the valley within the warding stones; the
+high strip between the stones and the crest (pass top, Stair saddle, summer grazing) is
+Crown land by the cession, unassigned. A Warden's claim to it (customary grazing since the
+Compact; the pass as "appurtenant" to the valley) would go to the Chancellery as a petition;
+Albedo's clerks would weigh it against the border's value to the Crown (enforcement of the
+edicts). Not impossible as a grant of use; title is unlikely during the probation.
+
+## Paying at the first review (fixed 17 UW, asked out of character)
+
+Ostrel's review accounts list the Charter Due (Art. IV.3, 200 gold) and any debt to the Crown
+as separate entries. The potion debt (1 Treasury, ~100 gold) is settled at the review, on the
+same day, and does not count toward the Due: about 300 gold in all by 30 LW. A debt unpaid at
+review is carried with interest at the Commissioner's discretion and noted; an unpaid Due
+fails Art. IV.3.
+
+## Undead lease, revised to VS (17 UW, between sessions)
+
+Replaces the invented "1 Treasury a month" rates above. Crown standard: a tenth of the output
+of the work undead labour does (Ostrel assesses it); Veymar pays half (a twentieth) under
+Art. V. Non-productive work (building, hauling) at a nominal fee: ~2 gold a season for 20
+skeletons at half rate; a Death Knight ~1 gold a month at half rate. Ainz priced low-tier
+undead cheap on purpose; every territory wants them.

@@ -28,3 +28,7 @@
   aren't lampstone at all, just crystal. Then you cast Spark into a full core and it
   **stayed**: a shaped spell held in the stone, "a seed of light, sitting still". You
   can't yet release or trigger it. The stone is in your pocket.
+- **17 UW, reckoning with Tobiah:** with the north seam open (~1 kg a week now) and the
+  skeletons pumping the deep levels (workable again ~10 Upper Water), this year could yield
+  ~65 kg, about double a pre-war good year, if crew, pumps and field hold. New growth should
+  come clear now the Lamp is fed; stone already grown keeps its dark rind.

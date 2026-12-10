@@ -23,3 +23,10 @@
   (the Hrdlička widow and her sons). Luca and his drovers written in as foreign residents.
   Talk coming down to the Hall gate: Upper Fold goes on the 21st "priest or no priest", and
   "the wool factor knows the road".
+- **The border:** Art. 1 bounds the valley by the warding stones, and the charter's domain
+  follows the stones (Ostrel counts within them). Between the stones and the crest lies a strip
+  of high slope, the Witness Pass top and the Stair saddle: Upper Fold grazes it in summer by
+  custom, but the house has never claimed it, Re-Estize never surveyed or garrisoned it, and the
+  Crown now treats it as **Crown land** up to the crest (the transit edicts' edge). The far slope,
+  down to Hollowmere and its Priory, is the Theocracy's. So Veymar does not touch Slane directly;
+  a strip of Crown mountain lies between. A claim to the strip would have to be argued.

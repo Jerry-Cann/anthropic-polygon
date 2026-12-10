@@ -219,3 +219,15 @@ relocation is not required.
 (stays in the valley) but will not leave Upper Fold for a Lower Fold hearth: "my Vojtěch's
 roof". Her price: the Warden himself to come and tell her, to her face, that no lad of hers
 will be taken by lot or levy. Until he does, she keeps her boys in the byre at night.
+
+## Tobiah's money facts (fixed 17 UW, before asked)
+
+Daily outgo ~2.5 gold (revised 17 UW to VS rates): wages ~1.5 (household 30, six men-at-arms),
+food in cash ~0.4 (most from the tithe barley and the Hall's own flock), wood and tallow ~0.1
+(cut and rendered on the estate), Greyseam wage and sundries ~0.5. Gorge Tower toll at Lower Fold: ~2 gold a month in winter,
+~15 in a trading summer. Remaining silver table service: ~30 gold melted. The Folds' tithe
+(one in twenty, Art. 3) comes in kind at harvest, not cash. He has never borrowed and hates
+the idea; knows Countess Corelyn's agents bought stone at Lampfoot fairs and that Liane
+Wagner's county sells grain on credit. He will not suggest leasing more undead (he fears the
+Knight) but will price it if asked: a twentieth of what they dig, or ~2 gold a season for 20 on
+building work.

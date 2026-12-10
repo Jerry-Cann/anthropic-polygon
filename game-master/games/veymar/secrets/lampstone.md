@@ -54,3 +54,34 @@ Spark *into* a clear core while it was full; the shaped weave settled and **held
 "a seed of light, sitting still"). It holds indefinitely; he cannot release or trigger it
 yet (that needs enchanter's technique: Guild treatises, a teacher, or *Lessons for the
 Lamp*). First stored spell in Veyrin hands; a fair Art. IV.4 entry if reported.
+
+## Output this year, corrected (17 UW, on the player's objection: the skeletons were omitted)
+
+- **North seam (cleared 7 UW):** the clearest seam; ~2 Treasury of stone a season at summer
+  prices ≈ 1 kg a week while Jarek's crew works it. Current stone: lit core, dark rind from
+  growth since ~15 LE; trimmed, ~60% of the weight sells as clear, the rind as cloudy.
+- **Deep levels:** the 40 skeletons have pumped since 6 UW at ~60%; workable again by
+  **~10 Upper Water** (about eight weeks). Then the old deep yield returns,
+  ~20 kg a year.
+- **So this year:** north seam ~50 kg + deep levels ~15 kg (from spring) ≈ 65 kg, about
+  double a pre-war good year, if the crew, the pumps and the field hold. Cash comes only as
+  it is dug and sold.
+- **The field and quality:** the vigil and the ring restore *new* growth (clear rind from now
+  on); the dark rind already grown stays. Quality rises over seasons, not weeks.
+
+## True worth (fixed 17 UW, between sessions; replaces the Guild prices above as the ceiling)
+
+The ~15/kg at the Hall was a frontier dealer's price, like the Zahradnik timber: the dealers
+and the Guild's buying office knew better. Lampstone is an enchanting receptacle, a better
+substitute for the scarce reagents (ruby dust and the like) E-Rantel's enchanters starve for.
+Value to an informed buyer, by grade (sold by the stone, not the kilo):
+- **Tier 1 grade** (clear pieces up to a thumb-joint; most of a kilo): ~6–10 gold a stone,
+  ~60–100 gold a kilo.
+- **Tier 2 grade** (clear stones over a thumb-joint; ~1 in 10 pieces): ~30–50 gold each.
+- **Tier 3 grade** (clear, over thumb-size; a few a year): 200+ each, and Nazarick's notice.
+- Cloudy-rinded pieces: grade by the clear core after trimming.
+The Guild's office will open at ~22/kg to a seller who sells by weight. Selling by grade needs
+proof of grade: Aurel's Appraisal Magic Item does not read capacity directly, but Mira sees it
+(the light's depth), and a test like the spark-stone proves it; the Guild's own appraiser will
+confirm once shown. Bargaining vs the Guild buyer (rating 2) for graded prices, DC 15 (DC 12 with
+graded proof). Nazarick's interest (above) scales with the grade.

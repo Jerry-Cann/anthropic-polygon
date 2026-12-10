@@ -48,7 +48,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 1 (strongbox ~75 gold on 17 UW after hosting the Folds; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver. About 8 kg of good lampstone and the north drift kilo unsold (no dealers before the thaw).
+- **Treasury:** 1 (strongbox ~128 gold on 17 UW, recomputed at Valkyrie's Shadow rates; about 2.5 gold a day goes out: wages 1.5, the rest food, fuel and sundries, much of it met in kind). One unit ≈ 100 gold; 1 gold = 10 silver. About 8 kg of good lampstone and the north drift kilo unsold (no dealers before the thaw).
 - **Influence:** 5 (with mortals) · **Regard:** 4 (with the Crown) · **Standing:** 5
 - **Populace:** 6 (about 1,640 living; one point ≈ 150; the charter's 1,100 ≈ 3)
 - **Favours:** none
@@ -64,8 +64,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** fear of the Knight cleared (13 UW). Gate watch on Upper Fold visitors.
 - **Wendel Pruss (turned):** carries Tobiah's false figures to Saxl's drop weekly (Lower Fold bridge-tower).
 - **The spark-stone:** a north drift lampstone holding a stored Spark (#19). You can't release it yet. A possible innovation-report entry.
-- **Ostrel:** explains forms and procedure; audits the house accounts if asked; an assessor of its type can be leased (2 units a month, 1 under Art. V). Preserves your person by protocol; anyone else only on your requisition, which marks Order at review.
-- **Charter grants:** Death Knight and 40 Skeleton Workers free for the season; undead at half rate; low and high justice; Crown magistrate's powers "as needful"; exemption from levy and assessment.
+- **Ostrel:** explains forms and procedure; audits the house accounts if asked; an assessor of its type can be leased from the Chancellery. Preserves your person by protocol; anyone else only on your requisition, which marks Order at review.
+- **Charter grants:** Death Knight and 40 Skeleton Workers free for the season; further undead at half the Crown rate (the Crown takes a tenth of the output undead labour produces; you pay a twentieth; non-productive work such as building at a nominal fee, ~2 gold a season for 20 skeletons); low and high justice; Crown magistrate's powers "as needful"; exemption from levy and assessment.
 
 ## Ties
 
