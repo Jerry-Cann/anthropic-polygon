@@ -85,3 +85,15 @@ proof of grade: Aurel's Appraisal Magic Item does not read capacity directly, bu
 (the light's depth), and a test like the spark-stone proves it; the Guild's own appraiser will
 confirm once shown. Bargaining vs the Guild buyer (rating 2) for graded prices, DC 15 (DC 12 with
 graded proof). Nazarick's interest (above) scales with the grade.
+
+## Output, second revision (17 UW, between sessions; supersedes "~65 kg this year")
+
+Lampstone is grown by the field, so output is a **stock** plus a **growth rate**:
+- **Stock:** the north seam (sealed since last autumn) ~1 kg a week for about six months, then
+  thinning; the flooded deep pockets, reachable from ~10 Upper Water, hold ~30 kg grown before
+  the field failed (clear but for a thin dark rind). A one-time windfall of ~55 kg over the year.
+- **Growth (sustainable):** the old "good year" ~30 kg was close to what a healthy field grows
+  in reachable seams; with undead clearing waste rock and new galleries, ~35 kg a year once the
+  stock is gone. A sworn Magocrat's field-shaping is the only way to raise growth (house-veyrin.md).
+- **Silver-lead:** with skeletons on haulage and waste rock it pays: ~4–6 gold a month net once
+  the deep levels drain. **Slate:** roofing for the valley and neighbours; worth little in the city.

@@ -207,3 +207,9 @@ of the work undead labour does (Ostrel assesses it); Veymar pays half (a twentie
 Art. V. Non-productive work (building, hauling) at a nominal fee: ~2 gold a season for 20
 skeletons at half rate; a Death Knight ~1 gold a month at half rate. Ainz priced low-tier
 undead cheap on purpose; every territory wants them.
+
+## Supervising undead labour (VS, adopted 17 UW between sessions)
+
+Mindless skeletons need a living overseer: about four per person for work needing attention;
+one person can run several groups on long repetitive loops (pumping, hauling carts). Greyseam's
+45 diggers could oversee well over a hundred on loops. In the field: ~60% output, dusk stall.
