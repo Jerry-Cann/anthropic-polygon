@@ -17,3 +17,7 @@ under the Lantern's spur.
   been talking about the Exodus.
 - **Today:** the Commissioner's carriage is expected in the courtyard. Mourning
   cloth still hangs on the gate.
+- **The great tithe barn** stands at the foot of the knoll on the Lampfoot side, by the cross:
+  about two hundred yards below the Hall gate. The chapel and the foot of the spur steps are at
+  the far end of Lampfoot, about five hundred yards from the barn. (The barn that burned when
+  you were sixteen was Lower Fold's, since rebuilt.)

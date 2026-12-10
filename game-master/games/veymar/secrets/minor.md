@@ -197,3 +197,21 @@ was his; he whittled them for the boys. The comb and banner are unclaimed.
   Baroness of Warden's Vale killed the priest who led her serfs out". Wrong: Ludmila rode
   after the caravan and turned a few back; Bohdan is alive. Matthias heard it; it frightens
   him for himself, not his flock.
+
+## Hrdlička household, Upper Fold (fixed 15 UW, before Aurel asked)
+
+Widow Agata Hrdlička, 44; husband Vojtěch died with the Company of the Lamp; sons Tomáš (16)
+and Jiří (14). Hid in her own byre loft when Ostrel came because of the Count's buyers' story
+(the Crown takes "a tithe of bodies by lot" at review; strong lads first) and Radek's
+sermonising about the lich's book. Committed to the 21st. Found and recorded; not punished
+by Ostrel (it records, does not act). The Chancellery will query the Warden (~19 UW) to
+account for concealments by the 28 UW report. Under Art. V the matter is Aurel's justice.
+What would ease her: the Warden's word, in person or by Hanna/Matthias, that no levy or tithe
+of bodies exists (Art. V exemption) and that the hiding will not be punished.
+**15 UW, Aurel's letter to Hanna (asks her to reach out and give the Hrdličkas a hearth at
+Lower Fold):** Hanna agrees to try, at the stone on the 16th (Upper Fold comes down) and in
+the barn that night, widow to widow. Her honest view: Agata is Radek's flock and will likely
+not move before the 17th; after the requiem (if the priest's news shakes Upper Fold) she may.
+Resolve then: Hanna's Presence 2 vs DC 14 before the denunciation, DC 10 after it.
+Ostrel's form for "account of concealment" needs only the reason and the Warden's disposition;
+relocation is not required.

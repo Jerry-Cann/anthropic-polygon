@@ -1,9 +1,9 @@
 # State: The Hold of Veymar
 
-- **When:** 15th day of Upper Wind Month, 0 CE; morning. Deep winter.
-- **Where:** Veyrin Hall, the solar
+- **When:** 16th day of Upper Wind Month, 0 CE; noon. Deep winter.
+- **Where:** the threshold stone, the spur
 - **Session:** 4
-- **Week:** 3 (UW 15–21). Actions used: 0 / 3.
+- **Week:** 3 (UW 15–21). Actions used: 1 / 3 (the oath).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,15 +11,17 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-15 UW, morning, the solar: the week-3 brief (world turn of 14 UW delivered). Aurel has
-Ostrel's report summary, Matthias's note (Luca came to the chapel 14 UW asking whether the
-Commissioner will be at the stone, why the priest witnesses for the lich's vassal, and about
-the spur walk; declined the loft, will sleep with the herders in the tithe barn on the 16th;
-"I am a worse liar than I hoped"), Hollin's note (Nazarick-drafted letter copied and sent to
-Radek's 13 UW: fever kept him, the Warden sent for him on the 11th, still holds the offer,
-the Lady stays, the heir swears on the 16th and keeps the Lamp Night; nothing of the ring;
-Lower Fold says "the Crown's people fetched the Magister and the cure", grateful), departure
-talk, Lampfoot gossip. Week 3 begins: 0 / 3 actions used. Oath tomorrow at noon.
+16 UW, noon, the threshold stone on the spur: the oath. The Folds have climbed the three
+hundred steps and crowd the spur top: Jarek and Greyseam, Hanna and Lower Fold, Ondrej Matl and
+Lampfoot, Upper Fold with Radek (and Luca, Pavo, Sten among them). Father Matthias in his
+vestments as Witness. Ottilie, Tobiah, Brandt and his men. Hollin. The Commissioner unseen.
+Mira at the Hall tower window watching the threads. The Knight in the courtyard. The ring on
+Aurel's right hand. Aurel is about to swear: Art. 4 aloud, and Matthias's terms (not to bar
+anyone who would go; to seek writs).
+
+15 UW: account of the Hrdlička concealment filed (cause: the foreign agents' sedition;
+resolved by the planned denunciation; no penalty). Hanna will try Agata Hrdlička after the
+requiem. Week 3: the oath is action 1.
 
 ## Character
 
@@ -103,7 +105,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Selling stone:** shelved until there is more. Tobiah: haulage is not the problem, a seller is; the Knight obeys only you.
 
 - **The three at Radek's:** Lucan Ardel ("Luca", Platinum) with Pavo and Sten. Will act if the Commissioner stands at the threshold with a sworn Warden, or at once if they learn the ring is with the Crown. A herder brings Hollin's letters; Lucan expects word of the offer.
-- **Völkchenheim:** a **petition concerning the domain filed 12 UW for the County**, registered for the first review (text: apply by form, ~10 days). Saxl tried 12 UW to withdraw the house's deposit at the Hall of Seals under a forged house authority; refused, on the Crown's record (via Ostrel). Saxl still fed false figures by Wendel. Buyers at Upper Fold with the tithe story.
+- **Völkchenheim:** a **petition concerning the domain filed 12 UW for the County**, registered for the first review (copy applied for by form 15 UW; due ~25 UW). Saxl tried 12 UW to withdraw the house's deposit at the Hall of Seals under a forged house authority; refused, on the Crown's record (via Ostrel). Saxl still fed false figures by Wendel. Buyers at Upper Fold with the tithe story.
 - **Ostrel's 7 UW report** carried the tower flare (unclassified), your skeleton delegation, its threshold survey ("88 per cent; environmental interference").
 - **Art. 8 accession and a teacher:** with the King. The Company's effects: promised at the Commissioner's next visit.
 - **Census:** Lower Fold now, Greyseam ~11–12, Upper Fold 13–15 (it will record the wool factor).

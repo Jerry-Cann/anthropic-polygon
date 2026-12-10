@@ -150,3 +150,11 @@ Tells the Warden its contents the same evening, in order, as on 7 UW.
   County of Völkchenheim, registered for the first review. Its text is not in Ostrel's
   file; the Warden may apply to the Chancellery for a copy (by form; ~10 days).
 - It does not report the 16 UW gathering, the oath or rumours: no form.
+**15 UW:** Aurel applied by form for a copy of the Völkchenheim petition. Forwarded with the
+21 UW report; copy arrives ~25 UW. No fee.
+**15 UW, account of concealment filed:** reason, verbatim: "a consequence of the seditious
+acts of the foreign agents already known to the Chancellery"; disposition: "to be resolved by
+the planned public denunciation of foreign interference"; penalty on the household: none.
+Forwarded 21 UW. Latent: the widow's own reason was the Count's cattle buyers' "tithe of
+bodies" story, not the three at Radek's; if ever asked, she will say so (harmless unless the
+account is examined; then it reads as imprecise, not false: Lucan's presence fed Radek's fear).

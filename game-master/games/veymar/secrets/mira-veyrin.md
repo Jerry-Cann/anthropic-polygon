@@ -100,3 +100,6 @@ Aurel told her plainly (window shown in autumn, "still climbs at night", the her
 sign). White, then furious; frightened under it. Agreed at once to swap rooms: she sleeps
 in Aurel's chamber, Aurel and the Knight in hers. Keeps to the Hall without argument now.
 Feelings toward Aurel +3 (not managed: told).
+**15 UW:** offered the oath (risky: Luca at the stone) or the vigil only, her choice. Chose
+the vigil, and to watch the oath's threads from the Hall tower window at noon ("I'll see
+more from up there anyway, and he won't see me").
