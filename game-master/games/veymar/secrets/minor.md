@@ -222,9 +222,9 @@ will be taken by lot or levy. Until he does, she keeps her boys in the byre at n
 
 ## Tobiah's money facts (fixed 17 UW, before asked)
 
-Daily outgo ~2.5 gold (revised 17 UW to VS rates): wages ~1.5 (household 30, six men-at-arms),
-food in cash ~0.4 (most from the tithe barley and the Hall's own flock), wood and tallow ~0.1
-(cut and rendered on the estate), Greyseam wage and sundries ~0.5. Gorge Tower toll at Lower Fold: ~2 gold a month in winter,
+Daily outgo ~3 gold (revised 17 UW to VS rates): wages ~1.5 (household 30, six men-at-arms),
+Greyseam diggers ~1 (45 at ~5 silver a month plus the winter wage), food in cash ~0.4 (most from
+the tithe barley and the Hall's own flock), wood and tallow ~0.1, sundries ~0.1. Gorge Tower toll at Lower Fold: ~2 gold a month in winter,
 ~15 in a trading summer. Remaining silver table service: ~30 gold melted. The Folds' tithe
 (one in twenty, Art. 3) comes in kind at harvest, not cash. He has never borrowed and hates
 the idea; knows Countess Corelyn's agents bought stone at Lampfoot fairs and that Liane

@@ -115,5 +115,5 @@ each with the in-game date it took effect.
   through advancement or study.
 - **Narration in third person, past tense, close on Aurel** (8 UW, session 4); see Tone.
 - **Economy aligned with *Valkyrie's Shadow*** (17 UW, between sessions 5–6): costs at the
-  setting's rates (Hall burns ~2.5 gold/day); undead leased for a share of output; lampstone's
+  setting's rates (Hall burns ~3 gold/day with Greyseam's wages); undead leased for a share of output; lampstone's
   old dealer price was a frontier price, its real worth found in play.

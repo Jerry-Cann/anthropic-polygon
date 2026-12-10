@@ -48,7 +48,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 1 (strongbox ~128 gold on 17 UW, recomputed at Valkyrie's Shadow rates; about 2.5 gold a day goes out: wages 1.5, the rest food, fuel and sundries, much of it met in kind). One unit ≈ 100 gold; 1 gold = 10 silver. About 8 kg of good lampstone and the north drift kilo unsold (no dealers before the thaw).
+- **Treasury:** 1 (strongbox ~123 gold on 17 UW, recomputed at Valkyrie's Shadow rates; about 3 gold a day goes out: household wages 1.5, Greyseam's diggers ~1 (base wage plus winter wage), food, fuel and sundries ~0.5, much of it met in kind). One unit ≈ 100 gold; 1 gold = 10 silver. About 8 kg of good lampstone and the north drift kilo unsold (no dealers before the thaw).
 - **Influence:** 5 (with mortals) · **Regard:** 4 (with the Crown) · **Standing:** 5
 - **Populace:** 6 (about 1,640 living; one point ≈ 150; the charter's 1,100 ≈ 3)
 - **Favours:** none
