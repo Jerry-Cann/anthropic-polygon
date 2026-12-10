@@ -117,12 +117,6 @@ each with the in-game date it took effect.
   Aurel, as *Valkyrie's Shadow* is close on Ludmila: his practical reasoning and
   short inner asides carry the exposition. Plain statements; no invented history to
   heighten a moment.
-- **Economy aligned with *Valkyrie's Shadow*** (17 UW 0 CE, between sessions 5 and 6, on
-  the player's review of the books). Household costs at the setting's rates (a rural family
-  of three lives on ~16 gold a year): the Hall burns ~2.5 gold a day, mostly wages; food and
-  fuel largely in kind. Undead labour is leased for a share of the output it produces (the
-  Crown standard a tenth; half under Art. V), with a nominal fee for non-productive work.
-  Past figures recomputed: the strongbox stood at ~128 gold on 17 UW (hosting the Folds cost
-  ~10, not 40). Lampstone's historic price (~15 a kilo at the Hall) was a frontier dealer's
-  price; its worth to those who know what it is, is fixed in the hidden files and is found
-  in play.
+- **Economy aligned with *Valkyrie's Shadow*** (17 UW, between sessions 5–6): costs at the
+  setting's rates (Hall burns ~2.5 gold/day); undead leased for a share of output; lampstone's
+  old dealer price was a frontier price, its real worth found in play.
