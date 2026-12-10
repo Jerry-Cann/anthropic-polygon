@@ -100,3 +100,10 @@ saw "lying in its churchyards" (Katze not covered); she already believed that. W
 briefly. Her condition of 3 UW is met. She will take it to Matthias herself today and ask
 him to read it at the next mass. Agrees: a requiem mass for the Company on the oath day
 (16 UW), the effects given then (Havel's lamp to Lída Novák). Feelings +3.
+**Night of 16 UW (fixed 13 UW, before it happens):** Aurel and Mira mean Mira to slip out
+by the side stair to the vigil without telling Ottilie. With 250 strangers in the barn and
+hall and "Luca" at the chapel, Ottilie **will look in on Mira about midnight**, find her gone,
+guess the spur, and wait up in the chapel with Matthias (she will not climb the steps at
+night). At dawn: a quiet, hard reckoning. Feelings −1 (+3 → +2) unless Aurel told her first;
+she may also count it against her condition ("Mira not lent to them") if she learns the
+Commissioner watched.

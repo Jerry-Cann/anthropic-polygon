@@ -36,6 +36,8 @@ Aurel beside him, in daylight and with a task, counts toward clearing the fear.
 **Fear track (fixed 9 UW): clears at 3 exposures.** 9 UW, Aurel's chamber, inspecting the
 Knight's armour: #18 CRITICAL, counts double → **2/3**. Until cleared, checks near the
 Knight without Aurel have advantage now (he has stood next to it and touched it).
+**13 UW, the yard, #22 SUCCESS: 3/3, the fear is cleared.** No more checks near Crown undead.
+He drilled his six men past the Knight and posted one beside it; the men saw him do it.
 
 ## Hanna Dvorak, headwoman of Lower Fold
 

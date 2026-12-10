@@ -134,3 +134,19 @@ Light, still lit), a mended scrying bowl that no longer works, the silver table 
 (ordinary silver). Such items exist: great Re-Estize houses and the Imperial court use
 poison-sensing rings and cups, ~300–500 gold each in E-Rantel before the war; this
 winter the Magic Caster Guild (under Crown oversight) might sell one, if anyone goes.
+
+## Brigida's diaries on the Lamp Night (fixed 13 UW, before Mira read them)
+
+Twelve small books in the archive chest, a cramped hand, often funny. On the vigil:
+- Dusk to dawn on the threshold stone, ring on the right hand, the bare right palm on the
+  stone (not the relief). A fleece under her, furs, no fire ("the Lamp likes no rival").
+- "Do not cast the day of it. Eat like a ploughman at noon. Then give it all, slowly, as
+  you would bleed a horse: too fast and you faint before you are empty."
+- Stopping before empty wastes what was given; nothing worse ("it does not punish; it is
+  only disappointed").
+- When it answers: the stone warms through, a hum in the teeth, the cupola lit from within.
+  Her first night she "felt the stones of the valley like my own fingers, all at once, for
+  the space of a breath" (the Magocrat's field-sense; her "lessons").
+- "Never come down the steps alone after. I fell on the hundred-and-twelfth in my second
+  year and Old Jakub carried me down. Have someone at the top at dawn."
+Mira reads them all on 13 UW and tells Aurel the gist.

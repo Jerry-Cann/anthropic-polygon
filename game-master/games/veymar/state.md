@@ -64,9 +64,9 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **Veyrin Hall and household:** about thirty, six men-at-arms under Brandt, the archive chest. [world](world/veyrin-hall.md)
 - **Greyseam:** north drift cleared 7 UW (stone good, "cloudy at the edges"); 40 skeletons on the pumps under Jarek's orders; they stall a few minutes at the dusk pulse. [world](world/greyseam.md)
-- **Death Knight:** the Crown's, obeys only you (cannot be put under anyone else). Standing order: guard Mira, be ready to aid her. Since 10 UW stands in Mira's old room (east window), where Aurel now sleeps; Mira in Aurel's chamber.
+- **Death Knight:** the Crown's, obeys only you (cannot be put under anyone else). Standing order: guard Mira, be ready to aid her. Nights in Mira's old room (east window), where Aurel now sleeps; Mira in Aurel's chamber. **16 UW:** in the courtyard by day; at dusk follows Mira when she leaves the house (to the vigil).
 - **[Tobiah Renn](world/tobiah-renn.md), steward (reliable):** Stewardship 4. Drafts the false figures for Saxl.
-- **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** froze near the Death Knight 6 UW. 9 UW inspected its armour in your chamber, steady (#18 CRITICAL): fear easing, one more good exposure should clear it. Watching the gate for Upper Fold visitors.
+- **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** his fear of the Knight is cleared (13 UW, drilled his men past it in the yard). Watching the gate for Upper Fold visitors.
 - **Wendel Pruss (turned 5 UW):** census clerk beside Ostrel; carries Tobiah's false totals and invented "concealments" to Saxl's drop (loose stone, Lower Fold bridge-tower), weekly. Saxl's gold to the treasury.
 - **The spark-stone (9 UW):** a plum-sized north drift lampstone holding a stored Spark (#19). Can't release it yet. First stored spell in the house's hands.
 - **Aurel's own signet:** small silver seal, the house lamp with a younger son's crescent.
@@ -96,7 +96,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **First charter review:** 30 Lower Wind. Show 1,100 living, order, 200 gold, the innovation report.
 - **The departure:** **21 UW**, to the Kettle Tarn. Committed now include Lower Fold widows' households (carts loaded); about 300 in all. Without Lucan there is no Stair.
-- **The oath: noon 16 UW** at the stone; vigil that night; **17 UW** requiem, then Matthias denounces Lucan. Host ~250 the night of the 16th.
+- **The oath: noon 16 UW** at the stone; vigil that night; **17 UW** requiem, then Matthias denounces Lucan. Host ~250 the night of the 16th (Tobiah: 40 gold). **Vigil plan:** Mira comes, by the side stair without telling Ottilie; the Knight follows her. Brigida's diaries (via Mira): dusk to dawn, ring on, bare right palm on the stone, no fire, no casting that day, eat at noon, give slowly; stopping early wastes it; never come down alone.
 - **Ostrel's next report: 14 UW.** Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
 - **The Lamp:** the ring is home (10 UW night); Mira saw every thread thicken. The relief: only one who wears the ring, carries the blood and has sworn the oath shall pass.
 - **Lower Fold fever:** cured 12 UW by the Commissioner's potions (two dead in all).

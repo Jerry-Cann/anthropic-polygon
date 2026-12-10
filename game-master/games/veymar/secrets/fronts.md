@@ -83,7 +83,7 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
    Aurel knows PA has it and now that it is the key (ring, blood, oath).
 2. **The field is the Lantern's own, failing; fed by the sworn Warden's vigils and
    old gold.** Clues given: Art. 7, Chronicle, Mira's Talent, Hollin, glimmers,
-   skeletons stalling. Not yet: the bowl takes YGGDRASIL coin (Brigida's chime).
+   skeletons stalling. Bowl and old coin: the Chronicle's "chime" entry (read 3 UW); not yet linked by Aurel.
 3. **Hollin is turned; Lucan means to take Mira.** Still hidden: Dorota as Lucan's
    tool; the poison.
 4. **House Veyrin descends from a Player; Magocrat is the Warden's path**
