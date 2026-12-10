@@ -77,3 +77,18 @@ public breach; not forgiveness. Her condition: Mira's lessons only with someone 
 in the room, door open. She means to speak to Hollin herself once.
 
 **Ratings (as agent, fixed 5 UW):** Presence 3 (Lady of the Hall; carries a room in mourning), Oratory 2 (chapel readings), Insight 2, Stewardship 2 (runs the relief), others 0. In Lower Fold her relief work gives her standing with the widows.
+
+## 8 UW supper (ruled)
+
+Aurel asked her as a son to stay "and help Tobiah" with the widows and to care for
+him and Mira over her fear, and raised the silencing ("can Mira forgive you?") in
+front of Mira. Ruling: the lever is not hit. It was reassurance plus guilt, and it
+put her under the steward. She stays undecided; stung, not lost. Feelings toward
+Aurel stay at +2. The lever (asked as Warden to hold the relief in her own right,
+as Lady of the Hall) still works.
+**Then the lever landed.** Aurel apologised to Mira and to her, and asked her as
+Warden to run the relief herself. **She stays on the 21st** and keeps the relief
+through to the harvest. Her conditions, stated at table: masses said for Corvin and
+Ludo; the chapel kept open and the priest's office untouched; Mira never lent to
+the Crown or its creatures for their magic. Feelings toward Aurel +2 → +3 (steadier,
+warmer). She will tell Matthias herself that she is staying.

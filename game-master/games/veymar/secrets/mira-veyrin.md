@@ -87,3 +87,9 @@ herders' dialect when she thinks no one is listening.
 - **Hollin:** not lit, except when casting; his Second-tier attempts look "frayed",
   and she has seen the valley tug the weave loose (the slip).
 - She half expected the blood to show, because she feels the hum; it never has.
+
+## Fixed 8 UW supper: toward Ottilie
+
+She loves her mother and has never quite forgiven the "never say such things"; it
+did not stop her seeing, only saying. She dislikes being used as the point of
+someone else's argument (wary of being managed, from either of them).

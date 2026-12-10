@@ -10,7 +10,7 @@ where it differs, is in `secrets/`.
 
 ## People
 
-- [Lady Ottilie Veyrin](world/lady-ottilie.md): your mother. Knows everything; will let no one take Mira against her will. Wants the Crown's promise for the graves; undecided on the 21st.
+- [Lady Ottilie Veyrin](world/lady-ottilie.md): your mother. Knows everything; will let no one take Mira against her will. Staying on the 21st; runs the widows' relief (8 UW). Wants the Crown's promise for the graves.
 - [Mira Veyrin](world/mira-veyrin.md): your sister, 14; sees magic as light (a Talent). Knows everything; confined to the Hall until Lucan is dealt with. Trusts you.
 - [Tobiah Renn](world/tobiah-renn.md): steward. Loyal; won you two concessions at the sealing.
 - Kuba: Tobiah's boy, a Hall runner.

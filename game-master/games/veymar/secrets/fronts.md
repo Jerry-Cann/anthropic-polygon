@@ -22,8 +22,7 @@ reaching a fold, a Völkchenheim rumour landing). What rolls it back:
 - 3 (done 7 UW, #14): Lower Fold widows' households commit (fever; "this realm
   spent our men for a paper"). Handcarts loaded. Hanna now pledged to Aurel.
 - 4: Lampfoot chapel families. Bell rung at dusk for "the travellers' vigil".
-  ~~Ottilie and Mira committed from 4 up~~: Ottilie turned against the offer 5 UW;
-  neither counts at step 4. Ottilie herself still undecided (`lady-ottilie.md`).
+  Ottilie stays (8 UW); neither she nor Mira counts.
 - 5: Hall servants, outlying farms. Two Hall maids give notice; linen missing.
 - 6–8: panic tier, reachable only through fear events. Greyseam wavers.
 After departure: camp attrition 1d6 deaths/week (`--hidden`); some return if given
@@ -73,8 +72,7 @@ ring is with Nazarick → Lucan tries to kill Aurel within a week (poison via
 Dorota, Hall cook joining the Exodus; or a fall on the spur steps at night).
 Hollin would warn plainly now. 6 fill: Mira over the Stair to the Holy City.
 
-**Faction agendas:** Crown: Lantern Survey [2/6] (`the-crown.md`). Southern
-vassals: Southern League [0/6], canon background (`southern-vassals.md`).
+**Faction agendas:** Crown Lantern Survey [2/6]; Southern League [0/6] (own files).
 
 **Crown enforcement** (procedure and what changes it: `the-crown.md`). Default:
 absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11 MW.
@@ -110,17 +108,10 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   came back, the Magister is nursing at Lower Fold. No offer reached the Lady by
   the 8th. He suspects Hollin; decides to take Mira in the confusion of the 21st.
   If alarmed into moving sooner, the shadow demon stops him and he is taken alive.
-- **Night of ~10 UW: PA comes quietly by Gate** to the Hall (Yuri with him). Brings:
-  **the ring** (returned; the plain reason works); Ainz's answer on **Art. 8: yes**,
-  the Crown accedes as Witness "holding the domain by charter", sanctuary clause not
-  binding a Power this side of the pass; teacher: a Nazarick caster to visit after
-  PA reports. **Demiurge's line:** leave the three in place and watched; ask that
-  Matthias not denounce yet (clashes with his 17 UW). Agrees to watch the oath
-  **invisibly** if Aurel explains Lucan's trigger (it suits Demiurge). Wants to
-  see Mira's Talent (gently). **Graves:** asked, PA gives a sealed promise that the
-  valley's consecrated dead stay in the ground; Katze's dead: no. Takes Hollin
-  from Lower Fold for a day (Ainz reads his memories; returned unharmed ~12 UW as a
-  channel). Company effects: Havel's carved lamp, a comb, the scorched lamp banner.
+- **Night of ~10 UW: PA comes quietly by Gate** (Yuri with him) with the ring, Art. 8
+  (yes, Crown as Witness), Demiurge's line (leave the three watched; Matthias not to
+  denounce yet), the graves promise if asked, Hollin taken a day, the Company's effects.
+  Full detail: `pandoras-actor.md` ("The letter of 4 UW") and the session 3 wrap.
 - **Ring inside the stones** (from ~10 UW): Lamp Gutters returns to dormant, ticks
   only every other week (next tick 21 UW, not 14). Mira sees the threads thicken.
 - **~11 UW:** Wendel's first false drop at the bridge-tower. Census Greyseam 11–12
@@ -140,9 +131,6 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 
 ## Coming up (fixed at wrap, session 4)
 
-- **8 UW supper:** Ottilie's lever is live: asked as Warden to keep the relief as
-  Lady of the Hall, she agrees to see it through to the harvest and **stays on the
-  21st** (with her conditions, `lady-ottilie.md`). Reassurance alone does not move her.
 - **Night 8 UW:** the shadow demon takes up its guard; Mira does not see it.
 - **9 UW mid-morning:** Kuba, Aldo and Vit bring the north drift kilo. Mira sees
   its core lit and its edges dark (`lampstone.md`). Jarek sends word: the crew
@@ -159,5 +147,4 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 - T3 Hollin/Lucan: fully revealed 4 UW (Hollin turned, names given).
 - T4 Player descent: Chronicle "Lamp's lessons" (3 UW); Hollin's god-kin (4 UW).
 - Gate credential: Mira's three notes (5 UW); Aurel deduced ring, blood, oath. Correct.
-- T5 Völkchenheim: Ottilie 5 UW (Count pushed the Company in council; buyers came
-  through Harrowgate). PA's "very attentive" hint.
+- T5 Völkchenheim: Ottilie 5 UW (Count pushed Company in council); PA's hint.

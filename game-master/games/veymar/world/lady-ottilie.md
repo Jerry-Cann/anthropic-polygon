@@ -23,3 +23,7 @@ married your father at nineteen.
   everything (Lucan, Hollin, the offer, your letter). She will refuse any fostering
   offer. Furious with Hollin. Frightened that you showed Mira to the Crown.
   Still undecided about the 21st for herself.
+- **8 UW, supper:** asked by you, as Warden, to run the widows' relief herself.
+  **She is staying** on the 21st. Her conditions: masses for your father and Ludo; the
+  chapel open and the priest's office untouched; Mira lent to no one. You agreed (a new
+  priest would take Matthias's house if he goes). She smelled your temper flare at table.

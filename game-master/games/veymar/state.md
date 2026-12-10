@@ -11,18 +11,17 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-8 UW, supper in the small hall: Aurel, Lady Ottilie, Mira. Aurel has told Ottilie
-about Lower Fold (Ema mending, two dead, ordinary fever, Hollin nursing, Matthias
-visiting), Hanna's pledge and terms, and his apology for the barn ("Good. It was
-owed."). Ottilie has just asked who will see to the formal widows' relief: Tobiah
-counts sacks but the widows tell *her* which houses lack boots or wood. She has
-run it alone since autumn and still has not said whether she goes on the 21st.
-Aurel is deciding his answer. Mira is busy with her bread.
+8 UW, after supper in the small hall: Aurel, Lady Ottilie, Mira. **Ottilie stays on the
+21st** and runs the widows' relief in her own right, asked by Aurel as Warden. Her
+conditions, answered: masses for Corvin and Ludo (Aurel: of course); the chapel and the
+priest's office untouched by any king, but if Matthias goes a new priest takes his
+house; Mira "lent" to no one (Aurel: she was never anyone's to lend; she does as she
+pleases, he keeps her safe). Aurel's temper flared a touch: a hot smell, nothing lit;
+Mira saw it at his hands ("smoky, like after a spell, but you weren't doing one"), Ottilie smelled it ("Mind it"). Ottilie has gone up; she tells Matthias herself in the morning. Mira alone with Aurel, asking what her job is tomorrow, "properly".
 
-Earlier today: Mira saw lampstone lit like the field threads (cut stone keeps its
-light); a rider (Vit) went after Kuba to bring the north drift's first kilo down,
-due mid-morning 9 UW. At dusk Mira saw the spur thread "stutter" by the courtyard,
-where the Death Knight stands. Two actions left this week.
+Next: night 8 UW; 9 UW mid-morning the north drift kilo arrives (Kuba, Aldo, Vit). Death
+Knight test possible at dusk 9 UW (Knight to Greyseam, ~15 min at its pace; Aurel at
+the Hall; Mira at her window). Two actions left this week.
 
 ## Character
 
@@ -57,7 +56,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Populace:** 6 (about 1,640 living; one point ≈ 150 people; the charter's 1,100 ≈ 3)
 - **Favours:** none
 - **Debts:** none beyond ordinary accounts
-- **Upkeep:** Greyseam winter wage ~7 gold a month (reviewed at Midsummer); the Lower Fold widows' relief (Hall grain and wood), now formal. Saxl's gold a week (via Wendel) comes in.
+- **Upkeep:** Greyseam winter wage ~7 gold a month (reviewed at Midsummer); the Lower Fold widows' relief (Hall grain and wood), now formal, run by Lady Ottilie. Saxl's gold a week (via Wendel) comes in.
 
 ## Assets and people
 
@@ -72,7 +71,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Ties
 
-- **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). Vowed no one takes Mira against her will; will burn any fostering offer. Working peace with Hollin (Mira's lessons only with someone else present, door open). Wants the **Crown's** promise for the churchyard; undecided on the 21st.
+- **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). **Staying on the 21st;** runs the widows' relief herself (8 UW). Conditions agreed: masses for Corvin and Ludo; chapel open; Mira lent to no one. Working peace with Hollin (lessons with someone present, door open). Still wants the Crown's promise for the churchyard.
 - **[Mira](world/mira-veyrin.md):** knows everything. Confined to the Hall, spur included, until Lucan is dealt with; would know his disguise on sight. Drew the threshold (world/the-lantern.md). Cold to Hollin.
 - **[Father Matthias](world/father-matthias.md):** silent on Lucan until the oath, **17 UW at the latest**, sooner if Lucan stirs or the ring comes (then oath, acclamation and denunciation the same day; he'd gladly do it the 16th or earlier). Condition: the three not handed to the lich or undead. You owe him the offer letter (Hollin has it).
 - **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner in your letter. Nursing at Lower Fold. Holds the offer letter.
@@ -87,6 +86,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Promises to Hanna (8 UW):** a seat on your council while she is headwoman; spring ploughing by the undead only where and when she says, never near houses with children, seen safe first; widows' relief formal; Hollin's fever recipe in writing (given).
 - **Letter to the Commissioner (4 UW, by Death Knight, at the palace since 5 UW):** names Lucan, Pavo, Sten at Radek's and the triggers; discloses Hollin, turned; Mira's Talent; asks the three be dealt with quietly *after* denunciation; asks for the ring as the Lantern's key. No answer yet.
 - **To ask the Commissioner:** Ottilie's graves promise.
+- **To Ottilie (8 UW):** masses for Corvin and Ludo; chapel and the priest's office untouched (a successor priest takes the house if Matthias goes); Mira lent to no one. She runs the relief through the harvest.
 - **Told Brandt** the Greyseam delay (5 UW) was "extra documents for the Crown" (not true).
 
 ## Clocks the character knows about

@@ -120,3 +120,20 @@ reports on the boy). Refused: Art. VIII edits; writs from PA; building the hall.
   comes **quietly by Gate the night of ~10 UW with the ring**, takes Hollin for a
   day (memories read by Ainz, no harm), returns him as a channel writing south what
   Demiurge drafts. Not to the threshold while the three are loose.
+
+## The ~10 UW visit: what he brings (moved from fronts, fixed session 3)
+
+- **The ring**, returned (the plain reason works). Ring inside the stones from then.
+- **Art. 8: yes.** The Crown accedes as Witness "holding the domain by charter"; the
+  sanctuary clause does not bind a Power this side of the pass. Teacher: a Nazarick
+  caster to visit after PA reports.
+- **Demiurge's line:** leave the three in place and watched; asks that Matthias not
+  denounce yet (clashes with his 17 UW). Agrees to watch the oath **invisibly** if
+  Aurel explains Lucan's trigger (it suits Demiurge). Wants to see Mira's Talent, gently.
+- **Graves:** if asked, a sealed promise that the valley's consecrated dead stay in
+  the ground. Katze's dead: no.
+- Takes Hollin from Lower Fold for a day (Ainz reads his memories; returned unharmed
+  ~12 UW as a channel).
+- **Company effects:** Havel's carved lamp, a comb, the scorched lamp banner.
+- Note (8 UW): Ottilie now stays and has conditions; Mira "lent to no one" — PA's wish
+  to see the Talent will meet that.
