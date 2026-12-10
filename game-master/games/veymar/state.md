@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 10th day of Upper Wind Month, 0 CE; mid-morning. Deep winter.
-- **Where:** Veyrin Hall, the solar
+- **When:** night of the 10th of Upper Wind Month, 0 CE. Deep winter.
+- **Where:** Veyrin Hall, Mira's old room (east end)
 - **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 2 / 3 (Lower Fold: Hanna and the fever; Lower Fold 9 UW: Hollin, supplies, the key).
 
@@ -11,16 +11,19 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-10 UW, mid-morning, the solar: Brandt has just come up from the gate. "Luca the wool
-factor" (Lucan Ardel, in disguise) arrived from Upper Fold alone with cheeses for the
-kitchen, asking after the Magister; stopped at the gate, asked his business, let through
-to the kitchen door per orders (not held). He is with Dorota now. Mira is upstairs in her
-room; the Death Knight in Aurel's chamber next door. Ostrel in its office. Ottilie out
-on the relief round at Lower Fold. One action left this week.
+Night of 10 UW, about the second hour after midnight. Rooms swapped today: Mira sleeps in
+Aurel's chamber; Aurel sleeps in Mira's old room (east end, the window Dorota showed Luca)
+with the Death Knight standing in it. A knock at that door: Yuri Alpha. The Commissioner
+has come quietly by Gate and waits in the solar.
 
-Last night: Aurel took the Aldrova offer letter (sealed, to Ottilie) from Hollin's box;
-left Mira's drawings and the "Herbarium" book. Dusk test 9 UW: the flicker follows the
-Knight.
+Today (10 UW): Lucan came to the kitchen as Luca (two cheeses); Aurel met him: Luca's tells
+(five silver a stone for three-silver fleece; refused a paid errand to E-Rantel; the Six's
+two-finger sign; pilgrim's knowledge of the Holy City). Dorota afterwards: Luca asks often
+after Mira, was shown her window in autumn, asked if she "still" climbs to the Lamp at
+night, offered a southern sleep-herb "for the young lord's grief". Dorota told: ask before
+using any herb; act as before; report anything odd. She thinks he may be a man of the Six
+come for the faithful, and is torn. Aurel told Mira all of it plainly; she agreed to swap.
+One action left this week.
 
 ## Character
 
@@ -61,7 +64,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **Veyrin Hall and household:** about thirty, six men-at-arms under Brandt, the archive chest. [world](world/veyrin-hall.md)
 - **Greyseam:** north drift cleared 7 UW (stone good, "cloudy at the edges"); 40 skeletons on the pumps under Jarek's orders; they stall a few minutes at the dusk pulse. [world](world/greyseam.md)
-- **Death Knight:** the Crown's, obeys only you (cannot be put under anyone else). Standing order since 8 UW night: guard Mira, stay near.
+- **Death Knight:** the Crown's, obeys only you (cannot be put under anyone else). Standing order: guard Mira, be ready to aid her. Since 10 UW stands in Mira's old room (east window), where Aurel now sleeps; Mira in Aurel's chamber.
 - **[Tobiah Renn](world/tobiah-renn.md), steward (reliable):** Stewardship 4. Drafts the false figures for Saxl.
 - **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** froze near the Death Knight 6 UW. 9 UW inspected its armour in your chamber, steady (#18 CRITICAL): fear easing, one more good exposure should clear it. Watching the gate for Upper Fold visitors.
 - **Wendel Pruss (turned 5 UW):** census clerk beside Ostrel; carries Tobiah's false totals and invented "concealments" to Saxl's drop (loose stone, Lower Fold bridge-tower), weekly. Saxl's gold to the treasury.

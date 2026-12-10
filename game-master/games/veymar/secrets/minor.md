@@ -141,3 +141,31 @@ Without one, the deposit is released.
 ## Gerold Saxl
 
 The Count's notary in E-Rantel, in `house-volkchenheim.md`.
+**Dorota, 10 UW (fixed before Aurel asked):** before Aurel came down she told Luca the
+Magister has been at Lower Fold since the 8th. At the door Luca asked if she still goes
+on the 21st ("I'll see you right on the road, mother") and whether the young lord sleeps;
+grief takes men that way; he has "a herb from the Holy City" for sleep and may bring
+her some for the house. She tells Aurel all of it freely, fondly; she sees no harm.
+**10 UW, told by Aurel:** never put any herb in the house's food or drink without asking
+him first. She will obey: she now asks before using anything Luca brings. **The Severance
+poison route through Dorota is blocked** unless Lucan talks her into secrecy (he would
+have to tell her the lord must not know: that would frighten her, and she would tell
+Ottilie). Lucan, if it triggers, falls back to the spur steps at night.
+Her account of "the road": Luca says he'll go up to the Tarn with the faithful to help
+the old ones with the carts; he has been to the Holy City and knows the road; she
+believes he will cross with them in spring and the clip "can look after itself".
+**10 UW, Aurel's doubts about Luca (fixed before she answered):** what she has noticed,
+told freely once asked: he asks after the young lady more than a wool man ought (what she
+eats, whether she still goes to chapel, which window is hers); in the autumn Dorota showed
+him Mira's window from the yard (the east end of the upper passage). He never haggles. He
+crossed himself the southern way once and laughed it off. **Discretion:** she is fond of
+him and not good at secrets: unless Aurel asks her to keep this between them, she will
+innocently tell Luca or his lads at the next visit that "the young lord thought five
+silver a strange price" (enough to alarm Lucan: he would move sooner).
+**10 UW, after:** Aurel asked her to act as before and bring anything odd to him, the
+Lady, Tobiah or the Magister. Pointed out Re-Estize follows the Four, not the Six. She
+now thinks Luca is a man of the Holy City, perhaps a holy man come for the faithful: torn
+(he is of her faith; but the window). She will try to act as before. **Next contact**
+(Pavo with cheese ~16 UW, or Lucan): Dorota's Presence 0 vs DC 13 (Lucan's Insight 3;
+Pavo is no judge of faces: DC 8 if only Pavo). Failure: Lucan learns the cook is
+frightened of him now (suspicion up; with other signs, alarm). Feelings toward Aurel +1.

@@ -93,3 +93,10 @@ herders' dialect when she thinks no one is listening.
 She loves her mother and has never quite forgiven the "never say such things"; it
 did not stop her seeing, only saying. She dislikes being used as the point of
 someone else's argument (wary of being managed, from either of them).
+
+## 10 UW: told about the window
+
+Aurel told her plainly (window shown in autumn, "still climbs at night", the herb, the Six
+sign). White, then furious; frightened under it. Agreed at once to swap rooms: she sleeps
+in Aurel's chamber, Aurel and the Knight in hers. Keeps to the Hall without argument now.
+Feelings toward Aurel +3 (not managed: told).

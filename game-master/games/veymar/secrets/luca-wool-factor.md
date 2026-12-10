@@ -64,3 +64,28 @@ notes the Hall now asks Upper Fold folk their business). Let through to the kitc
 Dorota tells him what fronts lists. He stays about half an hour, cheerful, then walks
 back. Unless something alarms him he decides on the 21st; alarmed, he moves sooner and
 the shadow demon takes him alive (fronts).
+**Ratings (fixed 10 UW, before first tested):** Intrigue 4, Insight 3, Presence 3,
+Oratory 2, Bargaining 1 (a poor wool buyer; he overpays and doesn't haggle), Command 2.
+**10 UW kitchen:** Aurel's dry remark ("you know he's at Lower Fold") reads to him as a
+young lord prickly with strangers; adds to his suspicion of Hollin's silence, does not
+alarm him. He probes about Mira (his weakness: asks too often about the sister).
+**Wool cover, as told to Aurel 10 UW (a lie):** says he has put deposits on Upper Fold's
+spring clip at 5 silver a stone of fleece "to beat the Corelyn agents", paid from a
+Lowmere house purse. Truth: no deposits paid to anyone but Radek (rent). Upper Fold clip
+fetches ~3 silver a stone at the Lampfoot fair; a Lowmere buyer at 5 would lose money
+after carriage (Aurel, Stewardship 3, knows the fair price; Tobiah would laugh). Bozena
+Sova knows he has bought nothing.
+**Potions errand (10 UW, asked by Aurel; decided before answering):** declines. He will
+not take himself or the squires into Nazarick's capital (fear; orders; he needs both men
+for the 21st). Excuse: a Re-Estize man with no papers under the new crown, the Harrowgate
+toll-men "taking names", the clip to watch. Suggests the Hall send its own man under seal.
+A real factor would have jumped at a lord's commission: a second tell, after the price.
+**Roll #21 VOID:** rolled hidden on Aurel's second push ("can't spare house guard"); the
+player withdrew the line before anything was narrated or shown, so it never happened in
+the fiction. Told the player a hidden roll had been logged and voided; result not shown.
+**Kitchen outcome (10 UW):** Aurel accepted the refusal gracefully ("pray to the Six for
+strength"). Lucan warmed to that. With the lord present Dorota did not gossip; Lucan left
+within the quarter hour without her full account (tower flare, the Knight's night trip).
+He takes away: Hollin busy with fever (plausible), Mira "a cold", a Crown lich in the
+Hall, the gate now asks Upper Fold folk their business. Still suspects Hollin's silence;
+not alarmed; plans hold for the 21st. He may send Pavo to Dorota later for the rest.
