@@ -169,3 +169,9 @@ now thinks Luca is a man of the Holy City, perhaps a holy man come for the faith
 (Pavo with cheese ~16 UW, or Lucan): Dorota's Presence 0 vs DC 13 (Lucan's Insight 3;
 Pavo is no judge of faces: DC 8 if only Pavo). Failure: Lucan learns the cook is
 frightened of him now (suspicion up; with other signs, alarm). Feelings toward Aurel +1.
+
+## Havel (fixed 11 UW)
+
+Havel Novák, of Lampfoot, carpenter's son, Company of the Lamp; widow Lída, two boys (9, 6).
+Lída is of the chapel families, committed to the Exodus with her sister. The carved lamp
+was his; he whittled them for the boys. The comb and banner are unclaimed.

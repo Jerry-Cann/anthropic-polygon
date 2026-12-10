@@ -93,7 +93,7 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
 
 ## Coming up (previous: fixed at wrap, session 3; still in force unless below says otherwise)
 
-- **Fever, Lower Fold [1/6]:** lung-fever. +1/week untreated (+2 if crowded, e.g. a
+- **Fever, Lower Fold [1/6]:** cured ~12 UW by PA's dozen potions (with Hollin). Lung-fever. +1/week untreated (+2 if crowded, e.g. a
   Tarn camp); each tick ~3 deaths among the weak. Hollin nursing in person: −1/week
   while he stays (net 0 now). Matthias's prayers ease, don't cure. Potions (~1
   Treasury/dozen, E-Rantel) or a Crown healer cure outright (Crown healer = fear

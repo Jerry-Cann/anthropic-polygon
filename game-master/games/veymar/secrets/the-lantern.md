@@ -223,3 +223,12 @@ Japanese included. It reads a short inscription easily. Forty journal volumes wo
 take weeks of castings, and the archive is inside. The words come as meaning, not
 sound: Aurel does not learn how the script is pronounced except where the meaning
 is a name ("Veymaar" comes to him as a name, close to the valley's own).
+
+## Night of 10 UW: the ring comes home (fixed)
+
+PA brings the Ring of Pharos by Gate into the solar: the ring is inside the warding stones
+from this moment. The base drops from alert to **dormant**: Gutters ticks only every other
+week (next tick 21 UW, not 14); the dusk pulse eases. On Aurel's finger (blood, unsworn): a
+faint warmth, like a hand held near a stove; nothing opens. Mira, asleep, wakes and sees
+every thread thicken (tells Aurel in the morning). No dusk flicker from the Knight tomorrow
+is any less: the draw is the same, the reserve is just not bleeding.

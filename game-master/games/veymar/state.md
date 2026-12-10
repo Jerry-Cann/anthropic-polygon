@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** night of the 10th of Upper Wind Month, 0 CE. Deep winter.
-- **Where:** Veyrin Hall, Mira's old room (east end)
+- **When:** 11th day of Upper Wind Month, 0 CE; early morning. Deep winter.
+- **Where:** Veyrin Hall, Lady Ottilie's sitting room
 - **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 2 / 3 (Lower Fold: Hanna and the fever; Lower Fold 9 UW: Hollin, supplies, the key).
 
@@ -11,19 +11,18 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-Night of 10 UW, about the second hour after midnight. Rooms swapped today: Mira sleeps in
-Aurel's chamber; Aurel sleeps in Mira's old room (east end, the window Dorota showed Luca)
-with the Death Knight standing in it. A knock at that door: Yuri Alpha. The Commissioner
-has come quietly by Gate and waits in the solar.
+11 UW, early morning, Ottilie's sitting room: Aurel has brought her the Crown's sealed
+graves promise and the Company's effects (Havel Novák's carved lamp, a horn comb, a
+scorched lamp banner). Plan: a requiem mass for the Company on the oath day (16 UW), the
+effects given out then. At breakfast Mira said the threads all thickened in the night.
 
-Today (10 UW): Lucan came to the kitchen as Luca (two cheeses); Aurel met him: Luca's tells
-(five silver a stone for three-silver fleece; refused a paid errand to E-Rantel; the Six's
-two-finger sign; pilgrim's knowledge of the Holy City). Dorota afterwards: Luca asks often
-after Mira, was shown her window in autumn, asked if she "still" climbs to the Lamp at
-night, offered a southern sleep-herb "for the young lord's grief". Dorota told: ask before
-using any herb; act as before; report anything odd. She thinks he may be a man of the Six
-come for the faithful, and is torn. Aurel told Mira all of it plainly; she agreed to swap.
-One action left this week.
+Night of 10 UW: the Commissioner came by Gate. Ring returned (on Aurel's hand). Art. 8: the
+Crown accedes as Witness. Teacher to visit after his report. The three at Upper Fold to be
+left watched, not taken; the priest not to denounce yet: Aurel told him oath 16 UW and
+Matthias denounces 17 UW regardless; Nazarick's answer comes with Hollin ~12 UW. PA attends
+the oath invisibly; wants to watch the Lamp rites too. Hollin taken for a day from Lower
+Fold (back ~12 UW, unharmed) with a dozen healing potions (debt 1 Treasury). Mira is "under
+His Majesty's protection, most discreetly". One action left this week.
 
 ## Character
 
@@ -53,11 +52,11 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **Treasury:** 2 (strongbox ~160 gold on 8 UW after the first-stone purse; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
 - **Influence:** 4 (with mortals)
-- **Regard:** 3 (with the Crown)
+- **Regard:** 4 (with the Crown; +1 night of 10 UW, the Commissioner delighted by your letter)
 - **Standing:** 4
 - **Populace:** 6 (about 1,640 living; one point ≈ 150 people; the charter's 1,100 ≈ 3)
 - **Favours:** none
-- **Debts:** none beyond ordinary accounts
+- **Debts:** **the Crown: 1 Treasury** for a dozen healing potions (Nazarick stores, plain flasks, coming with Hollin ~12 UW), due at the first review (30 LW).
 - **Upkeep:** Greyseam winter wage ~7 gold a month (reviewed at Midsummer); the Lower Fold widows' relief (Hall grain and wood), now formal, run by Lady Ottilie. Saxl's gold a week (via Wendel) comes in.
 
 ## Assets and people
@@ -74,7 +73,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Ties
 
-- **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). **Staying on the 21st;** runs the widows' relief herself (8 UW). Conditions agreed: masses for Corvin and Ludo; chapel open; Mira lent to no one. Working peace with Hollin (lessons with someone present, door open). Still wants the Crown's promise for the churchyard.
+- **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). **Staying on the 21st;** runs the widows' relief herself (8 UW). Conditions agreed: masses for Corvin and Ludo; chapel open; Mira lent to no one. Working peace with Hollin (lessons with someone present, door open). The Crown's graves promise now in hand (sealed), not yet shown her.
 - **[Mira](world/mira-veyrin.md):** knows everything. Confined to the Hall, spur included, until Lucan is dealt with; would know his disguise on sight. Drew the threshold (world/the-lantern.md). Cold to Hollin.
 - **[Father Matthias](world/father-matthias.md):** silent on Lucan until the oath, **17 UW at the latest**, sooner if Lucan stirs or the ring comes (then oath, acclamation and denunciation the same day; he'd gladly do it the 16th or earlier). Condition: the three not handed to the lich or undead. You owe him the offer letter (you now hold it, sealed).
 - **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner. Nursing at Lower Fold (holding the fever, not beating it). Gave you the key to his box; you took the offer letter 9 UW (his cipher-looking "Herbarium" and Mira's drawings left in it). Warns: Lucan will come himself; Dorota is pliable.
@@ -88,7 +87,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Acclamation (need 3 of 4):** Jarek (Greyseam) **for** · Hanna (Lower Fold) **for** · Ondrej Matl (Lampfoot) leans for with Matthias at the stone · Radek Sova (Upper Fold) against or absent (Lucan's host).
 - **Promises to Hanna (8 UW):** a seat on your council while she is headwoman; spring ploughing by the undead only where and when she says, never near houses with children, seen safe first; widows' relief formal; Hollin's fever recipe in writing (given).
 - **Letter to the Commissioner (4 UW, by Death Knight, at the palace since 5 UW):** names Lucan, Pavo, Sten at Radek's and the triggers; discloses Hollin, turned; Mira's Talent; asks the three be dealt with quietly *after* denunciation; asks for the ring as the Lantern's key. No answer yet.
-- **To ask the Commissioner:** Ottilie's graves promise.
+- **The graves promise (10 UW night):** sealed instrument from the Commissioner: the consecrated dead of the domain's churchyards will never be raised, disturbed or put to labour. (Katze's dead not covered.) He'd say it in person, publicly, another day.
 - **To Ottilie (8 UW):** masses for Corvin and Ludo; chapel and the priest's office untouched (a successor priest takes the house if Matthias goes); Mira lent to no one. She runs the relief through the harvest.
 - **Told Brandt** the Greyseam delay (5 UW) was "extra documents for the Crown" (not true).
 
@@ -98,7 +97,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **The departure:** **21 UW**, to the Kettle Tarn. Committed now include Lower Fold widows' households (carts loaded); about 300 in all. Without Lucan there is no Stair.
 - **Matthias's silence:** to the oath; 17 UW at the latest.
 - **Ostrel's next report: 14 UW.** Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
-- **The Lamp:** thinning; cupola glimmered at dusk 7 UW. Ring, blood and oath open the gate (your reading of Mira's three notes).
+- **The Lamp:** the ring is home (10 UW night); Mira saw every thread thicken. The relief: only one who wears the ring, carries the blood and has sworn the oath shall pass.
 - **Lower Fold fever [1/6]:** two dead, none since 7 UW; two new cases (Kral house). Hollin holds it; Matthias's Cure Disease works ~3 in 5, twice a day. Potions (~100 gold a dozen, pre-war) or a Crown healer would end it. A Tarn camp would be worse.
 
 ## Open threads

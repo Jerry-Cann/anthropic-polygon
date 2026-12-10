@@ -137,3 +137,25 @@ reports on the boy). Refused: Art. VIII edits; writs from PA; building the hall.
 - **Company effects:** Havel's carved lamp, a comb, the scorched lamp banner.
 - Note (8 UW): Ottilie now stays and has conditions; Mira "lent to no one" — PA's wish
   to see the Talent will meet that.
+
+## Night of 10 UW, as played (fixed answers)
+
+- **Oath on 16 UW; Matthias denounces 17 UW whatever happens:** PA reports it. Nazarick's
+  answer, fixed now (Demiurge adapts), delivered with Hollin ~12 UW: the denunciation may
+  stand; the Crown will not take the three inside the stones; if they run, they run into
+  the Crown's hands beyond them (Narberal at the Stair or the pass). Hollin's channel letters
+  go south before the 17th. Demiurge is content: a flushed agent carries what he is fed.
+- **Potions for Lower Fold:** PA offers a dozen lesser healing potions from Nazarick's
+  stores, in plain flasks, delivered with Hollin ~12 UW, "on the domain's account": a
+  **Debt to the Crown of 1 Treasury, due at the first review**. Or as a Crown healer's
+  visit (fear event unless framed). He does not give them free (Ainz sells potions).
+- **Mira:** moved by Aurel's fear for her, he tells him she has been "under His Majesty's
+  protection, most discreetly, since the night I read your letter" (the shadow demon; he
+  does not say what). He will not say more.
+- **Graves (given 10 UW night):** a sealed instrument under the Commissioner's seal: "The
+  consecrated dead of the Chartered Domain of Veymar, lying in its churchyards and burial
+  grounds, shall not be raised, disturbed or put to labour by the Crown or its servants,
+  for the term of the charter and after." Katze's dead are not covered (not buried here).
+  Satisfies Ottilie's condition. Not the Exodus lever by itself: that needs the Commissioner
+  **in person, publicly** (he offers it for another day, visibly). Read from the pulpit by
+  Matthias it calms the "tithe of bodies" rumour (blocks that fear event's +1 this turn).

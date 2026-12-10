@@ -92,3 +92,11 @@ through to the harvest. Her conditions, stated at table: masses said for Corvin 
 Ludo; the chapel kept open and the priest's office untouched; Mira never lent to
 the Crown or its creatures for their magic. Feelings toward Aurel +2 → +3 (steadier,
 warmer). She will tell Matthias herself that she is staying.
+
+## 11 UW morning: the graves promise
+
+Aurel brought the Crown's sealed promise and the Company's effects. She read it twice and
+saw "lying in its churchyards" (Katze not covered); she already believed that. Wept, once,
+briefly. Her condition of 3 UW is met. She will take it to Matthias herself today and ask
+him to read it at the next mass. Agrees: a requiem mass for the Company on the oath day
+(16 UW), the effects given then (Havel's lamp to Lída Novák). Feelings +3.
