@@ -15,7 +15,7 @@ where it differs, is in `secrets/`.
 - [Tobiah Renn](world/tobiah-renn.md): steward. Loyal; won you two concessions at the sealing.
 - Kuba: Tobiah's boy, a Hall runner.
 - Wendel Pruss: Hall under-clerk, 26; the house's clerk at the census. Confessed 5 UW to selling census figures to Saxl.
-- Gerold Saxl: a notary (E-Rantel?), Wendel's paymaster; wants census figures. Never met.
+- Gerold Saxl: a notary (E-Rantel?), Wendel's paymaster; wants census figures. Tried 12 UW to withdraw your house's deposit at the Hall of Seals on a forged authority (on the record). Never met.
 - Konrad Weil: bailiff at Harrowgate (the Count's toll); one of his men held Wendel's dice debt.
 - Dorota: the Hall cook.
 - The Death Knight: the Crown's, assigned to you; obeys only you. Carried your letter to E-Rantel 4–5 UW; cleared Greyseam's north drift 6–7 UW.
@@ -27,7 +27,7 @@ where it differs, is in `secrets/`.
 - [Ondrej Matl](world/lampfoot.md): reeve of Lampfoot (a headman). Cautious; leans the way the chapel leans.
 - [Radek Sova](world/upper-fold.md): headman of Upper Fold. Devout; means to go; Lucan's host.
 - [Luca the wool factor](world/luca-wool-factor.md): really Lucan Ardel, Holy See agent, at Radek's in Upper Fold with two squires (Pavo, Sten). Means to take Mira. Does not know you know.
-- [Assessor Ostrel](world/ostrel.md): Elder Lich of the Chancellery, Resident Assessor. Lives at the Hall; reports every 7th day (next 14 UW). Explained its forms 4 UW.
+- [Assessor Ostrel](world/ostrel.md): Elder Lich of the Chancellery, Resident Assessor. Lives at the Hall; reports every 7th day (next 21 UW). 14 UW report: no absences flagged; one concealment at Upper Fold; the Völkchenheim petition registered.
 - [Pandora's Actor](world/pandoras-actor.md): Royal Commissioner for Veymar; egg-faced, theatrical, a level of power you can't measure. Sealed your charter generously; holds your father's ring in trust.
 - Yuri Alpha: the Commissioner's aide, a maid in armoured gauntlets and spectacles. Kind to Mira.
 - [Albedo](world/albedo.md): Prime Minister of the Sorcerous Kingdom. Unknown; her office will read every report.
@@ -37,7 +37,7 @@ where it differs, is in `secrets/`.
 - [Countess Clara Corelyn](world/clara-corelyn.md): new head of the river county downstream. Buys through agents; never met.
 - [Countess Liane Wagner](world/liane-wagner.md): new head of the grain county south-east of E-Rantel. Never met.
 - [Baroness Florine Gagnier](world/florine-gagnier.md): new head of the eastern frontier barony. Never met.
-- [Count Ottokar Völkchenheim](world/count-volkchenheim.md): neighbour astride the Gorge Road, holds Harrowgate toll. Old enemy of your house.
+- [Count Ottokar Völkchenheim](world/count-volkchenheim.md): neighbour astride the Gorge Road, holds Harrowgate toll. Old enemy of your house. Filed a petition concerning Veymar 12 UW (for the first review).
 - [Adelheid Völkchenheim](world/adelheid-volkchenheim.md): the Count's daughter. Met at two Lampfoot fairs; polite.
 
 ## Factions

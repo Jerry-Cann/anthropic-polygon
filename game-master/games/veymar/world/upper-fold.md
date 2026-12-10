@@ -19,3 +19,7 @@
   it in your grandfather's day. People died on it.
 - Bertil Kass, an old shepherd here, says his great-great-grandmother was a Veyrin.
   Nobody takes it seriously.
+- **13 UW:** the census reached Upper Fold. Ostrel found one family hidden in a byre loft
+  (the Hrdlička widow and her sons). Luca and his drovers written in as foreign residents.
+  Talk coming down to the Hall gate: Upper Fold goes on the 21st "priest or no priest", and
+  "the wool factor knows the road".

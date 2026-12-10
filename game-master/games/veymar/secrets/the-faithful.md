@@ -72,3 +72,24 @@ The Six's faithful in Veymar bury whole, facing the Witness Pass, so the dead
 plague dead and the damned. A Warden ordering the dead burned would read as
 desecration and as an admission that the undead crown takes bodies: a fear
 event (Exodus +1) and Matthias would oppose it from the pulpit.
+
+## Week 2 world turn, 14 UW (#23 DISASTER)
+
+Roll: Sway 4, DC 15, disadvantage (Matthias privately wavering and not preaching the
+21st; only "Luca" working Upper Fold). Then the fixed moves: Hanna stays −1 (no new
+deaths; fever cured 12 UW); Ottilie stays −2 (Hall bloc stays); census at Upper Fold
++1 (fear event; nothing offset it; the graves promise is not read until 17 UW).
+Arithmetic: 3 − 1 − 1 − 2 + 1 = 0. **Ruled 2**, by the blocs: none of those rollbacks
+reaches the Upper Fold herders (moved only by the priest changing course in public or
+proof the crossing is death), and the census fear lands on them.
+- **Upper Fold:** ~200 committed (was ~150; the census and the concealments hardened
+  the rest). They "will not wait": priest or no priest they go on the 21st, and they
+  now look to Radek and to "Luca, who knows the road". This is the split (the
+  disaster's second cost): the 16 UW "wait at home" will barely touch them.
+- **Lower Fold:** after Hanna at the well and the cure, the widows unloaded their
+  carts (13 UW). ~15 still mean to go (two Kral cousins' households, mostly).
+- **Lampfoot chapel families:** Ottilie staying and the oath news: most now "wait for
+  spring"; ~15 committed, plus the four advance households (17) at the Tarn.
+- **Hall household:** stays with Ottilie. Dorota undecided (fond of Luca, frightened
+  by the window).
+Total ~230–250. Smithy handcarts left unclaimed. Upper Fold sold more ewes.

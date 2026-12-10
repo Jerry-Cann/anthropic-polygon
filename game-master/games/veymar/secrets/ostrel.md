@@ -126,3 +126,27 @@ raised against the Warden and he cannot answer it).
   **Art. IV.2 (Order)** as "a disturbance requiring the Crown's forces": a mark
   against the first review.
 - Does not detect poison or disguise; acts on what it sees.
+
+## 14 UW report (fixed; to the Chancellery, copy to the Commissioner)
+
+Tells the Warden its contents the same evening, in order, as on 7 UW.
+- **Census:** Lampfoot and Lower Fold complete; Greyseam complete 11–12 UW (Tavi not
+  found, #30); Upper Fold in progress (complete 15 UW). Two deaths at Lower Fold, lung-fever,
+  entered. Upper Fold so far: Radek Sova's household holds three **foreign residents**
+  ("Luca", wool factor, Lowmere, Re-Estize; Pavo and Sten, drovers). **One household
+  concealed** (on the tithe roll, not presented; found in a byre loft: the Hrdlička widow and
+  her sons), recorded "concealment". Two more to be found on 15 UW (21 UW report).
+- **Absences:** none flagged. Lampfoot's four households (17) recorded present at the
+  Kettle Tarn shielings, relocation registered 9 UW, reason verbatim.
+- **Accounts:** Crown supply, twelve lesser healing potions to Lower Fold, 1 Treasury on
+  the domain's account, due at the first review. Fever "closed".
+- **Mana schedule:** own casting 88%, unchanged. Skeleton Workers' dusk stall shortened
+  from 3–6 minutes to 1–2 from 11 UW; "variation, cause unclassified". No luminous events.
+- **Forwarded to it, recorded:** from the Hall of Seals, an irregularity of 12 UW: a
+  withdrawal of the House Veyrin deposit presented by notary Gerold Saxl under an
+  authority "purporting to be of House Veyrin", seal not on the register; deposit already
+  withdrawn 3 UW by the Commissioner; attempt recorded. From the Chancellery's
+  acknowledgment: one petition concerning the domain, filed 12 UW on behalf of the
+  County of Völkchenheim, registered for the first review. Its text is not in Ostrel's
+  file; the Warden may apply to the Chancellery for a copy (by form; ~10 days).
+- It does not report the 16 UW gathering, the oath or rumours: no form.

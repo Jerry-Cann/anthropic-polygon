@@ -4,146 +4,131 @@ GM only. The player has agreed not to open anything under `secrets/`.
 
 Hot file, ≤150 lines; truths in `secrets/<name>.md`. Calendar: 12 × 30 days from
 Upper Wind (deep winter); Water spring, Fire summer, Earth autumn. UW/MW/LW, UWa/MWa.
+Last world turn: 14 UW (week 2), rolls #23–#30. Next: 21 UW.
 
 ## Hidden clocks
 
-**The Exodus [3/8]** — a measure, not a trigger. Driver: Father Matthias, backed
-by Lady Ottilie and the Theocracy's promise (Lucan). Reason: the faithful think
-the undead crown takes souls (Katze's 70,000 harvested souls make this no mere
-superstition) and that compact Articles 4–5 promise free passage and sanctuary.
-Each segment ≈ 100 people committed. On the named day, **21 UW**, everyone
-committed walks to the Kettle Tarn shielings (inside the warding stones) to wait
-for the crossing. The Faithful roll each world turn (Sway 4); +1 extra on any
-fear event (undead harming or handling folk, a body taken, the "lich's book"
-reaching a fold, a Völkchenheim rumour landing). What rolls it back:
-`the-faithful.md`. Steps and signs:
-- 1–2 (done): sermons; the day named. Handcarts at the Lampfoot smithy; Upper
-  Fold herders selling ewes.
-- 3 (done 7 UW, #14): Lower Fold widows' households commit (fever; "this realm
-  spent our men for a paper"). Handcarts loaded. Hanna now pledged to Aurel.
-- 4: Lampfoot chapel families. Bell rung at dusk for "the travellers' vigil".
-  Ottilie stays (8 UW); neither she nor Mira counts.
-- 5: Hall servants, outlying farms. Two Hall maids give notice; linen missing.
-- 6–8: panic tier, reachable only through fear events. Greyseam wavers.
-After departure: camp attrition 1d6 deaths/week (`--hidden`); some return if given
-a reason. Crossing 11 MW by the Stair only if Lucan still guides (Matthias now
-won't follow him); else they wait for the pass (~5 UWa). Default: Narberal burns
-any crossing party. Populace −1 per ~150 gone. Matthias's oath deal: −1 on oath day.
+**The Exodus [2/8]** — a measure, not a trigger. Driver: Father Matthias (privately
+wavering), and now "Luca" among Upper Fold. Reason: the faithful think the undead
+crown takes souls (Katze's 70,000 harvested souls make this no mere superstition)
+and that compact Articles 4–5 promise free passage and sanctuary. Each segment ≈ 100
+committed. On **21 UW** the committed walk to the Kettle Tarn shielings (inside the
+stones). Faithful roll each world turn (Sway 4); +1 on any fear event (undead
+harming or handling folk, a body taken, the "lich's book" reaching a fold, a
+Völkchenheim rumour landing). Rollbacks and blocs: `the-faithful.md`.
+- **14 UW turn (#23 DISASTER):** 3 → 2 (arithmetic 0, floored at the Upper Fold core;
+  reasoning in `the-faithful.md`). Lower Fold widows unloaded their carts; Lampfoot
+  chapel families mostly "wait for spring"; **the movement has split**: ~200 Upper Fold
+  "will not wait", looking to Radek and "Luca", not the priest. ~230 committed in all.
+- 3 (undone): Lower Fold households. 4: Lampfoot chapel families; bell for "the
+  travellers' vigil". 5: Hall servants, outlying farms. 6–8: panic tier, fear events only.
+- Oath day 16 UW: Matthias tells the flock to wait at home: −1, but it lands on
+  Lampfoot and the Lower Fold remnant, hardly on Upper Fold (the split).
+After departure: camp attrition 1d6 deaths/week (`--hidden`). Crossing ~10–11 MW by
+the Stair with "Luca" guiding (Upper Fold now follows him; Matthias won't); else they
+wait for the pass (~5 UWa). Default: Narberal burns any crossing party. Populace −1
+per ~150 gone.
 
-**The Lamp Gutters [3/8]** — impersonal; the Lantern's reserve, burning three
-times faster since its guild ring entered Nazarick's Treasury (~15 Lower Earth,
-last year). +1 every world turn, except: a week with a full vigil by the
-*sworn* Warden (costs him an action, leaves Mana-spent) → no tick; the Lamp Night
-vigil of 1 UWa → −1; old (YGGDRASIL) gold in the bowl → −1 per 1,000 coins; the
-ring brought back inside the warding stones → base returns to dormant, ticks
-only every other week. Signs: 3 cupola glimmers at dusk, seen valley-wide;
-4 one day a week spells bloom or slip at random, leased skeletons freeze at dusk;
-5 Greyseam seams go cloudy; 6 threshold stone warm, relief faintly lit, animals
-shun the spur; 7 a hum at night, Ostrel's spells misfire, folk dream of a lamp.
-Fill: Emergency (`the-lantern.md`): three days of intruder protocol, Nazarick
-arrives within the hour, base then goes dark and is broken open. Article VI
-failed, Regard −3, the confluence gone for good. Untouched, fills ~14 MW.
+**The Lamp Gutters [3/8]** — impersonal; the Lantern's reserve (`the-lantern.md`).
+**Dormant since the ring came home (night 10 UW): ticks only every other week; next
+tick 21 UW.** Otherwise +1 every turn, except: a week with a full vigil by the
+*sworn* Warden → no tick; Lamp Night of 1 UWa → −1; old (YGGDRASIL) gold in the bowl →
+−1 per 1,000 coins. Dusk pulse eased since 11 UW (skeleton stall now ~1–2 min; cupola
+glimmer fainter). Signs: 4 spells bloom/slip one day a week, leased skeletons freeze at
+dusk; 5 Greyseam seams cloudy; 6 threshold warm, animals shun the spur; 7 a hum,
+Ostrel misfires, dreams of a lamp. Fill: Emergency (`the-lantern.md`): Article VI
+failed, Regard −3, the confluence gone. Dormant, it fills far beyond MW.
 
-**Völkchenheim's Petition [2/6]** — Count Ottokar via notary Gerold Saxl.
-Reason: debt, ambition, fear of exposure (`house-volkchenheim.md`).
-- 1 (done): Saxl drafting a Petition of Attachment in E-Rantel (Grant of Arenhof).
-- 2 (done 7 UW, #15): buyers run out of Lower Fold 5 UW (Ottilie, Hanna); now at
-  Upper Fold, tithe rumour spreading there. Count knows the Veyrins know his men.
-- 3: Petition filed; Saxl's forged withdrawal of the "Veyrin deposit" fails (PA
-  withdrew it 3 UW). The clerk notes the irregularity on a Crown form and copies
-  it to Ostrel, who mentions it to Aurel (an opening against Saxl).
+**Völkchenheim's Petition [3/6]** — Count Ottokar via notary Gerold Saxl
+(`house-volkchenheim.md`).
+- 3 (done 12 UW, #24): Petition of Attachment filed at the Chancellery with Wendel's
+  (Tobiah's false) figures as evidence of concealment and disorder; Saxl's forged
+  withdrawal of the "Veyrin deposit" at the Hall of Seals failed (PA withdrew it 3
+  UW); Clerk Hesper recorded it and copied it to Ostrel (told to Aurel 14 UW).
+- **~18 UW, false feed collapses (#11):** Albedo's clerks set Saxl's figures beside
+  Ostrel's 14 UW census: clock −1 (→2), step 6 weakened, Saxl discredited at the
+  Chancellery. Saxl then knows his source was fed: **Wendel at risk** (Weil's men) ~20 UW+.
 - 4: Harrowgate toll doubled; lampstone carts held "for inspection". Income stops.
-- 5: Saxl orders Wendel to steal the Letter of Recognition (Wendel, turned, will
-  tell Aurel).
-- 6 fill: at the first review (30 LW) the Count presents the petition, evidence
-  of disorder and an offer to administer Veymar and guard the Lantern. Albedo
-  recommends termination and attachment if Retention or Order has failed.
-**False feed (#11 SUCCESS):** Saxl swallows Tobiah's fake figures; at filing (step 3)
-they collapse against Ostrel's forms: clock −1, step 6 weakened, Saxl discredited.
+- 5: Saxl orders Wendel to steal the Letter of Recognition (Wendel tells Aurel).
+- 6 fill: at the first review (30 LW) the Count presents the petition, evidence of
+  disorder and an offer to administer Veymar and guard the Lantern. Albedo recommends
+  termination and attachment if Retention or Order has failed.
 Weak points: Schwarzbruch slaves, unmanned western watch, Adelheid, Saxl's
 self-interest, Ludmila's canon investigation (due Lower Water).
 
-**Severance [1/6]** — Windflower via Lucan Ardel (`luca-wool-factor.md`). Hollin
-is turned (4 UW) and withholds the offer (Hollin holds the letter), so steps 2–3
-stall. Lucan has no means to see the invisible. Step 4: Lucan plans to take Mira across ~10
-MW (sign: drovers buy rope and crampons at the smithy). **Trigger, any time:**
-Aurel sworn AND the Commissioner at the threshold with him, or Lucan learns the
-ring is with Nazarick → Lucan tries to kill Aurel within a week (poison via
-Dorota now blocked 10 UW: she asks first; so a fall on the spur steps at night).
-Hollin would warn plainly now. 6 fill: Mira over the Stair to the Holy City.
+**Severance [1/6]** — Windflower via Lucan Ardel (`luca-wool-factor.md`). Lucan does
+**not** know the ring is back (checked 14 UW: Dorota never saw it; Hollin's letter is
+silent on it; nobody told him). Step 4: take Mira on the 21st into the Tarn camp, over
+the Stair ~10 MW. **Trigger, any time:** Aurel sworn AND the Commissioner at the
+threshold with him, or Lucan learns the ring was with Nazarick → he tries to kill Aurel
+within a week (Dorota route blocked; a fall on the spur steps at night). **Oath-day
+risk:** Corvin always wore the ring and no body came home; folk know it. If the ring is
+seen on Aurel's hand at the stone, talk runs "the Crown gave back the old lord's ring"
+and Lucan hears it the same day: trigger. Hollin would warn plainly. 6: Mira to the Holy City.
+Lucan's alarm: one sign (14 UW, Matthias read as turned). One more → he moves sooner
+(the shadow demon takes him alive if he goes for Mira).
 
 **Faction agendas:** Crown Lantern Survey [2/6]; Southern League [0/6] (own files).
 
-**Crown enforcement** (procedure and what changes it: `the-crown.md`). Default:
-absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11 MW.
+**Crown enforcement** (`the-crown.md`). Default: absences flagged in the 28 UW report,
+Narberal on the ridges 3–5 MW, strike 11 MW. Lampfoot's 17 at the Tarn are registered
+(no flag); the reason given is a latent false statement (`ostrel.md`).
 
 ## What is really going on (detail in the named secrets files)
 
-1. **The Warden's Ring is the Lantern's guild ring, held by PA** (`the-lantern.md`).
-   Aurel knows PA has it and now that it is the key (ring, blood, oath).
+1. **The Warden's Ring is the Lantern's guild ring**, back with Aurel since the night of
+   10 UW (`the-lantern.md`). Aurel knows it is the key (ring, blood, oath).
 2. **The field is the Lantern's own, failing; fed by the sworn Warden's vigils and
-   old gold.** Clues given: Art. 7, Chronicle, Mira's Talent, Hollin, glimmers,
-   skeletons stalling. Bowl and old coin: the Chronicle's "chime" entry (read 3 UW); not yet linked by Aurel.
-3. **Hollin is turned; Lucan means to take Mira.** Still hidden: Dorota as Lucan's
-   tool; the poison.
+   old gold.** Bowl and old coin: the Chronicle's "chime" entry (read 3 UW); not yet linked.
+3. **Hollin is turned and Nazarick's channel; Lucan means to take Mira.** Still hidden
+   from Aurel: the poison; Lucan's reconnaissance plan for the 16th.
 4. **House Veyrin descends from a Player; Magocrat is the Warden's path**
    (`house-veyrin.md`). Bertil Kass of Upper Fold is the cadet line (unknown to all).
 5. **Völkchenheim pushed Corvin to Katze, hides slaves and an embezzled watch**
-   (`house-volkchenheim.md`). Tavi, a Schwarzbruch runaway, hidden by Jarek.
+   (`house-volkchenheim.md`). Tavi, a Schwarzbruch runaway, hidden by Jarek (not
+   found by the Greyseam census, #30).
 
-## Coming up (previous: fixed at wrap, session 3; still in force unless below says otherwise)
+## Coming up (fixed at the 14 UW world turn; earlier lists retired)
 
-- **Fever, Lower Fold [1/6]:** cured ~12 UW by PA's dozen potions (with Hollin). Lung-fever. +1/week untreated (+2 if crowded, e.g. a
-  Tarn camp); each tick ~3 deaths among the weak. Hollin nursing in person: −1/week
-  while he stays (net 0 now). Matthias's prayers ease, don't cure. Potions (~1
-  Treasury/dozen, E-Rantel) or a Crown healer cure outright (Crown healer = fear
-  event unless framed). Ema (#17) recovers within days.
-- **8 UW:** PA reads Aurel's letter (`pandoras-actor.md`, "The letter of 4 UW"). A
-  shadow demon guards Mira unseen from that night. Census at Lower Fold 8–10 (Ostrel
-  counts the sick-houses from the lane if the Warden asks; otherwise it goes in).
-- **~9 UW:** Lucan's herder brings cheese and a note for Hollin to the Hall; Hollin
-  is at Lower Fold. Dorota says so.
-- **~10 UW:** Lucan at the kitchen door. Dorota tells him: the tower flare, the
-  Warden took the Magister to the priest, the Death Knight went off one night and
-  came back, the Magister is nursing at Lower Fold. No offer reached the Lady by
-  the 8th. He suspects Hollin; decides to take Mira in the confusion of the 21st.
-  If alarmed into moving sooner, the shadow demon stops him and he is taken alive.
-- **Night of ~10 UW: PA comes quietly by Gate** (Yuri with him) with the ring, Art. 8
-  (yes, Crown as Witness), Demiurge's line (leave the three watched; Matthias not to
-  denounce yet), the graves promise if asked, Hollin taken a day, the Company's effects.
-  Full detail: `pandoras-actor.md` ("The letter of 4 UW") and the session 3 wrap.
-- **Ring inside the stones** (from ~10 UW): Lamp Gutters returns to dormant, ticks
-  only every other week (next tick 21 UW, not 14). Mira sees the threads thicken.
-- **~11 UW:** Wendel's first false drop at the bridge-tower. Census Greyseam 11–12
-  (Tavi hidden at the shielings; not counted). Bohdan's caravan rumour ~12 UW ("the
-  Baroness killed the priest").
-- **13–15 UW:** census at Upper Fold: three hidden households ("concealment");
-  "Luca", Pavo, Sten recorded as foreign residents, wool factor. Buyers lodging
-  near Radek's.
-- **14 UW world turn:** Ostrel's report flags Lampfoot absences still away over 3
-  days (unless the Tarn is registered as a domicile), Lower Fold deaths, the
-  concealments. Count: Petition step 3 (filing) attempted. Exodus: **Hanna spoke
-  9 UW** (−1 if no new deaths; Lower Fold capped); **Ottilie stays** (−2, Hall bloc stays).
-- **17 UW:** Matthias's outer day for the oath; he names Lucan then regardless.
-- 21 UW departure → 28 UW flags → Narberal 3–5 MW → strike 11 MW. 9 LW Ludmila to
-  Shalltear; 30 LW review; 1 UWa Lamp Night; ~15 MWa Bohdan's caravan burned.
-
-## Coming up (fixed at wrap, session 4)
-
-- **Night 8 UW:** the shadow demon takes up its guard; Mira does not see it.
-- **9 UW mid-morning:** Kuba, Aldo and Vit bring the north drift kilo. Mira sees
-  its core lit and its edges dark (`lampstone.md`). Jarek sends word: the crew
-  thanks you for the purse.
-- **DK test:** Knight at Greyseam at dusk → east thread flickers (`the-lantern.md`).
-- Then as above: ~9 UW Lucan's herder; ~10 UW Lucan at the kitchen door; night
-  ~10 UW PA by Gate with the ring.
+- **15 UW:** Ostrel finishes Upper Fold: the other two concealed households found
+  (into the 21 UW report). Census complete. Ludmila reaches E-Rantel and meets Momon
+  and Yuri (Southern League → 1).
+- **~16 UW:** Pavo (or Lucan) with cheese for Dorota (`minor.md`: her Presence check).
+- **16 UW, oath day:** Lucan, Pavo and Sten come down with Upper Fold. Lucan has
+  **declined the chapel loft**; they lodge with the herders in the tithe barn. He
+  watches the stone at noon for the Commissioner and for the ring. **Night of 16:** he
+  reconnoitres the Hall (Mira's old window, the side stair) from the dark; not yet a
+  move on her. Mira, the Knight and the vigil on the spur are in his reach of sight
+  (Stealth: he goes unseen unless the shadow demon or the watcher choose otherwise).
+  PA watches the oath invisibly and appraises the threshold (Lantern Survey step 3
+  if he does). Ottilie looks in on Mira ~midnight (`lady-ottilie.md`).
+- **17 UW:** requiem (graves promise read; Havel's lamp to Lída Novák), then
+  Matthias names Lucan, Aldrova letter in hand. Crown takes none of the three inside
+  the stones; if they run, Narberal beyond.
+- **~17 UW:** Albedo's office reads the 14 UW report: foreign residents (known, left
+  alone by Ainz's order), one concealment at Upper Fold → a Chancellery query ~19 UW:
+  the Warden-Administrator to account for concealed households by the 28 UW report.
+- **~18 UW:** Saxl's figures collapse (Petition −1). **Adelheid's unsigned note**
+  (Petition reached 3) via her nurse to Lower Fold ~18 UW: "The deposit at the Hall of
+  Seals is wanted. Answer their letter." Hanna's boy brings it up.
+- **Wendel:** next drop ~18 UW; after the collapse Saxl stops paying and Weil's man
+  calls in the old debt (~20–22 UW).
+- **Lower Fold talk:** the Kral grandmother's "lady in a dark dress" and nobody up the
+  gorge: "the Crown's people fetched the Magister and the cure." Not a fear event (the
+  children lived). Hanna will ask Aurel straight at the next meeting.
+- 21 UW departure (Upper Fold mostly) → 28 UW flags (if any cross the stones) →
+  Narberal 3–5 MW → strike ~11 MW. 9 LW Ludmila to Shalltear; 30 LW review; 1 UWa
+  Lamp Night; ~15 MWa Bohdan's caravan burned.
 
 ## Clues handed out
 
-- T1 ring with PA: shown outright 3 UW. Not yet known as the Lantern's key.
-- T2 failing field: Art. 7 (3 UW); Mira's Talent (3 UW); Chronicle (3 UW); Mira on the 7 UW pulse + lampstone lit (8 UW);
-  Hollin on the vigil (4 UW).
-- T3 Hollin/Lucan: fully revealed 4 UW. Dorota clues: 1 Hollin 9 UW; 2 Dorota's sleep-herb, 10 UW.
+- T1 ring with PA: shown outright 3 UW; returned 10 UW.
+- T2 failing field: Art. 7 (3 UW); Mira's Talent (3 UW); Chronicle (3 UW); Mira on the
+  7 UW pulse + lampstone lit (8 UW); Hollin on the vigil (4 UW); Ostrel's 14 UW mana
+  schedule (stall shortened from the 11th: the ring's return eased the field).
+- T3 Hollin/Lucan: fully revealed 4 UW. Dorota clues: 1 Hollin 9 UW; 2 Dorota's
+  sleep-herb, 10 UW.
 - T4 Player descent: Chronicle "Lamp's lessons" (3 UW); Hollin's god-kin (4 UW).
 - Gate credential: Mira's three notes (5 UW); Aurel deduced ring, blood, oath. Correct.
-- T5 Völkchenheim: Ottilie 5 UW (Count pushed Company in council); PA's hint.
+- T5 Völkchenheim: Ottilie 5 UW (Count pushed Company in council); PA's hint; Hall of
+  Seals irregularity naming Saxl and a forged house authority (Ostrel, 14 UW).

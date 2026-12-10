@@ -18,3 +18,7 @@ Your neighbour, 56.
   volunteered it to buy the Letter of Recognition and to take that argument away
   from the Count. Ottilie's guess about the cattle buyers: nothing comes up the
   gorge road unseen by the Count's toll at Harrowgate.
+- **14 UW (Ostrel):** a petition concerning your domain was filed for the County on 12 UW
+  and registered for the first review. The same day Gerold Saxl, the notary (Wendel's
+  paymaster) tried to withdraw your house's deposit at the Hall of Seals under a forged
+  house authority; it failed (the Commissioner had it out on 3 UW) and is on the record.

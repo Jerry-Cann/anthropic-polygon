@@ -106,3 +106,16 @@ and watch. He is a poor liar: steady enough for one night if he keeps to his pra
 notes aloud the spur steps begin behind his chapel. He will send the sexton's boy to the Hall
 if they leave the loft at night (he sleeps lightly). Against Lucan's stealth he would see
 nothing if Lucan chose to go unseen.
+
+## 14 UW: "Luca" at the chapel (fixed, #27)
+
+Luca came mid-afternoon, alone, all courtesy: why does the priest witness for the lich's
+vassal; will the Commissioner be at the stone; is it true the Warden took his sister up
+the spur at night with the black knight. Matthias answered with true things (Art. 4
+sworn aloud; the folds stay free; writs sought; he does not know who else comes) and
+offered the loft for the 16th. Luca thanked him and said he would sleep with his herders
+in the tithe barn. "He looked at me a long while. I am a worse liar than I hoped."
+Matthias sends the sexton's boy to the Hall with this that evening. He now fears Luca may
+not stay for the 17th, and would bring the denunciation forward to the 16th at the stone
+if Aurel asks (he will not do it unasked: the Warden asked for the 17th).
+Upper Fold's split grieves him: he will still say "wait at home" on the 16th.

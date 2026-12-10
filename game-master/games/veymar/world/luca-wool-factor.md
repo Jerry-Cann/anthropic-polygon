@@ -28,3 +28,10 @@ What Upper Fold gossip says, as it reached the Hall.
   him Mira's window; after the Requiem he asked if Mira "still" went up to the Lamp at
   night; he offered a southern sleeping herb "for the young lord's grief". He'll go up to
   the Tarn with the faithful on the 21st "to help with the carts".
+- **14 UW (Matthias, by the sexton's boy that evening):** Luca called at the chapel alone:
+  why does the priest witness for the lich's vassal; will the Commissioner be at the stone;
+  is it true you took your sister up the spur at night with the black knight. Matthias gave
+  true answers and offered the loft for the 16th; Luca thanked him and said he'd sleep with
+  his herders in the tithe barn. Matthias: "He looked at me a long while. I am a worse liar
+  than I hoped."
+- **13 UW:** written into Ostrel's census at Radek's as a foreign resident, wool factor.

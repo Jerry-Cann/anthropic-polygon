@@ -150,3 +150,15 @@ ordinary he sounded. Demiurge: round spectacles, a silver tail, eyes he hardly o
 knew things Hollin had not yet said. Breakfast: served by a maid with a doll's face; white
 bread, butter, honey, fresh peaches in deep winter, a black bitter drink; "the best meal
 of my life, and I could not taste it".
+
+## 13 UW: the first channel letter (fixed)
+
+Morning of 13 UW he found a draft on his table in the Lower Fold sick-house, in no hand he
+knew, and copied it in his own: the fever; the Warden sent for him on the 11th; he holds the
+Aldrova offer still, no moment to give it; the Lady stays the winter; the heir swears on
+the 16th and means to keep the Lamp Night. Nothing of the ring. Sent up by a Lower Fold boy
+to Radek's. He tells Aurel all of it at the first chance (unasked: he no longer hides
+anything) and that the words were "given". Lucan believed it (#26).
+Lower Fold talk he hears: the Kral grandmother's "lady in a dark dress" who called him out,
+and nobody came up the gorge with the potions: "the Crown's people fetched the Magister
+and the cure". Grateful more than afraid. His cover is thin there now.

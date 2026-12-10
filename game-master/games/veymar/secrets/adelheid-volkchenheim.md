@@ -30,3 +30,8 @@ the Western Watch stipend accounts, since the night she found the slave pens.
 - **Reach:** writes through her old nurse, who visits a sister in Lower Fold.
   First contact: if the Petition clock reaches 3, she sends Aurel an unsigned
   note: "The deposit at the Hall of Seals is wanted. Answer their letter."
+
+**14 UW (fixed):** she hears at the Burg that Saxl has filed (Petition at 3). Sends the
+unsigned note by her nurse (to the sister in Lower Fold) ~16 UW; Hanna's boy brings it to
+the Hall ~18 UW: "The deposit at the Hall of Seals is wanted. Answer their letter." She
+does not know the deposit was already withdrawn.

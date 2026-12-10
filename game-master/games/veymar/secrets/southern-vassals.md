@@ -75,3 +75,6 @@ whether Ludmila lost one brother or two; say "her brothers".
   peoples outside the crown's law. She would argue its standing in E-Rantel if
   she had a copy, and could mediate with the Faithful.
 - **Price:** a copy of the compact; hospitality; a favour later.
+
+**14 UW turn:** Ludmila reaches E-Rantel ~15 UW and meets Momon (PA) and Yuri: League → 1
+then. Not visible in Veymar.

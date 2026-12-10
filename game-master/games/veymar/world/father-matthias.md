@@ -21,3 +21,8 @@ power: healing, cures for fever and poison.
   the lich or the undead. Without a guide he doubts the Stair and a winter camp.
   The 21st stands for now because his people want to be gone "before they're
   written in its book": the census is the fear.
+- **14 UW evening (by the sexton's boy):** Luca came asking about the oath, the
+  Commissioner and the spur; declined the loft for the barn; Matthias fears he read him.
+  If you ask, he would rather name Luca at the stone on the 16th than risk him gone by the
+  17th; he will not change it unasked. Grieved that Upper Fold now says it goes "priest or
+  no priest".

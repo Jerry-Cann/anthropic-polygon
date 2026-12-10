@@ -177,3 +177,23 @@ frightened of him now (suspicion up; with other signs, alarm). Feelings toward A
 Havel Novák, of Lampfoot, carpenter's son, Company of the Lamp; widow Lída, two boys (9, 6).
 Lída is of the chapel families, committed to the Exodus with her sister. The carved lamp
 was his; he whittled them for the boys. The comb and banner are unclaimed.
+
+## Week 2 world turn, 14 UW (fixed)
+
+- **Hanna:** saw her widows unload their carts 13 UW. Heard the Kral grandmother's tale
+  (a lady in a dark dress; no one up the gorge). Will ask Aurel straight where the cure
+  came from; a true answer she can live with ("the Crown sold it to us, on the house's
+  account") keeps her +2; a lie she catches costs −1.
+- **Wendel:** drop made ~11 UW (Tobiah's Lower Fold totals, two invented Lampfoot
+  concealments); collected Saxl's gold. After ~18 UW collapse Saxl stops paying; Weil's
+  man calls in the old debt ~20–22 UW. Wendel will run to Aurel.
+- **Ondrej Matl:** the oath at the stone with the priest as Witness and Ottilie staying:
+  now **for** at the acclamation if Matthias stands there. Lampfoot talk of the spur walk
+  (8 UW night) runs both ways: old folk say "the Warden goes up to keep the Lamp", the
+  devout say "he took the child to the stone with the lich-knight".
+- **Radek Sova:** with Upper Fold now set on the 21st and looking to Luca: will come down
+  for the requiem (his fold's dead), not to acclaim. Absent at the stone, or against.
+- **Bohdan rumour (reached Lampfoot 12 UW by a pedlar off the Marches path):** "the
+  Baroness of Warden's Vale killed the priest who led her serfs out". Wrong: Ludmila rode
+  after the caravan and turned a few back; Bohdan is alive. Matthias heard it; it frightens
+  him for himself, not his flock.

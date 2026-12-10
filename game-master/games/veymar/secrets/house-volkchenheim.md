@@ -77,3 +77,21 @@ Völkchenheim's Petition [1/6] (`fronts.md`).
 Ludmila's investigation of the county is due around Lower Water Month, after her
 oath to Shalltear (9 LW). Evidence brought to her earlier, or to the Chancellery
 through her, brings it forward; she is precise and will act.
+
+## Week 2 world turn, 14 UW: Petition step 3 (#24 SUCCESS) → [3/6]
+
+Saxl filed the Petition of Attachment at the Chancellery in E-Rantel on 12 UW,
+registered for the first review (30 LW). Evidence: the census figures and
+"concealments" Wendel left at the drop (Tobiah's false feed), and the Upper Fold
+buyers' tithe talk as "disorder". Same day he presented at the Hall of Seals a forged
+authority of House Veyrin to withdraw the Warden's original; Clerk Hesper found the
+deposit withdrawn by the Commissioner on 3 UW and the seal matching nothing on the
+register; recorded the attempt as an irregularity and copied it to Ostrel (arrived 14
+UW). Saxl does not yet know his figures are false. He wrote the Count on 12 UW that it
+was filed; the letter reaches the Burg ~14 UW (Adelheid hears of it there).
+**Fixed:** ~18 UW Albedo's clerks set the petition's figures beside Ostrel's 14 UW
+census; they do not match in any fold, and the concealments it names do not exist.
+Petition −1, Saxl discredited at the Chancellery (Albedo does not forgive being given
+careless papers). Saxl then knows his source was poisoned and blames Wendel; he stops
+paying and lets Weil's man call in the debt. The Count, furious, turns to step 4
+(Harrowgate) sooner, or to the marriage fallback if Saxl is finished.

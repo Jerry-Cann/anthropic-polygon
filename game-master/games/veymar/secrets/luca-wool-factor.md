@@ -89,3 +89,30 @@ within the quarter hour without her full account (tower flare, the Knight's nigh
 He takes away: Hollin busy with fever (plausible), Mira "a cold", a Crown lich in the
 Hall, the gate now asks Upper Fold folk their business. Still suspects Hollin's silence;
 not alarmed; plans hold for the 21st. He may send Pavo to Dorota later for the rest.
+
+## Week 2 world turn, 11–14 UW (fixed; rolls #25–#27)
+
+- **13 UW, census:** Ostrel at Radek's first (the headman's house). Recorded "Luca, wool
+  factor, of Lowmere, Re-Estize; Pavo and Sten, drovers": foreign residents. He gave the
+  cover easily; being written in the lich's book unsettles him, but it was expected.
+- **13 UW, Hollin's letter** (drafted by Demiurge, in Hollin's hand, by a Lower Fold boy):
+  the fever kept him day and night; the Warden sent for him on the 11th; he could not put
+  the Aldrova offer to the Lady and holds it still; she has turned to the house and stays
+  the winter; the heir swears at the stone on the 16th "and says he will keep the Lamp
+  Night as the compact asks". Nothing of the ring. **#26 FAILURE: Lucan believes it,
+  relieved about Hollin** (his silence explained). Mira's consent route is dead to him.
+- **Spur gossip (#25: reached him):** "the Warden took the girl up the spur at night with
+  the black knight" (8 UW). He reads it as Nazarick's creature and the blood at the stone a
+  week before the oath. Not a trigger; it makes him watch the oath closely.
+- **14 UW, the chapel (#27 SUCCESS):** came down to ask Matthias why he stands Witness for
+  the undead king's vassal, whether the Commissioner will be at the stone, and about the
+  spur. Matthias kept to true things (Art. 4 aloud, the folds free, writs sought) and
+  offered the loft for the 16th. Lucan read him: cooled, careful, hiding something. **Marks
+  the priest as lost to him. One alarm sign.** Declined the loft: he, Pavo and Sten will
+  lodge with the Upper Fold herders in the tithe barn on the 16th. Did not show it.
+- **Now intends:** the 21st stands, and he means to lead Upper Fold himself (they look to
+  him since the split, `the-faithful.md`); Mira taken into the Tarn camp that day, over the
+  Stair ~10 MW. On the 16th: at the stone at noon, watching for the Commissioner and the
+  ring; **that night he reconnoitres the Hall** (old window, side stair, the Knight's habits)
+  from the dark. Pavo to Dorota ~16 UW stands. One more alarm sign → he moves sooner.
+- **Does not know:** that the ring is back; the denunciation; the shadow demon; the vigil.

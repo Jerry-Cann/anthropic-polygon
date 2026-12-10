@@ -42,3 +42,19 @@ weekly" (Charter Art. VII). Arrives with the Commissioner today.
   the steps on 7 UW): "spell efficiency 88 per cent; environmental interference";
   Lampfoot's unexplained absences "to be reviewed against domicile" in the 14 UW
   report.
+- **14 UW report (its own summary to you, that evening):** Lampfoot, Lower Fold and
+  Greyseam counted; Upper Fold under way (done 15 UW). Two Lower Fold deaths of fever
+  entered; the fever "closed". The Crown's twelve potions entered on the domain's account,
+  1 Treasury, due at the first review. No absences flagged: the four Lampfoot households
+  recorded present at the Kettle Tarn, your stated reason verbatim. At Upper Fold, three
+  foreign residents at Radek Sova's ("Luca", wool factor of Lowmere; Pavo and Sten,
+  drovers), and **one household concealed** (the Hrdlička widow and her sons, found in a
+  byre loft), recorded as a concealment. Mana schedule: its own casting 88%; the
+  skeletons' dusk stall down from 3–6 minutes to 1–2 **since the 11th**, "cause
+  unclassified". Forwarded to it and recorded: from the Hall of Seals, an attempted
+  withdrawal of your house's deposit on 12 UW by **notary Gerold Saxl**, under an
+  authority "purporting to be of House Veyrin" whose seal is on no register; the deposit
+  had gone to the Commissioner on 3 UW; attempt recorded. And from the Chancellery: **a
+  petition concerning the domain, filed 12 UW for the County of Völkchenheim**, registered
+  for the first review. Text not in its file; you may apply for a copy by form (~10 days).
+  Next report 21 UW.

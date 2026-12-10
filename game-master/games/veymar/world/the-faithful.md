@@ -24,3 +24,9 @@ The congregation of the Six in Veymar, preparing to leave.
 - **Burial:** the faithful bury their dead whole, facing the Witness Pass, so they
   "rise whole" and a priest may raise them if the Gods allow. Burning is for plague
   dead and the damned.
+- **13–14 UW (Hollin, Tobiah, Matthias, the gate):** at Lower Fold the widows unloaded
+  their handcarts after Hanna spoke at the well and the fever broke. In Lampfoot the chapel
+  families talk of "waiting for spring"; carts stand unclaimed at the smithy. Upper Fold
+  goes the other way: the census reached it on the 13th, a hiding family was found in a
+  byre, and the talk coming down is that Upper Fold goes on the 21st "priest or no priest",
+  and that "the wool factor knows the road".

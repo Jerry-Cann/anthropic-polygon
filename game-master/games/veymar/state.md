@@ -1,9 +1,9 @@
 # State: The Hold of Veymar
 
-- **When:** 12th day of Upper Wind Month, 0 CE; evening. Deep winter.
-- **Where:** Lampfoot chapel, the vestry
+- **When:** 15th day of Upper Wind Month, 0 CE; morning. Deep winter.
+- **Where:** Veyrin Hall, the solar
 - **Session:** 4
-- **Week:** 2 (UW 8–14). Actions used: 3 / 3 (Lower Fold 8 UW; Lower Fold 9 UW; Lower Fold 12 UW: Hollin's return and the cure).
+- **Week:** 3 (UW 15–21). Actions used: 0 / 3.
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,19 +11,15 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-12 UW, evening, the vestry of Lampfoot chapel: Aurel and Father Matthias. Agreed: oath and
-acclamation at the threshold stone, noon 16 UW (Matthias tells the flock that whoever can
-wait for spring should wait at home); Aurel's vigil that night; requiem for the Company the
-morning of 17 UW, then Matthias names Lucan, Aldrova letter in hand. The house hosts ~250
-from the far folds the night of the 16th (tithe barn, chapel, Hall hall), Tobiah and Ottilie
-to arrange (~30–40 gold). The three lodge at the chapel, under Matthias's eye.
-
-Earlier 12 UW (action 3): Hollin back at Lower Fold before dawn with 12 healing potions;
-the fever cured; Hollin's account of Nazarick (Ainz courteous, ordinary-sounding; Demiurge;
-memories read); he is now a channel writing south what Nazarick gives him. Nazarick's note:
-the priest may speak on the 17th; the Crown will not take the three inside the stones;
-"should they run, they run toward us". Hollin warned: don't speak of Ainz as Surshana in
-public. Week 2 actions all spent; 13 UW free; 14 UW Ostrel's report and the world turn.
+15 UW, morning, the solar: the week-3 brief (world turn of 14 UW delivered). Aurel has
+Ostrel's report summary, Matthias's note (Luca came to the chapel 14 UW asking whether the
+Commissioner will be at the stone, why the priest witnesses for the lich's vassal, and about
+the spur walk; declined the loft, will sleep with the herders in the tithe barn on the 16th;
+"I am a worse liar than I hoped"), Hollin's note (Nazarick-drafted letter copied and sent to
+Radek's 13 UW: fever kept him, the Warden sent for him on the 11th, still holds the offer,
+the Lady stays, the heir swears on the 16th and keeps the Lamp Night; nothing of the ring;
+Lower Fold says "the Crown's people fetched the Magister and the cure", grateful), departure
+talk, Lampfoot gossip. Week 3 begins: 0 / 3 actions used. Oath tomorrow at noon.
 
 ## Character
 
@@ -51,7 +47,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 2 (strongbox ~140 gold on 12 UW; hosting the far folds 16 UW will cost ~30–40; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
+- **Treasury:** 1 (strongbox ~125 gold on 15 UW; hosting the far folds 16 UW will cost ~40; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
 - **Influence:** 4 (with mortals)
 - **Regard:** 4 (with the Crown; +1 night of 10 UW, the Commissioner delighted by your letter)
 - **Standing:** 4
@@ -85,7 +81,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 ## Plans and promises
 
 - **Oath:** with **Matthias as Witness**, Art. 4 sworn aloud, the acclamation; wearing the ring if the Commissioner returns it in time; if he insists on attending, ask him to watch invisibly (Mira would see him). Words (Ilsabet's): "I keep the Lamp. I keep the Stones. I keep the Folds free. The valley is in my blood and my blood is the valley's." Every recorded oath was sworn wearing the ring. Writs for those who must go to be announced at the ceremony.
-- **Acclamation (need 3 of 4):** Jarek (Greyseam) **for** · Hanna (Lower Fold) **for** · Ondrej Matl (Lampfoot) leans for with Matthias at the stone · Radek Sova (Upper Fold) against or absent (Lucan's host).
+- **Acclamation (need 3 of 4):** Jarek (Greyseam) **for** · Hanna (Lower Fold) **for** · Ondrej Matl (Lampfoot) **for** with Matthias at the stone (heard content, 14 UW) · Radek Sova (Upper Fold) against or absent (Lucan's host).
 - **Promises to Hanna (8 UW):** a seat on your council while she is headwoman; spring ploughing by the undead only where and when she says, never near houses with children, seen safe first; widows' relief formal; Hollin's fever recipe in writing (given).
 - **Letter to the Commissioner (4 UW, by Death Knight, at the palace since 5 UW):** names Lucan, Pavo, Sten at Radek's and the triggers; discloses Hollin, turned; Mira's Talent; asks the three be dealt with quietly *after* denunciation; asks for the ring as the Lantern's key. No answer yet.
 - **The graves promise (10 UW night):** sealed instrument from the Commissioner: the consecrated dead of the domain's churchyards will never be raised, disturbed or put to labour. (Katze's dead not covered.) He'd say it in person, publicly, another day.
@@ -95,9 +91,9 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 ## Clocks the character knows about
 
 - **First charter review:** 30 Lower Wind. Show 1,100 living, order, 200 gold, the innovation report.
-- **The departure:** **21 UW**, to the Kettle Tarn. Committed now include Lower Fold widows' households (carts loaded); about 300 in all. Without Lucan there is no Stair.
+- **The departure:** **21 UW**, to the Kettle Tarn. About 230–250 committed, mostly Upper Fold ("priest or no priest"; "the wool factor knows the road"). Lower Fold's widows unloaded their carts; Lampfoot talks of waiting for spring.
 - **The oath: noon 16 UW** at the stone; vigil that night; **17 UW** requiem, then Matthias denounces Lucan. Host ~250 the night of the 16th (Tobiah: 40 gold). **Vigil plan:** Mira comes, by the side stair without telling Ottilie; the Knight follows her. Brigida's diaries (via Mira): dusk to dawn, ring on, bare right palm on the stone, no fire, no casting that day, eat at noon, give slowly; stopping early wastes it; never come down alone.
-- **Ostrel's next report: 14 UW.** Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
+- **Ostrel's next report: 21 UW.** (14 UW report: no absences flagged; Upper Fold census found one concealed household, the Hrdlička widow and sons; "Luca", Pavo, Sten recorded as foreign residents; skeleton dusk stall shortened to 1–2 min since the 11th.) Previously: Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
 - **The Lamp:** the ring is home (10 UW night); Mira saw every thread thicken. The relief: only one who wears the ring, carries the blood and has sworn the oath shall pass.
 - **Lower Fold fever:** cured 12 UW by the Commissioner's potions (two dead in all).
 
@@ -107,7 +103,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Selling stone:** shelved until there is more. Tobiah: haulage is not the problem, a seller is; the Knight obeys only you.
 
 - **The three at Radek's:** Lucan Ardel ("Luca", Platinum) with Pavo and Sten. Will act if the Commissioner stands at the threshold with a sworn Warden, or at once if they learn the ring is with the Crown. A herder brings Hollin's letters; Lucan expects word of the offer.
-- **Völkchenheim:** buyers run out of Lower Fold (5 UW), now at Upper Fold telling the tithe story. Saxl (a notary, likely the Count's) is being fed false figures. Ottilie: the Count asked the King's council for Veymar's sons.
+- **Völkchenheim:** a **petition concerning the domain filed 12 UW for the County**, registered for the first review (text: apply by form, ~10 days). Saxl tried 12 UW to withdraw the house's deposit at the Hall of Seals under a forged house authority; refused, on the Crown's record (via Ostrel). Saxl still fed false figures by Wendel. Buyers at Upper Fold with the tithe story.
 - **Ostrel's 7 UW report** carried the tower flare (unclassified), your skeleton delegation, its threshold survey ("88 per cent; environmental interference").
 - **Art. 8 accession and a teacher:** with the King. The Company's effects: promised at the Commissioner's next visit.
 - **Census:** Lower Fold now, Greyseam ~11–12, Upper Fold 13–15 (it will record the wool factor).

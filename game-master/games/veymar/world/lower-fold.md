@@ -19,3 +19,8 @@ Harrowgate.
 - **7 UW, fever:** lung-fever in the fold. Old Matej Brož and the Hlavač baby dead;
   Hanna's youngest, Ema (5), sick. Several widows' households have loaded handcarts
   for the Tarn ("no fever up there"; "this realm spent our men for a paper").
+- **12–13 UW:** the fever broken by twelve potions; no new deaths. After Hanna's word at
+  the well the widows unloaded their carts. Talk in the fold (via Hollin): old Widow Kral
+  saw "a lady in a dark dress" call the Magister out on the 11th, and nobody came up the
+  gorge with the cure, so "the Crown's people fetched him and the cure". More grateful
+  than frightened. Hanna has noticed.
