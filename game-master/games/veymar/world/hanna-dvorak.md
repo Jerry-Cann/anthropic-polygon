@@ -20,3 +20,5 @@ and did not come back. Three children.
   the undead only where and when she says, never near a house with children, and
   she sees it safe first. The widows' relief made formal, which she insists is owed,
   not traded. Hollin's fever recipe in writing.
+- **9 UW:** you asked her to tell the fold the Tarn camp would breed fever. She agreed, no
+  price ("it's true, you don't buy true"), and said at the well that evening that she stays.

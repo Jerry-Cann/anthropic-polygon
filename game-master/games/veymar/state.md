@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 9th day of Upper Wind Month, 0 CE; mid-morning. Deep winter.
-- **Where:** Veyrin Hall, the storeroom
+- **When:** 9th day of Upper Wind Month, 0 CE; after dusk. Deep winter.
+- **Where:** Veyrin Hall, Mira's window
 - **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 2 / 3 (Lower Fold: Hanna and the fever; Lower Fold 9 UW: Hollin, supplies, the key).
 
@@ -11,17 +11,16 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-9 UW, mid-morning, the Hall storeroom: Aurel, Mira, Tobiah; Kuba, Aldo and Vit just in
-from Greyseam with the north drift's first kilo (Jarek's thanks for the purse). The
-Death Knight's order changed: it stands in Aurel's chamber, next to Mira's, ready to aid her.
-Brandt watches the gate: anyone from Upper Fold stopped, asked their business, reported. Ottilie went to the chapel at first light to tell
-Matthias she stays. Lampfoot is talking: the Warden took the girl up the spur last
-night with the black knight.
+9 UW, after dusk, Mira's window at the Hall: Aurel and Mira, just after the Death Knight
+test. Result: east thread flickered long again with the Knight at Greyseam and Aurel at
+home; the spur thread steady. The flicker follows the Knight. Brandt escorted it (#20,
+steady) and is bringing it back. Earlier today: Lower Fold (action 2): supplies, Hollin's
+key, Hollin's warnings (Lucan will come himself to the kitchen door within a day or two;
+Dorota would do what she is told is for the children's good without asking). Hanna agreed
+to tell her fold the Tarn means fever, and that she stays; Hollin backs her.
 
-Last night (8 UW) at the threshold: Aurel read the relief by Comprehend Languages and
-heard the chime through the blood (world/the-lantern.md). Planned for dusk today: the
-Knight to Greyseam, Aurel at the Hall, Mira at her window (the guard order needs
-changing for it). Two actions left this week.
+Next: Lucan expected at the kitchen door ~10 UW; one action left this week; 14 UW
+Ostrel's report and world turn.
 
 ## Character
 
@@ -75,8 +74,8 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **[Lady Ottilie](world/lady-ottilie.md):** knows everything (Lucan, Hollin, the offer, your letter). **Staying on the 21st;** runs the widows' relief herself (8 UW). Conditions agreed: masses for Corvin and Ludo; chapel open; Mira lent to no one. Working peace with Hollin (lessons with someone present, door open). Still wants the Crown's promise for the churchyard.
 - **[Mira](world/mira-veyrin.md):** knows everything. Confined to the Hall, spur included, until Lucan is dealt with; would know his disguise on sight. Drew the threshold (world/the-lantern.md). Cold to Hollin.
 - **[Father Matthias](world/father-matthias.md):** silent on Lucan until the oath, **17 UW at the latest**, sooner if Lucan stirs or the ring comes (then oath, acclamation and denunciation the same day; he'd gladly do it the 16th or earlier). Condition: the three not handed to the lich or undead. You owe him the offer letter (Hollin has it).
-- **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner in your letter. Nursing at Lower Fold. Holds the offer letter.
-- **[Hanna Dvorak](world/hanna-dvorak.md):** took your apology; **pledged Lower Fold's voice** (terms under Plans).
+- **[Magister Hollin](world/edric-hollin.md):** turned and bound to service; disclosed to the Commissioner. Nursing at Lower Fold (holding the fever, not beating it). Gave you the key to his box (offer letter, in his tower room). Warns: Lucan will come himself; Dorota is pliable.
+- **[Hanna Dvorak](world/hanna-dvorak.md):** took your apology; **pledged Lower Fold's voice** (terms under Plans). 9 UW: telling her fold the Tarn means fever; says she stays.
 - **[Jarek Hruby](world/jarek-hruby.md):** took wages, not shares; **pledged Greyseam's voice**.
 - **[Pandora's Actor](world/pandoras-actor.md):** holds the ring "in trust"; carrying Art. 8 and the teacher request to the King; your letter awaits him.
 
@@ -97,7 +96,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Matthias's silence:** to the oath; 17 UW at the latest.
 - **Ostrel's next report: 14 UW.** Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
 - **The Lamp:** thinning; cupola glimmered at dusk 7 UW. Ring, blood and oath open the gate (your reading of Mira's three notes).
-- **Lower Fold fever [1/6]:** two dead; Hollin nursing, Matthias praying. Worse if the sick crowd into a camp.
+- **Lower Fold fever [1/6]:** two dead, none since 7 UW; two new cases (Kral house). Hollin holds it; Matthias's Cure Disease works ~3 in 5, twice a day. Potions (~100 gold a dozen, pre-war) or a Crown healer would end it. A Tarn camp would be worse.
 
 ## Open threads
 

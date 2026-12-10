@@ -122,9 +122,8 @@ absences flagged in the 28 UW report, Narberal on the ridges 3–5 MW, strike 11
   near Radek's.
 - **14 UW world turn:** Ostrel's report flags Lampfoot absences still away over 3
   days (unless the Tarn is registered as a domicile), Lower Fold deaths, the
-  concealments. Count: Petition step 3 (filing) attempted. Exodus roll: Hanna's
-  pledge and the fever easing can roll Lower Fold's widows back (−1 if Hanna speaks
-  and no new deaths).
+  concealments. Count: Petition step 3 (filing) attempted. Exodus: **Hanna spoke
+  9 UW** (−1 if no new deaths; Lower Fold capped); **Ottilie stays** (−2, Hall bloc stays).
 - **17 UW:** Matthias's outer day for the oath; he names Lucan then regardless.
 - 21 UW departure → 28 UW flags → Narberal 3–5 MW → strike 11 MW. 9 LW Ludmila to
   Shalltear; 30 LW review; 1 UWa Lamp Night; ~15 MWa Bohdan's caravan burned.

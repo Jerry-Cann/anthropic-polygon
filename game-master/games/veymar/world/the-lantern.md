@@ -47,3 +47,7 @@ The sealed tower on the spur above Lampfoot.
   shall pass here." / "Veymaar, keeper of the light, sealed this." The valley is named
   for him. Your hand on the stone: you hear the chime too, through the blood (one clear
   note, two gaps, a waiting). Mira: the pulse slower than before 5 UW.
+- **9 UW dusk, the test:** you at the Hall, the Death Knight at Greyseam with Brandt.
+  Mira at her window: the east thread flickered long again; the spur thread steady. So
+  the flicker follows the Knight, not you. Ostrel's schedule: the valley takes its cut of
+  every Crown spell and undead (88%; skeletons ~60%, stall at dusk).
