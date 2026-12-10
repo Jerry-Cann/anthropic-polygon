@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 8th day of Upper Wind Month, 0 CE; supper, after dusk. Deep winter.
-- **Where:** Veyrin Hall, the small hall at supper
+- **When:** 9th day of Upper Wind Month, 0 CE; mid-morning. Deep winter.
+- **Where:** Veyrin Hall, the storeroom
 - **Session:** 4
 - **Week:** 2 (UW 8–14). Actions used: 1 / 3 (Lower Fold: Hanna and the fever).
 
@@ -11,17 +11,18 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-8 UW, after supper in the small hall: Aurel, Lady Ottilie, Mira. **Ottilie stays on the
-21st** and runs the widows' relief in her own right, asked by Aurel as Warden. Her
-conditions, answered: masses for Corvin and Ludo (Aurel: of course); the chapel and the
-priest's office untouched by any king, but if Matthias goes a new priest takes his
-house; Mira "lent" to no one (Aurel: she was never anyone's to lend; she does as she
-pleases, he keeps her safe). Aurel's temper flared a touch: a hot smell, nothing lit;
-Mira saw it at his hands ("smoky, like after a spell, but you weren't doing one"), Ottilie smelled it ("Mind it"). Ottilie has gone up; she tells Matthias herself in the morning. Mira alone with Aurel, asking what her job is tomorrow, "properly".
+9 UW, mid-morning, the Hall storeroom: Aurel, Mira, Tobiah; Kuba, Aldo and Vit just in
+from Greyseam with the north drift's first kilo (Jarek's thanks for the purse). The
+Death Knight stands in the passage outside, under Aurel's standing order (guard Mira,
+let no one lay hands on her, stay near); it stood the night outside her door and the
+fire-maid Bětka would not pass it. Ottilie went to the chapel at first light to tell
+Matthias she stays. Lampfoot is talking: the Warden took the girl up the spur last
+night with the black knight.
 
-Next: night 8 UW; 9 UW mid-morning the north drift kilo arrives (Kuba, Aldo, Vit). Death
-Knight test possible at dusk 9 UW (Knight to Greyseam, ~15 min at its pace; Aurel at
-the Hall; Mira at her window). Two actions left this week.
+Last night (8 UW) at the threshold: Aurel read the relief by Comprehend Languages and
+heard the chime through the blood (world/the-lantern.md). Planned for dusk today: the
+Knight to Greyseam, Aurel at the Hall, Mira at her window (the guard order needs
+changing for it). Two actions left this week.
 
 ## Character
 
@@ -62,7 +63,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **Veyrin Hall and household:** about thirty, six men-at-arms under Brandt, the archive chest. [world](world/veyrin-hall.md)
 - **Greyseam:** north drift cleared 7 UW (stone good, "cloudy at the edges"); 40 skeletons on the pumps under Jarek's orders; they stall a few minutes at the dusk pulse. [world](world/greyseam.md)
-- **Death Knight:** the Crown's, obeys only you. Back at the Hall well.
+- **Death Knight:** the Crown's, obeys only you (cannot be put under anyone else). Standing order since 8 UW night: guard Mira, stay near.
 - **[Tobiah Renn](world/tobiah-renn.md), steward (reliable):** Stewardship 4. Drafts the false figures for Saxl.
 - **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** froze near the Death Knight 6 UW; you mean him to try again, with you, in daylight, with a task.
 - **Wendel Pruss (turned 5 UW):** census clerk beside Ostrel; carries Tobiah's false totals and invented "concealments" to Saxl's drop (loose stone, Lower Fold bridge-tower), weekly. Saxl's gold to the treasury.

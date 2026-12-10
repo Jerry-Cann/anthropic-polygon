@@ -194,3 +194,32 @@ and sit at the threshold. It will see anyone who approaches the stone.
   Death Knight at the Hall → the spur thread flickers (Mira would see it from her
   window). Not a Gutters tick by itself; heavy undead use in the valley is
   invisible wear, too small to move the clock week to week.
+
+## Night of 8 UW: Aurel and Mira at the threshold (fixed before he touched it)
+
+- Aurel, of the blood but unsworn and ringless, touching the threshold stone: the gate
+  tests him as it does Mira. He hears the chime through the blood (in the teeth and
+  hand more than the ear): first note clear, two gaps, a waiting, then again. Fainter
+  than Mira hears it; he has no Talent to see the threads. His hand on the relief's
+  palm: one long note, the stone warms (less than for her). Nothing opens; nothing
+  is recorded beyond what the watcher sees.
+- Mira tonight: the pulse slower and fainter than at her last climb (before 5 UW).
+  The Knight near the knot shows nothing out of the pulse; the draw shows only at dusk.
+- The watcher sees both of them and the Death Knight on the spur and reports to PA.
+- Walking through Lampfoot by night with the Knight behind them: a few shutters see
+  it; talk in Lampfoot tomorrow ("the Warden took the girl up the spur with the black
+  knight"). Not a fear event by itself. Matthias's lamp was lit; he saw them pass.
+
+## The relief's letters (fixed 8 UW night, before Aurel read them)
+
+Japanese, cut by Veymaar when he sealed the base. Three lines round the hand:
+1. 灯台 ― ギルド「ファロス」 : "The Lighthouse. Guild Pharos."
+2. 指輪を嵌め、血を継ぎ、誓いを立てし者のみ、此処を通るべし : "Only one who wears
+   the ring, carries the blood, and has sworn the oath shall pass here."
+3. 灯台守ヴェイマール、これを封ず : "Veymaar, keeper of the light, sealed this."
+**Ruling on Comprehend Languages (8 UW):** the Tier 1 spell gives the caster the
+meaning of words spoken or written for its duration (about ten minutes), any tongue,
+Japanese included. It reads a short inscription easily. Forty journal volumes would
+take weeks of castings, and the archive is inside. The words come as meaning, not
+sound: Aurel does not learn how the script is pronounced except where the meaning
+is a name ("Veymaar" comes to him as a name, close to the valley's own).

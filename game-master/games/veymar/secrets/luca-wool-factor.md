@@ -46,3 +46,12 @@ Hollin.
 −1 toward Aurel: a boy kneeling to a corpse, though he does not enjoy what his
 orders may require. Talks like a trader: cheerful, haggling, plenty of Re-Estize
 slang. Under pressure he goes quiet and very polite.
+
+## 9 UW, the herder (fixed before it happened)
+
+Radek's herder (Ivo, a boy of 15) brings a cheese and a sealed note for the Magister to
+the Hall kitchen about noon. Orders: the note into the Magister's own hand at the Hall,
+nowhere else. Dorota says the Magister is nursing at Lower Fold. Ivo leaves the cheese
+and takes the note back up. Brandt's gate man logs "a herder of Radek's, for the
+Magister". Aurel hears of it only if he asks at the gate or the kitchen, or Brandt
+reports at evening. Lucan, getting the note back, decides to come himself ~10 UW.

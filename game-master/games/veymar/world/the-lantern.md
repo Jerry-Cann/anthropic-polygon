@@ -42,3 +42,8 @@ The sealed tower on the spur above Lampfoot.
   proven: nobody living has opened the gate.
 - **7 UW dusk:** the cupola glimmered, seen valley-wide. Matthias at vespers: "the
   Lamp calls for its Warden".
+- **8 UW night, read by Comprehend Languages:** the relief says "The Lighthouse. Guild
+  Pharos." / "Only one who wears the ring, carries the blood, and has sworn the oath
+  shall pass here." / "Veymaar, keeper of the light, sealed this." The valley is named
+  for him. Your hand on the stone: you hear the chime too, through the blood (one clear
+  note, two gaps, a waiting). Mira: the pulse slower than before 5 UW.
