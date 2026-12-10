@@ -102,3 +102,7 @@ path than to seek a light beyond that promises everything for no struggle". Land
 Fold bloc: Go → Open** (Radek's grip shaken; the old ones moved by the lit door; the census
 fear and "the wool factor knows the road" still pull). Committed from Upper Fold will drop on
 the next Exodus roll unless a fear event lands; the 17 UW denunciation would break it further.
+**17 UW requiem:** graves promise read (the tithe-of-bodies rumour loses its teeth). Luca named
+and exposed, left with his men. Upper Fold: Open, leaning to wait; no guide for the Stair.
+Residual: "where has the Warden's ring been since autumn?" lingers with the devout (a fear
+seed: if it is answered badly or not at all, +1 at the next roll).

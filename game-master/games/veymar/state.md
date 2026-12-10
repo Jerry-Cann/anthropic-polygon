@@ -1,7 +1,7 @@
 # State: The Hold of Veymar
 
-- **When:** 17th day of Upper Wind Month, 0 CE; dawn. Deep winter.
-- **Where:** the threshold stone, the spur
+- **When:** 17th day of Upper Wind Month, 0 CE; late morning. Deep winter.
+- **Where:** Lampfoot chapel
 - **Session:** 4
 - **Week:** 3 (UW 15–21). Actions used: 2 / 3 (the oath; the vigil).
 
@@ -11,16 +11,14 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-17 UW, dawn, the threshold stone: the vigil done (#33 SUCCESS). The Lamp answered; the cupola
-lit all night, seen valley-wide; Aurel registered as steward. He is Mana-spent and Exhausted,
-barely able to stand. With him: Mira (paced him all night), the Death Knight, the Commissioner
-unseen. Three hundred icy steps down; Brigida: never come down alone. At the foot, Brandt's two
-men; at the chapel, Lady Ottilie (she found Mira gone at midnight and has waited with Matthias).
-Requiem this morning, then Matthias names Lucan. Luca was seen going round the back of the
-chapel toward the spur path yesterday afternoon; Brandt's men watched the foot of the steps.
-
-16 UW noon: sworn and acclaimed (Jarek, Hanna, Ondrej); the gate's seam lit; Matthias told the
-faithful to wait for spring; Aurel's speech landed (#32), Upper Fold wavering, Radek silent.
+17 UW, late morning, Lampfoot chapel, just after the requiem. Matthias named Luca as Lucan
+Ardel with the Aldrova letter; Lucan countered with the Warden's ring; Aurel had him asked to
+remove his own ring; Mira named it lit; he refused and walked out with Pavo and Sten. Aurel
+answered the ring question openly (returned with the Company's effects). Aurel **banished the
+three** under his justice as Crown magistrate: beyond the stones by sunset 18 UW (Ostrel will
+record it). Havel Novák's lamp given to his widow Lída; the graves promise read. Hanna tried
+Agata Hrdlička: she gives up the 21st but stays at Upper Fold, and wants the Warden himself to
+tell her no lad of hers will be taken by lot or levy. Aurel is Mana-spent and Exhausted.
 
 ## Character
 
@@ -104,7 +102,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **The field and the dead:** 7 UW the east thread flickered longest (Death Knight and you at Greyseam); 8 UW the spur thread stuttered by the courtyard (Death Knight at the Well). Test planned: you at the Hall, the Knight at Greyseam at dusk, Mira watching. The north drift kilo for Mira to look at, 9 UW.
 - **Selling stone:** shelved until there is more. Tobiah: haulage is not the problem, a seller is; the Knight obeys only you.
 
-- **The three at Radek's:** Lucan Ardel ("Luca", Platinum) with Pavo and Sten. Will act if the Commissioner stands at the threshold with a sworn Warden, or at once if they learn the ring is with the Crown. A herder brings Hollin's letters; Lucan expects word of the offer.
+- **The three (Lucan Ardel, Pavo, Sten):** named at the requiem 17 UW, exposed (refused to remove his disguise ring), **banished**: beyond the stones by sunset 18 UW. The Commissioner's note: "Should they run, they run toward us."
 - **Völkchenheim:** a **petition concerning the domain filed 12 UW for the County**, registered for the first review (copy applied for by form 15 UW; due ~25 UW). Saxl tried 12 UW to withdraw the house's deposit at the Hall of Seals under a forged house authority; refused, on the Crown's record (via Ostrel). Saxl still fed false figures by Wendel. Buyers at Upper Fold with the tithe story.
 - **Ostrel's 7 UW report** carried the tower flare (unclassified), your skeleton delegation, its threshold survey ("88 per cent; environmental interference").
 - **Art. 8 accession and a teacher:** with the King. The Company's effects: promised at the Commissioner's next visit.

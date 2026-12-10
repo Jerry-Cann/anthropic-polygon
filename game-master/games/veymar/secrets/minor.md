@@ -215,3 +215,7 @@ not move before the 17th; after the requiem (if the priest's news shakes Upper F
 Resolve then: Hanna's Presence 2 vs DC 14 before the denunciation, DC 10 after it.
 Ostrel's form for "account of concealment" needs only the reason and the Warden's disposition;
 relocation is not required.
+**17 UW, #34 PARTIAL:** Hanna found Agata Hrdlička after the requiem. Agata gives up the 21st
+(stays in the valley) but will not leave Upper Fold for a Lower Fold hearth: "my Vojtěch's
+roof". Her price: the Warden himself to come and tell her, to her face, that no lad of hers
+will be taken by lot or levy. Until he does, she keeps her boys in the byre at night.

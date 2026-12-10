@@ -107,3 +107,7 @@ guess the spur, and wait up in the chapel with Matthias (she will not climb the 
 night). At dawn: a quiet, hard reckoning. Feelings −1 (+3 → +2) unless Aurel told her first;
 she may also count it against her condition ("Mira not lent to them") if she learns the
 Commissioner watched.
+**Dawn 17 UW (as played):** found Mira gone at midnight; waited in the chapel with Matthias;
+watched the cupola burn all night (awe; she prayed). Meets them at the chapel step: relief
+first, then the reckoning. Feelings +3 → +2 (not told). She does not know the Commissioner
+watched; if she learns it, it counts against "Mira not lent to them" (−1 more, and a quarrel).

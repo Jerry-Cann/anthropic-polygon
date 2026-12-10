@@ -119,3 +119,6 @@ Matthias sends the sexton's boy to the Hall with this that evening. He now fears
 not stay for the 17th, and would bring the denunciation forward to the 16th at the stone
 if Aurel asks (he will not do it unasked: the Warden asked for the 17th).
 Upper Fold's split grieves him: he will still say "wait at home" on the 16th.
+**17 UW:** named Lucan at the requiem with the letter; Aurel answered the ring question and
+banished the three by his own justice. Matthias's condition kept (not handed to the Crown by
+the Warden). Content; feelings +2 → +3. Does not know what waits beyond the stones.

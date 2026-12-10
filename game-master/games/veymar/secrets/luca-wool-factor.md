@@ -139,3 +139,33 @@ attempt tonight or at dawn on the 17th.** Still means it within the week (by ~23
 the guard slackens or the Warden walks alone. Tonight he reconnoitres the Hall from the dark
 as planned, sees the side stair used at dusk (Mira out, the Knight after her) and Ottilie's
 lamp at midnight. Back in the tithe barn before dawn.
+
+## 17 UW requiem: named (fixed before narrated)
+
+Attends the requiem with Upper Fold (keeping cover; Pavo and Sten by the door). When Matthias
+names him with the Aldrova letter: goes quiet and very polite. Denies (a wool factor; never
+saw the letter; yes, a pilgrim once). Then counters, aimed at Upper Fold: who brought the
+priest that letter? The Warden, "who wears a ring that went to Katze on his father's hand and
+came back from the lich's ossuary". Will not harm the faithful; will not draw in the chapel.
+After the exchange, he leaves with Pavo and Sten (to the Stair route by night, or to fulfil
+Severance before he goes: he still means to kill Aurel within the week). How it lands with
+Upper Fold depends on what answers him (contest to be set at the table).
+**17 UW, exposed (ruled, no roll: Aurel's challenge used a real fact).** Aurel asked him to
+take off his own ring if he was only a wool buyer. He will not (removing it shows a younger,
+straight-nosed, dark-haired face the Folds have never seen). Mira stood and said she has seen
+it lit since the Requiem, his face "like a film of light". He refused with a smile ("I'll not
+strip for a lord who keeps a lich") and walked out with Pavo and Sten, past the Knight in the
+lane, unhurried. Upper Fold: Luca discredited; the Stair has no guide. His barb about the
+Warden's ring stands unanswered in the devout's minds unless Aurel answers it. Where he goes:
+the barn for their packs, then up the valley by the north side, toward the Stair, by night;
+Severance still stands (he means to strike at Aurel within the week if he can; now the
+watchers and the Knight make it harder; he may try once from the dark before he crosses).
+**17 UW, banished** by the Warden's high justice (as Crown magistrate): beyond the warding
+stones by sunset 18 UW. Ostrel: "authorized pending ruling". **Decided (fixed now):** Lucan
+weighs a strike at the Hall (the Knight beside the Warden at night, the lich preserving him,
+the house roused) and judges it hopeless this week; he obeys the banishment so the faithful
+remember him as wronged, and so he can report. Leaves before dawn 18 UW with Pavo and Sten by
+the north side toward the Stair saddle; beyond the stones by late morning. There Narberal
+takes all three alive (Crown business; Aurel hears through PA at his next visit). Severance
+ends with them. The Holy See learns of the exposure only through Hollin's (Nazarick-written)
+letters, unless something else escapes.
