@@ -82,3 +82,27 @@ Mira first.
 so Matthias set the **outer day: 17 UW** (he needs days after the oath to tell the
 flock to wait). Sooner if Lucan stirs or the ring comes. Aurel to bring him the
 offer letter (Hollin has it) as proof for the denunciation.
+
+## 12 UW: told the day (fixed before his reply)
+
+Aurel named 16 UW by message. Matthias's plan, as agreed 4–6 UW: requiem for the Company
+in the chapel in the morning; the oath at the threshold stone at noon with the acclamation;
+**then, at the stone, before the Folds, he names "Luca" as Lucan Ardel of the Holy See and
+the plan to take Mira**, with the Aldrova letter in his hand as proof (Aurel to bring it).
+The 17th was only his outer day; the denunciation goes **on the oath day**. He will move it
+to the 17th only if Aurel asks him in person with a reason he respects (e.g. Mira's safety
+or the Warden's strength after the vigil); a request carried by a boy he refuses. Ottilie's
+staying and the graves promise warm him: feelings +1 → +2.
+**12 UW evening, agreed in person:** oath and acclamation at the stone, noon 16 UW (he tells
+the flock that day that those who can wait for spring should wait at home: Exodus −1 on the
+day); the Warden's vigil that night; **requiem for the Company on the morning of 17 UW, and
+the denunciation after it**, letter in hand. Cost he raises: Upper Fold (2–3 hours' walk each
+way in snow) will not walk down twice; ~250 from the far folds need a roof and supper on the
+night of the 16th (tithe barn, chapel, Hall hall): ~30 gold in bread, pottage, ale and wood
+(Tobiah's figure if asked). Without it, most of Upper Fold walks home after the oath and
+hears the denunciation third-hand. Lucan and his lads would stay over too if lodging is given.
+**The three at the chapel (16 UW night):** Matthias agrees to lodge them in the chapel loft
+and watch. He is a poor liar: steady enough for one night if he keeps to his prayers. He
+notes aloud the spur steps begin behind his chapel. He will send the sexton's boy to the Hall
+if they leave the loft at night (he sleeps lightly). Against Lucan's stealth he would see
+nothing if Lucan chose to go unseen.

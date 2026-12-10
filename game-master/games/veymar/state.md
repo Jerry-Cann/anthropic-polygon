@@ -1,9 +1,9 @@
 # State: The Hold of Veymar
 
-- **When:** 11th day of Upper Wind Month, 0 CE; early morning. Deep winter.
-- **Where:** Veyrin Hall, Lady Ottilie's sitting room
+- **When:** 12th day of Upper Wind Month, 0 CE; evening. Deep winter.
+- **Where:** Lampfoot chapel, the vestry
 - **Session:** 4
-- **Week:** 2 (UW 8–14). Actions used: 2 / 3 (Lower Fold: Hanna and the fever; Lower Fold 9 UW: Hollin, supplies, the key).
+- **Week:** 2 (UW 8–14). Actions used: 3 / 3 (Lower Fold 8 UW; Lower Fold 9 UW; Lower Fold 12 UW: Hollin's return and the cure).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -11,18 +11,19 @@ detail about people and places goes to `world/`.
 
 ## Scene in progress
 
-11 UW, early morning, Ottilie's sitting room: Aurel has brought her the Crown's sealed
-graves promise and the Company's effects (Havel Novák's carved lamp, a horn comb, a
-scorched lamp banner). Plan: a requiem mass for the Company on the oath day (16 UW), the
-effects given out then. At breakfast Mira said the threads all thickened in the night.
+12 UW, evening, the vestry of Lampfoot chapel: Aurel and Father Matthias. Agreed: oath and
+acclamation at the threshold stone, noon 16 UW (Matthias tells the flock that whoever can
+wait for spring should wait at home); Aurel's vigil that night; requiem for the Company the
+morning of 17 UW, then Matthias names Lucan, Aldrova letter in hand. The house hosts ~250
+from the far folds the night of the 16th (tithe barn, chapel, Hall hall), Tobiah and Ottilie
+to arrange (~30–40 gold). The three lodge at the chapel, under Matthias's eye.
 
-Night of 10 UW: the Commissioner came by Gate. Ring returned (on Aurel's hand). Art. 8: the
-Crown accedes as Witness. Teacher to visit after his report. The three at Upper Fold to be
-left watched, not taken; the priest not to denounce yet: Aurel told him oath 16 UW and
-Matthias denounces 17 UW regardless; Nazarick's answer comes with Hollin ~12 UW. PA attends
-the oath invisibly; wants to watch the Lamp rites too. Hollin taken for a day from Lower
-Fold (back ~12 UW, unharmed) with a dozen healing potions (debt 1 Treasury). Mira is "under
-His Majesty's protection, most discreetly". One action left this week.
+Earlier 12 UW (action 3): Hollin back at Lower Fold before dawn with 12 healing potions;
+the fever cured; Hollin's account of Nazarick (Ainz courteous, ordinary-sounding; Demiurge;
+memories read); he is now a channel writing south what Nazarick gives him. Nazarick's note:
+the priest may speak on the 17th; the Crown will not take the three inside the stones;
+"should they run, they run toward us". Hollin warned: don't speak of Ainz as Surshana in
+public. Week 2 actions all spent; 13 UW free; 14 UW Ostrel's report and the world turn.
 
 ## Character
 
@@ -50,7 +51,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 ## Resources
 
-- **Treasury:** 2 (strongbox ~160 gold on 8 UW after the first-stone purse; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
+- **Treasury:** 2 (strongbox ~140 gold on 12 UW; hosting the far folds 16 UW will cost ~30–40; about five gold a day goes out). One unit ≈ 100 gold; 1 gold = 10 silver; a digger earns ~5 silver a month, a clerk 8. About 8 kg of lampstone unsold (no dealers before the thaw).
 - **Influence:** 4 (with mortals)
 - **Regard:** 4 (with the Crown; +1 night of 10 UW, the Commissioner delighted by your letter)
 - **Standing:** 4
@@ -95,10 +96,10 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 
 - **First charter review:** 30 Lower Wind. Show 1,100 living, order, 200 gold, the innovation report.
 - **The departure:** **21 UW**, to the Kettle Tarn. Committed now include Lower Fold widows' households (carts loaded); about 300 in all. Without Lucan there is no Stair.
-- **Matthias's silence:** to the oath; 17 UW at the latest.
+- **The oath: noon 16 UW** at the stone; vigil that night; **17 UW** requiem, then Matthias denounces Lucan. Host ~250 the night of the 16th.
 - **Ostrel's next report: 14 UW.** Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
 - **The Lamp:** the ring is home (10 UW night); Mira saw every thread thicken. The relief: only one who wears the ring, carries the blood and has sworn the oath shall pass.
-- **Lower Fold fever [1/6]:** two dead, none since 7 UW; two new cases (Kral house). Hollin holds it; Matthias's Cure Disease works ~3 in 5, twice a day. Potions (~100 gold a dozen, pre-war) or a Crown healer would end it. A Tarn camp would be worse.
+- **Lower Fold fever:** cured 12 UW by the Commissioner's potions (two dead in all).
 
 ## Open threads
 

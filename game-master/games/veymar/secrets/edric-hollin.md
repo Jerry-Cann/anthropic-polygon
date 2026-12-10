@@ -128,3 +128,25 @@ she was told was for their souls without asking what it was.
 **Ratings as agent (fixed 9 UW, before first delegated):** Charter and Lore 4, Sorcery 3,
 Insight 2, Oratory 1, Presence 1, others 0. At Lower Fold he is the man nursing their
 sick: on the fever his word carries (advantage). Elsewhere he is "the Hall's tutor".
+
+## 10–12 UW: taken to Nazarick (fixed before Aurel asked)
+
+Taken from the Lower Fold sick-house by Yuri at the second hour of 11 UW (the Kral
+grandmother saw "a lady in a dark dress" call him out; he said the Warden had sent for
+him). Gate to a white room; met Ainz Ooal Gown in person ("a skeleton in a robe that would
+buy the valley"), courteous, curious. Then a gap: Ainz read his memories (he remembers
+being asked to sit, then waking in a chair with tea gone cold, a headache like a ringing
+bell). Questioned by "a gentleman in a suit with a tail, very pleasant" (Demiurge) about
+the Holy See, Prior Anselm, Lucan, the old priories. Unharmed. Returned before dawn 12 UW
+by Gate to the lane behind the Lower Fold mill, with a satchel of twelve plain flasks and a
+sealed note for Aurel (Nazarick's answer). Instructed: keep writing to "my sister in
+Altamura" by the herder; the words will be given to him. He will tell Aurel that much.
+Shaken, oddly lighter: "there is nothing left to hide, so I need not try". Feelings +3.
+Cover at Lower Fold: "the Warden sent for me; the potions came up the gorge for him."
+**His account of Nazarick (12 UW, told to Aurel):** Ainz: courteous, curious, a scholar's
+questions, paused before answering "like a man checking his notes"; asked about the Lamp,
+the house, Mira's drawings; red lights in the sockets; the most frightening thing was how
+ordinary he sounded. Demiurge: round spectacles, a silver tail, eyes he hardly opened;
+knew things Hollin had not yet said. Breakfast: served by a maid with a doll's face; white
+bread, butter, honey, fresh peaches in deep winter, a black bitter drink; "the best meal
+of my life, and I could not taste it".

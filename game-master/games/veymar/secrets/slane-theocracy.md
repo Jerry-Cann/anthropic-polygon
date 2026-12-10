@@ -75,3 +75,11 @@ Nazarick's hands, the oath credential, the alert mode, the watcher on the spur.
 
 Nazarick's reaction depends on who finds out (`nazarick-court.md`): Shalltear
 wants blood; Demiurge wants them left in place and watched.
+
+## On Ainz and Surshana (fixed 12 UW, as Hollin knows it)
+
+The oldest priory icons show the God of Death as a robed, crowned lord of bone; later art
+softens Him to a hooded man. Since Katze the Holy See's inner circles have asked, quietly,
+whether the Sorcerer King is of Surshana's kind (a god from beyond, undead) and what that
+means. It frightens them more than anything else about him. Hollin knows the question is
+asked; not the answer anyone reached.
