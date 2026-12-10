@@ -67,3 +67,62 @@ produce the twenty-ninth or a form explaining her."
   hour, and Ostrel will not treat anything else as one.
 - Ostrel does not record questions. It would record a declaration, or a
   statement the Warden makes *as* a report.
+
+## Lampfoot absences on his roll (fixed 9 UW, before Aurel asked)
+
+Four Lampfoot households, 17 people (the Kubeš, Navrátil, Pokorný and Hrubeš
+households), went up to the Kettle Tarn shielings 6–7 UW to dig out and roof the
+huts for the 21st: the Exodus advance party. Away over 3 days; flagged on 14 UW
+unless registered. Ostrel will ask for the stated reason and record it verbatim;
+what is stated goes to the Chancellery and to PA.
+**9 UW, registered:** Aurel stated "Preparing the shielings for winter herding and the
+Lamp Night vigil." Recorded verbatim; the 17 count as present; no flag on 14 UW. The
+households are a smith's, a chandler's, a carter's and a weaver's (census occupations,
+on the same report). The next Lamp Night is 1 UWa. **Latent:** a reader who sets the
+reason beside the occupations, or sees these households go up to the Tarn on the 21st
+with the faithful, reads it as a false statement on a Crown form. PA would find it
+amusing until it becomes awkward; Albedo's clerks would not (Regard −1 if it is ever
+raised against the Warden and he cannot answer it).
+
+## Its duties and what it will do for the Warden (fixed 9 UW, before he asked)
+
+- **Assigned duties:** census and roll; audit of the domain's accounts against the
+  charter's targets (Retention, the 200 gold, order); the mana schedule (measuring
+  arcane conditions, i.e. the field); the weekly report; registering and forwarding
+  petitions, declarations and leases; recording undead delegations.
+- **Will do, free:** explain any Crown procedure or form; check a form before it is
+  filed (a clean form is less work for it); read out what the charter and the edicts
+  say, word for word (no interpretation). Will not keep the house's own books, draft
+  its letters, or act as its clerk: "not of the household".
+- **Lease:** an administrative Elder Lich of its type can be leased from the
+  Chancellery for a domain's own service (clerk, accounts, archive): Crown rate 2
+  Treasury a month, 1 under Art. V. Petition by form; ~2 weeks.
+- **Auditing the house accounts:** within its duty if the Warden asks (it would find
+  the scale of Corvin's spending on the Company, which Tobiah has kept from Aurel).
+
+## The mana schedule as it stands (fixed 9 UW, before Aurel asked)
+
+- Own casting: 88% of standard effect everywhere inside the stones, every hour, since
+  3 UW. Outside the stones (on the Gorge Road at arrival): 100%.
+- Skeleton Workers at Greyseam (from Jarek's tallies, filed with the delegation):
+  ~60% of standard output; stall of 3–6 minutes daily at dusk.
+- Death Knight: not on its schedule (assigned by the Commissioner); not measured.
+- 7 UW dusk: luminous event at the tower, "irregularity, unclassified".
+- No figure for living casters (it has not measured Aurel or Hollin; would, if asked).
+- Entered as "environmental interference, cause unclassified". The Chancellery has
+  asked for continued measurement (the Lantern Survey).
+
+## Crimes and attacks it witnesses (fixed 9 UW, before Aurel asked)
+
+- Attack on itself, its records, or Crown property (leased undead): defends with
+  force; reports at once by *Message* (emergency return).
+- Attack on the **Warden-Administrator's person**: he holds office under the charter,
+  so it classes him as a Crown officer and acts to preserve him (Hold Species first;
+  lethal force if needed); emergency return at once.
+- Attack on anyone else (Mira, Ottilie, servants, subjects): domain justice, the
+  Warden's. It records and reports it as a disturbance; does not act unless the
+  Warden **requisitions Crown assistance**, which he may do by spoken order in an
+  emergency, confirmed by form within the day. Any requisition is recorded under
+  **Art. IV.2 (Order)** as "a disturbance requiring the Crown's forces": a mark
+  against the first review.
+- Does not detect poison or disguise; acts on what it sees.

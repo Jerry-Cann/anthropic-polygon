@@ -33,6 +33,9 @@ envoy told Corvin "the King will remember who sent nothing". **Feelings:** +3.
 Death Knight (#12 FAILURE). Talked back to himself by Aurel; sent ahead by the lower path to
 warn Jarek. Aurel means him to try again and again: each later exposure with
 Aurel beside him, in daylight and with a task, counts toward clearing the fear.
+**Fear track (fixed 9 UW): clears at 3 exposures.** 9 UW, Aurel's chamber, inspecting the
+Knight's armour: #18 CRITICAL, counts double → **2/3**. Until cleared, checks near the
+Knight without Aurel have advantage now (he has stood next to it and touched it).
 
 ## Hanna Dvorak, headwoman of Lower Fold
 
@@ -50,6 +53,11 @@ not gone. **Pledged Lower Fold's voice at the acclamation** (committed) for: a s
 the Warden's council while headwoman; spring ploughing by undead only where and when
 she says, never near houses with children; widows' relief formal (she insists it is
 owed, not traded). Got Hollin's fever recipe in writing.
+**9 UW:** asked by Aurel (supplies brought in person, Hollin's days of nursing) to tell
+the fold the Tarn camp will breed fever: agreed without a price (her own fear: a winter
+camp with children). Says it at the well that evening, with Hollin; declares she stays.
+Counts as **Hanna declaring for staying** (the-faithful.md): −1 at the 14 UW turn if no
+new deaths, and Lower Fold's share capped at its committed few. Feelings +1 → +2.
 **Price for staying:** widows' relief, a seat on
 whatever council the Warden keeps, help with the ploughing she can see is safe.
 **Feelings:** −1 (the barn: Jan Dvorak was her husband's uncle). **Talk:** blunt,

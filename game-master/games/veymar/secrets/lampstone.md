@@ -36,3 +36,21 @@ Fixed 8 UW, before Aurel's first question about selling in winter.
   the deep levels flooded) glows like the rest. Only stone that grew in the seam
   since the field began failing (~15 LE) has dark edges. So the failing field
   shrinks future output and quality; it does not spoil stock already dug.
+
+## Raw mana into stone (fixed 9 UW, before Aurel tried it)
+
+- The dark edges are ordinary crystal that grew after the field stopped reaching
+  them: not lampstone. Nothing fills them; mana flows round them "like water round a
+  stone" (Mira).
+- The lit core takes raw, unshaped mana and brightens, then leaks it back out over a
+  few minutes: lampstone holds a **shaped** spell pattern (a receptacle), not raw mana.
+  A spell cast *into* it with intent to store would hold (enchanter's work; Aurel has no
+  technique for it yet, but Mira would see a shaped spell settle and stay).
+- Untrained, pushing raw power through the blood in the valley is a control problem
+  (Lamp-touched: it runs to light and heat). Sorcery check, DC 12.
+**9 UW late morning, #19 CRITICAL (nat 20):** raw push under control; Aurel learned the
+edges are not lampstone and the core leaks raw mana. Extra: at Mira's prompting he cast
+Spark *into* a clear core while it was full; the shaped weave settled and **held** (Mira:
+"a seed of light, sitting still"). It holds indefinitely; he cannot release or trigger it
+yet (that needs enchanter's technique: Guild treatises, a teacher, or *Lessons for the
+Lamp*). First stored spell in Veyrin hands; a fair Art. IV.4 entry if reported.

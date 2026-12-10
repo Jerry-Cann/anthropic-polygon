@@ -124,3 +124,13 @@ Hollin read it at twenty: *De Lucerna*, a Holy See digest of the Witnesses' repo
 - On the vigil after: the Witnesses' reports say the Lamp "answered" (cupola lit
   from within, the stone warm through the night). No report says what happens if
   it does not answer. Hollin does not know.
+
+## Protective items (fixed 9 UW, before Aurel asked)
+
+The house owns **no poison-detecting item**, and no Ring of Mental Fortitude. Corvin
+took the house's only enchanted gear to Katze (a sword with a minor edge enchantment,
+Ludo's warded mail, the ring); none came back. Left at the Hall: Brigida's lamp (Continual
+Light, still lit), a mended scrying bowl that no longer works, the silver table service
+(ordinary silver). Such items exist: great Re-Estize houses and the Imperial court use
+poison-sensing rings and cups, ~300–500 gold each in E-Rantel before the war; this
+winter the Magic Caster Guild (under Crown oversight) might sell one, if anyone goes.

@@ -22,3 +22,9 @@
   The newest bag (early Lower Earth) is the same as the old: cut stone keeps its
   light. The north drift's new stone is "cloudy at the edges" (Jarek); Mira thinks
   it grew that way in the seam. A rider is sent for the first kilo.
+- **9 UW, your experiment (with Mira):** you pushed raw power from the blood into a north
+  drift stone. The lit core takes it, brightens, then leaks it back out over minutes. The
+  cloudy edges take nothing: power flows round them "like water round a stone". They
+  aren't lampstone at all, just crystal. Then you cast Spark into a full core and it
+  **stayed**: a shaped spell held in the stone, "a seed of light, sitting still". You
+  can't yet release or trigger it. The stone is in your pocket.

@@ -110,3 +110,21 @@ chancery hand, sealed with the arms of House Aldrova (a minor great house of the
 Holy City, a front Windflower uses), addressed to Lady Ottilie; it came over the
 Stair at midwinter with Lucan's herder. In the locked box under his cot with the
 "herbal". Hollin will hand it over when Aurel asks.
+
+## 9 UW, Lower Fold (Aurel's visit)
+
+Gave Aurel the key to the box under his cot (the offer letter and the "herbal" are in
+it, in the tower room at the Hall). Warned plainly: Lucan is impatient; a note sent back
+unopened tells him something is wrong; he came down himself before (the Requiem); he
+will come to the Hall kitchen door himself within a day or two, as a trader with
+cheese, to ask Dorota. Fever: no deaths since the 7th; two new cases (the Kral house);
+Ema mending. Hollin tired, coughing a little himself, not sick.
+**On Dorota (fixed 9 UW, before Aurel asked):** Hollin knows Dorota is devout and goes
+with the faithful on the 21st; in the autumn Lucan asked him which Hall servants were
+of the faithful and Hollin named her; Lucan has since been "very kind" to her (cheese,
+news of the Holy City) on two kitchen-door visits. Hollin does not know of any poison
+plan. His judgement: she would never knowingly harm the children, but would do what
+she was told was for their souls without asking what it was.
+**Ratings as agent (fixed 9 UW, before first delegated):** Charter and Lore 4, Sorcery 3,
+Insight 2, Oratory 1, Presence 1, others 0. At Lower Fold he is the man nursing their
+sick: on the fever his word carries (advantage). Elsewhere he is "the Hall's tutor".

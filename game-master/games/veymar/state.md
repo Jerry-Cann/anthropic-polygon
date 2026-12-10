@@ -3,7 +3,7 @@
 - **When:** 9th day of Upper Wind Month, 0 CE; mid-morning. Deep winter.
 - **Where:** Veyrin Hall, the storeroom
 - **Session:** 4
-- **Week:** 2 (UW 8–14). Actions used: 1 / 3 (Lower Fold: Hanna and the fever).
+- **Week:** 2 (UW 8–14). Actions used: 2 / 3 (Lower Fold: Hanna and the fever; Lower Fold 9 UW: Hollin, supplies, the key).
 
 Only what is true right now. This file is read in full at the start of every
 session, so keep it under about 150 lines: history goes to `chronicle.md`,
@@ -13,9 +13,8 @@ detail about people and places goes to `world/`.
 
 9 UW, mid-morning, the Hall storeroom: Aurel, Mira, Tobiah; Kuba, Aldo and Vit just in
 from Greyseam with the north drift's first kilo (Jarek's thanks for the purse). The
-Death Knight stands in the passage outside, under Aurel's standing order (guard Mira,
-let no one lay hands on her, stay near); it stood the night outside her door and the
-fire-maid Bětka would not pass it. Ottilie went to the chapel at first light to tell
+Death Knight's order changed: it stands in Aurel's chamber, next to Mira's, ready to aid her.
+Brandt watches the gate: anyone from Upper Fold stopped, asked their business, reported. Ottilie went to the chapel at first light to tell
 Matthias she stays. Lampfoot is talking: the Warden took the girl up the spur last
 night with the black knight.
 
@@ -65,8 +64,9 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **Greyseam:** north drift cleared 7 UW (stone good, "cloudy at the edges"); 40 skeletons on the pumps under Jarek's orders; they stall a few minutes at the dusk pulse. [world](world/greyseam.md)
 - **Death Knight:** the Crown's, obeys only you (cannot be put under anyone else). Standing order since 8 UW night: guard Mira, stay near.
 - **[Tobiah Renn](world/tobiah-renn.md), steward (reliable):** Stewardship 4. Drafts the false figures for Saxl.
-- **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** froze near the Death Knight 6 UW; you mean him to try again, with you, in daylight, with a task.
+- **[Brandt Kessel](world/brandt-kessel.md), master-at-arms:** froze near the Death Knight 6 UW. 9 UW inspected its armour in your chamber, steady (#18 CRITICAL): fear easing, one more good exposure should clear it. Watching the gate for Upper Fold visitors.
 - **Wendel Pruss (turned 5 UW):** census clerk beside Ostrel; carries Tobiah's false totals and invented "concealments" to Saxl's drop (loose stone, Lower Fold bridge-tower), weekly. Saxl's gold to the treasury.
+- **The spark-stone (9 UW):** a plum-sized north drift lampstone holding a stored Spark (#19). Can't release it yet. First stored spell in the house's hands.
 - **Aurel's own signet:** small silver seal, the house lamp with a younger son's crescent.
 - **Charter grants:** one Death Knight and 40 Skeleton Workers free for the season; undead labour at half rate; low and high justice; Crown magistrate's powers "as needful"; exemption from levy and assessment.
 
@@ -95,7 +95,7 @@ Command 1 · Presence 1 · Oratory 1 · Bargaining 0 · Intrigue 0
 - **First charter review:** 30 Lower Wind. Show 1,100 living, order, 200 gold, the innovation report.
 - **The departure:** **21 UW**, to the Kettle Tarn. Committed now include Lower Fold widows' households (carts loaded); about 300 in all. Without Lucan there is no Stair.
 - **Matthias's silence:** to the oath; 17 UW at the latest.
-- **Ostrel's next report: 14 UW.** Lampfoot's unexplained absences "reviewed against domicile". (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
+- **Ostrel's next report: 14 UW.** Four Lampfoot households (17) at the Tarn registered 9 UW as relocated, reason stated: "Preparing the shielings for winter herding and the Lamp Night vigil" (sent verbatim to the Chancellery and the Commissioner). (Ostrel: a change of domicile within the domain, registered by you with a reason, counts as present. The Tarn shielings are inside the stones.)
 - **The Lamp:** thinning; cupola glimmered at dusk 7 UW. Ring, blood and oath open the gate (your reading of Mira's three notes).
 - **Lower Fold fever [1/6]:** two dead; Hollin nursing, Matthias praying. Worse if the sick crowd into a camp.
 
